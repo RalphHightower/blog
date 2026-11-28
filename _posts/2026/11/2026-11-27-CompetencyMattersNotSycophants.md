@@ -11,7 +11,7 @@ toc: false
 title: "Expertise, Competency Matters For Federal Government. Trump Appoints ‘Three Stooges’ Instead"
 ---
 
-It's a shame when your government bio page lists lumberjack as an occupation, or having [MTV](https://www.mtv.com/) "reality shows", [“The Real World: Boston”](https://en.wikipedia.org/wiki/The_Real_World%3A_Boston?wprov=sfla1) and ["Road Rules: All Stars”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1) as job experience, or [World Wrestling Entertainment (WWE)](https://www.wwe.com/) as job experience. 
+It's a shame when your government bio page lists lumberjack as an occupation, or having [MTV](https://www.mtv.com/) "reality shows", [“The Real World: Boston”](https://en.wikipedia.org/wiki/The_Real_World%3A_Boston?wprov=sfla1) and [“Road Rules: All Stars”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1) as job experience, or [World Wrestling Entertainment (WWE)](https://www.wwe.com/) as job experience.
 
 ## [The Three Stooges](https://en.wikipedia.org/wiki/The_Three_Stooges?wprov=sfla1)
 
@@ -19,7 +19,7 @@ It's a shame when your government bio page lists lumberjack as an occupation, or
 
 ### [Sean P Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy)
 
-[Sean P Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) serves as the 20th United States [Secretary](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) of [Transportation](https://www.transportation.gov/).  From [Hayward](https://cityofhaywardwi.gov/), [Wisconsin](https://www.wisconsin.gov/), [Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) earned a bachelor's degree in marketing from [St. Mary's College](https://www.smcm.edu/) of [Maryland](https://www.maryland.gov/) and a Juris Doctor from [William Mitchell College of Law](https://mitchellhamline.edu/) in 1999. Before entering politics, he gained national recognition as a professional lumberjack athlete, competing in [world championships](https://lumberjackworldchampionships.com/), and appeared on [MTV](https://www.mtv.com/)'s ["The Real World: Boston”](https://en.wikipedia.org/wiki/The_Real_World%3A_Boston?wprov=sfla1)" and ["Road Rules: All Stars,”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1) where he met the love of his life, [Rachel Campos](https://en.wikipedia.org/wiki/Rachel_Campos-Duffy?wprov=sfla1).
+[Sean P Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) serves as the 20th United States [Secretary](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) of [Transportation](https://www.transportation.gov/).  From [Hayward](https://cityofhaywardwi.gov/), [Wisconsin](https://www.wisconsin.gov/), [Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) earned a bachelor's degree in marketing from [St. Mary's College](https://www.smcm.edu/) of [Maryland](https://www.maryland.gov/) and a Juris Doctor from [William Mitchell College of Law](https://mitchellhamline.edu/) in 1999. Before entering politics, he gained national recognition as a professional lumberjack athlete, competing in [world championships](https://lumberjackworldchampionships.com/), and appeared on [MTV](https://www.mtv.com/)'s [“The Real World: Boston”](https://en.wikipedia.org/wiki/The_Real_World%3A_Boston?wprov=sfla1)" and [“Road Rules: All Stars,”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1) where he met the love of his life, [Rachel Campos](https://en.wikipedia.org/wiki/Rachel_Campos-Duffy?wprov=sfla1).
 
 [Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy)'s legal career began as a special prosecutor in [Ashland County](https://ashlandcountywi.gov/), [Wisconsin](https://www.wisconsin.gov/), where he was later appointed district attorney in 2002, serving until 2010. Elected to the [U.S. House of Representatives](https://www.house.gov/) in 2010, he represented [Wisconsin](https://www.wisconsin.gov/)'s Northwoods in the [7th congressional district](https://en.wikipedia.org/wiki/Wisconsin%27s_7th_congressional_district?wprov=sfla1) until 2019, focusing on financial services and economic policy as a member of the [House Financial Services Committee](https://financialservices.house.gov/). His passion was bringing prosperity to rural America. As the lead sponsor of the [Puerto Rico Oversight, Management, and Economic Stability Act (PROMESA)](https://www.govinfo.gov/content/pkg/PLAW-114publ187/html/PLAW-114publ187.htm), [Sean Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) addressed the national ramifications of [Puerto Rico](https://www.pr.gov/)'s unprecedented debt crisis and ensured that public services for residents could continue.  After resigning from [Congress](https://www.congress.gov/) to prioritize his family amid health challenges with his ninth child, he co-hosted "The Bottom Line" on [Faux Business Network](https://www.foxbusiness.com/) starting in 2023.
 
@@ -114,7 +114,7 @@ Instead, we’re left with [Duffy](https://www.transportation.gov/meet-secretary
 - [Faux Business / Business News & Stock Quotes - Saving & Investing](https://www.foxbusiness.com/)
 - [MTV / Shows & Schedules](https://www.mtv.com/)
     - [“The Real World: Boston”](https://en.wikipedia.org/wiki/The_Real_World%3A_Boston?wprov=sfla1)
-    - ["Road Rules: All Stars”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1)
+    - [“Road Rules: All Stars”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1)
 - [NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles / NBC News](https://www.nbcnews.com/)
     - [“Meet the Press”](https://www.nbcnews.com/meet-the-press-full-episodes)
 - [The New York Times (NYT) - Breaking News, US News, World News and Videos](https://www.nytimes.com/)
@@ -138,7 +138,7 @@ Instead, we’re left with [Duffy](https://www.transportation.gov/meet-secretary
 - [Faux Business / Business News & Stock Quotes - Saving & Investing](https://www.foxbusiness.com/)
 - [MTV / Shows & Schedules](https://www.mtv.com/)
 - [“The Real World: Boston”](https://en.wikipedia.org/wiki/The_Real_World%3A_Boston?wprov=sfla1)
-- ["Road Rules: All Stars”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1)
+- [“Road Rules: All Stars”](https://en.wikipedia.org/wiki/Road_Rules%3A_All_Stars?wprov=sfla1)
 - [William Mitchell College of Law](https://mitchellhamline.edu/)
 - [St. Mary's College](https://www.smcm.edu/)
 - [Wisconsin (WI)](https://www.wisconsin.gov/)
@@ -240,7 +240,7 @@ Instead, we’re left with [Duffy](https://www.transportation.gov/meet-secretary
             - [President Trump (47) Cabinet](https://www.whitehouse.gov/administration/the-cabinet/)
                 - [Vice President JD Vance](https://www.whitehouse.gov/administration/jd-vance/)
                 - [JD Vance / LinkedIn](https://www.linkedin.com/in/jd-vance-770a9047/)
-                - chief of staff 
+                - chief of staff
                     - ~~[Susie Wiles](https://www.linkedin.com/in/susiewiles/)~~
                     - [Stephen Miller](https://en.wikipedia.org/wiki/Stephen_Miller?wprov=sfla1)
                 - press secretary
