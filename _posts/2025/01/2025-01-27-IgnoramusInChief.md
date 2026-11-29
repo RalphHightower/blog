@@ -37,7 +37,7 @@ Jeff Stein, [White House](https://www.whitehouse.gov/) economics reporter for [T
 
 A.J. Delgado, Former [Trump](https://www.whitehouse.gov/) campaign aide:
 
-- "Did a [WHITE HOUSE](https://www whitehouse.gov/) PRESS RELEASE really misspell [Colombia](https://www.gov.co/)? I remember how much I had to proof read and correct BASIC mistakes in drafts by others on the 2016 Campaign but this is... wow. Only the dumbest of the dumb work in this [White House](https://www whitehouse.gov/)."
+- "Did a [WHITE HOUSE](https://www.whitehouse.gov/) PRESS RELEASE really misspell [Colombia](https://www.gov.co/)? I remember how much I had to proof read and correct BASIC mistakes in drafts by others on the 2016 Campaign but this is... wow. Only the dumbest of the dumb work in this [White House](https://www.whitehouse.gov/)."
 
 Popular internet personality Three Year Letterman:
 

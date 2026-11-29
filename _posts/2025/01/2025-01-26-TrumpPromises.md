@@ -23,7 +23,7 @@ no public action
 #### End wars in Ukraine and the Middle East
 no public action
 
-**The promise:** [Trump](https://www.donaldjtrump.com/) has said he will bring a swift end to the conflict in [Ukraine](https://www.gov.ua/) — potentially on terms that would require Kyiv to cede a significant share of its territory to [Russia](http://government.ru/) — and has threatened dire consequences if the militant group Hamas does not release hostages captured in its October 2023 attacks on Israel before he takes office. Israel and Hamas last week reached a hostage and ceasefire agreement after more than 15 months of violence in Gaza.
+**The promise:** [Trump](https://www.donaldjtrump.com/) has said he will bring a swift end to the conflict in [Ukraine](https://www.kmu.gov.ua/) — potentially on terms that would require Kyiv to cede a significant share of its territory to [Russia](http://government.ru/) — and has threatened dire consequences if the militant group Hamas does not release hostages captured in its October 2023 attacks on Israel before he takes office. Israel and Hamas last week reached a hostage and ceasefire agreement after more than 15 months of violence in Gaza.
 
 #### Target diversity initiatives in the military
 underway
@@ -35,7 +35,7 @@ underway
 #### Carry out strikes against Mexican drug cartels
 no public action
 
-**The promise:** [Trump](https://www.donaldjtrump.com/) has proposed using military assets to “wage war” on cartels. He suggested he would carry out strikes if [Mexico](https://www gob.mx/) doesn’t “straighten it out really fast,” and in an executive order signed on his first day, [Trump](https://www.donaldjtrump.com/) designated cartels as foreign terrorist organizations. Deploying armed forces to [Mexico](https://www gob.mx/) without its consent could violate international law.
+**The promise:** [Trump](https://www.donaldjtrump.com/) has proposed using military assets to “wage war” on cartels. He suggested he would carry out strikes if [Mexico](https://www.gob.mx/) doesn’t “straighten it out really fast,” and in an executive order signed on his first day, [Trump](https://www.donaldjtrump.com/) designated cartels as foreign terrorist organizations. Deploying armed forces to [Mexico](https://www.gob.mx/) without its consent could violate international law.
 
 ### Democracy 
 
@@ -49,7 +49,7 @@ underway
 #### Reshape the federal government
 underway
 
-**The promise:** [Trump](https://www.donaldjtrump.com/) and his allies said they would make mass job cuts in the federal workforce and slash hundreds of billions of dollars in federal spending, using an outside governmental body led by tech billionaire [Elon Musk](https://x.com/elonmusk=) that is facing a legal challenge. Also proposed: closing some departments and moving others out of Washington, a return-to-office mandate, diluting the power of federal employee unions and converting thousands of career civil servants to “at-will” employees who could be fired and replaced with political loyalists.
+**The promise:** [Trump](https://www.donaldjtrump.com/) and his allies said they would make mass job cuts in the federal workforce and slash hundreds of billions of dollars in federal spending, using an outside governmental body led by tech billionaire [Elon Musk](https://x.com/elonmusk/) that is facing a legal challenge. Also proposed: closing some departments and moving others out of Washington, a return-to-office mandate, diluting the power of federal employee unions and converting thousands of career civil servants to “at-will” employees who could be fired and replaced with political loyalists.
 
 **Actions taken:** [Trump](https://www.donaldjtrump.com/) issued about half a dozen executive orders targeting the federal workforce, including removing job protections that could allow tens of thousands of them to be fired at will. The orders also implement a hiring freeze, require federal workers to return to full-time in-person work, and eliminate government diversity programs — including the termination of positions for those working in offices relating to diversity, equity and inclusion.
 
@@ -72,7 +72,7 @@ underway
 
 **The promise:** [Trump](https://www.donaldjtrump.com/) has proposed tariffs of at least 10 percent on all imports and a 60 percent tariff on all goods from China. In November, he said he would enact tariffs of 25 percent on Mexican and Canadian goods and 10 percent on Chinese imports on his first day in office. [Trump](https://www.donaldjtrump.com/) has argued that high tariffs will spur domestic manufacturing, but economists say they will drive up prices and could have seismic global effects.
 
-**Actions taken:** [Trump](https://www.donaldjtrump.com/) has said the first new taxes on foreign products from China, [Mexico](https://www gob.mx/) and [Canada](https://www.canada.ca/) could be announced Feb. 1, and on his first day, he signed an executive order that among other things, directed his secretaries of commerce and treasury and the chief trade negotiator to explore the creation of an “External Revenue Service” for the collection of tariff revenue. Their reports are due April 1.
+**Actions taken:** [Trump](https://www.donaldjtrump.com/) has said the first new taxes on foreign products from China, [Mexico](https://www.gob.mx/) and [Canada](https://www.canada.ca/) could be announced Feb. 1, and on his first day, he signed an executive order that among other things, directed his secretaries of commerce and treasury and the chief trade negotiator to explore the creation of an “External Revenue Service” for the collection of tariff revenue. Their reports are due April 1.
 
 #### End inflation
 underway
@@ -171,12 +171,12 @@ underway
 
 **The promise:** [Trump](https://www.donaldjtrump.com/) vowed to use local, state and federal resources — including the military — to launch “the largest domestic deportation operation in American history.” Presidential administrations have deported immigrants for decades, including recent border crossers and people with criminal records, but [Trump](https://www.donaldjtrump.com/) heavily focused his 2024 campaign on his pledges to curb immigration.
 
-**Actions taken:** On his first day as president, [Trump](https://www.donaldjtrump.com/) declared a national emergency on the U.S.-[Mexico](https://www gob.mx/) border, where he is preparing to send 10,000 troops, according to a U.S. [Customs and Border Protection](https://www.cbp.gov/) briefing document obtained by The Post. [Trump](https://www.donaldjtrump.com/) also said during his inaugural speech that he plans to use the Alien Enemies Act of 1798 — last used during World War II to intern Japanese immigrants and others — to quickly remove people the administration deems to be a threat.
+**Actions taken:** On his first day as president, [Trump](https://www.donaldjtrump.com/) declared a national emergency on the U.S.-[Mexico](https://www.gob.mx/) border, where he is preparing to send 10,000 troops, according to a U.S. [Customs and Border Protection](https://www.cbp.gov/) briefing document obtained by The Post. [Trump](https://www.donaldjtrump.com/) also said during his inaugural speech that he plans to use the Alien Enemies Act of 1798 — last used during World War II to intern Japanese immigrants and others — to quickly remove people the administration deems to be a threat.
 
-#### Restore the ‘Remain in [Mexico](https://www gob.mx/)’ program
+#### Restore the ‘Remain in [Mexico](https://www.gob.mx/)’ program
 underway
 
-**The promise:** [Trump](https://www.donaldjtrump.com/) pledged to quickly reinstate a program that required tens of thousands of migrants seeking asylum in the United States to await their hearings in [Mexico](https://www gob.mx/), which led to thousands of asylum seekers setting up camps over the border in his first term. Officials said the program discouraged illegal immigration and false asylum claims, but some say the [Trump](https://www.donaldjtrump.com/) protocols would be less effective than the current policy under the Biden administration, which has implemented even tougher asylum restrictions.
+**The promise:** [Trump](https://www.donaldjtrump.com/) pledged to quickly reinstate a program that required tens of thousands of migrants seeking asylum in the United States to await their hearings in [Mexico](https://www.gob.mx/), which led to thousands of asylum seekers setting up camps over the border in his first term. Officials said the program discouraged illegal immigration and false asylum claims, but some say the [Trump](https://www.donaldjtrump.com/) protocols would be less effective than the current policy under the Biden administration, which has implemented even tougher asylum restrictions.
 
 Actions taken: On his first day, [Trump](https://www.donaldjtrump.com/) signed an executive order that directed officials to reinstate the program as soon as possible.
 
@@ -206,7 +206,7 @@ underway
 
 **Actions taken:** [Trump](https://www.donaldjtrump.com/) signed an executive order on his first day that called for the [Justice Department](https://www.justice.gov/) to seek more federal death sentences, including “for every federal capital crime” in which a law enforcement officer is murdered or the defendant is in the country illegally.
 
-#### Complete the border wall between U.S. and [Mexico](https://www gob.mx/)
+#### Complete the border wall between U.S. and [Mexico](https://www.gob.mx/)
 underway
 
 **The promise:** [Trump](https://www.donaldjtrump.com/) pledged to build the wall and did not finish it during his first term, but his campaign has said the remaining construction could be done quickly and cheaply.
