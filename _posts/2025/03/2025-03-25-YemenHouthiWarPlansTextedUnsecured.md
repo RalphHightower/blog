@@ -17,26 +17,26 @@ A group of teenagers (Mikey Madison, Sarah Sherman, Ego Nwodim) get added to a g
 
 1. [Michael Waltz](https://www.linkedin.com/in/michael-waltz-0557964/) – [National Security Adviser](https://www.whitehouse.gov/nsc/)
 2. [Pete Hegseth](https://www.linkedin.com/in/petehegseth/) – [Secretary of Defense (DOD)](https://www.defense.gov/) (Operational lead. Shared target lists and strike details. Argued for immediate execution, citing strategic and political urgency.)
-3. [JD Vance](https://www.linkedin.com/in/jd-vance-770a9047/) – [Vice President](https://www.whitehouse.gov/administration=) (Voiced economic and messaging concerns but supported the operation. Closed his final message with a prayer for victory.)
+3. [JD Vance](https://www.linkedin.com/in/jd-vance-770a9047/) – [Vice President](https://www.whitehouse.gov/administration/) (Voiced economic and messaging concerns but supported the operation. Closed his final message with a prayer for victory.)
 4. [Marco Rubio](https://www.linkedin.com/in/marcorubio16/) (“MAR”) – [Secretary of State](https://www.state.gov/) (Named [Mike Needham](https://www.linkedin.com/in/michael-a-needham-2a725a18/) as [State](https://www.state.gov/)’s liaison. Praised the operation’s success post-strike.)
 5. [Joe Kent](https://www.linkedin.com/in/joe-kent-280a85208/) – Nominee, Director of the [National Counterterrorism Center](https://www.dni.gov/index.php/nctc-home) (Designated by [DNI](https://www.dni.gov/ ). Cautioned against rushing the strike, suggesting more time for strategic framing.)
 [Tulsi Gabbard](https://www.linkedin.com/in/tulsigabbard/) (“TG”) – [Director of National Intelligence (DNI)](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) (Nominated Kent as [DNI](https://www.dni.gov/)'s point person. Later applauded the results of the military operation.)
-7. John Ratcliffe – [CIA](https://www.cia.gov/) Director (Contributed intelligence-relevant messages. Participated in post-strike commentary and praise.)
-8. [Susie (Susan Summerall) Wiles](https://www.linkedin.com/in/susiewiles/) – [White House](https://www.whitehouse.gov/) Chief of Staff (Cheered [CENTCOM](https://www.centcom.mil/)’s performance. Played a morale-boosting role in the group.)
-9. Stephen Miller (“S M”) – Deputy [White House](https://www.whitehouse.gov/) Chief of Staff (Confirmed [Trump](https://www.whitehouse.gov/administration/donald-j-trump/)’s go-ahead. Advocated for demanding concessions from [Europe](https://commission.europa.eu/) and [Egypt](https://gov.eg/) post-operation.
-10. Steve Witkoff – Special Envoy for the Middle East and [Ukraine](https://www.gov.ua/) (Reacted enthusiastically post-strike. Known for his close ties to [Trump](https://www.whitehouse.gov/administration/donald-j-trump/)’s inner circle.)
-11. Brian McCormack – [National Security Council](https://www.whitehouse.gov/nsc/) Official (Included as the [NSC](https://www.whitehouse.gov/nsc/)’s representative. His activity in the thread wasn’t detailed, but his inclusion reflects institutional coordination.)
-12. Dan Caldwell – [Department of Defense Liaison](https://www.defense.gov/) (Named by Hegseth as [DoD](https://www.defense.gov/)’s point person for the operation.(
-13. [Mike Needham](https://www.linkedin.com/in/michael-a-needham-2a725a18/) – Counselor to the [State Department](https://www.state.gov/) (Designated by [Rubio](https://www.state.gov/biographies/marco-rubio/) to represent [State](https://www.state.gov/) in follow-up planning and coordination.)
-14. Andy Baker – Representative from the [Vice President](https://www.whitehouse.gov/administration/)’s Office (Named by [JD Vance](https://www.linkedin.com/in/jd-vance-770a9047/) as his liaison for operational coordination.)
-15. Dan Katz – [Treasury Department](https://home.treasury.gov/) Liaison (Selected by [Treasury](https://home.treasury.gov/) [Secretary Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) to represent Treasury in the group.)
-16. Jeffrey Goldberg (accidental) – Editor in Chief, [The Atlantic](https://www.theatlantic.com/)
+1. John Ratcliffe – [CIA](https://www.cia.gov/) Director (Contributed intelligence-relevant messages. Participated in post-strike commentary and praise.)
+2. [Susie (Susan Summerall) Wiles](https://www.linkedin.com/in/susiewiles/) – [White House](https://www.whitehouse.gov/) Chief of Staff (Cheered [CENTCOM](https://www.centcom.mil/)’s performance. Played a morale-boosting role in the group.)
+3. Stephen Miller (“S M”) – Deputy [White House](https://www.whitehouse.gov/) Chief of Staff (Confirmed [Trump](https://www.whitehouse.gov/administration/donald-j-trump/)’s go-ahead. Advocated for demanding concessions from [Europe](https://commission.europa.eu/) and [Egypt](https://gov.eg/) post-operation.
+4. [Steve Witkoff](https://www.witkoff.com/) – Special Envoy for the Middle East and [Ukraine](https://www.kmu.gov.ua/) (Reacted enthusiastically post-strike. Known for his close ties to [Trump](https://www.whitehouse.gov/administration/donald-j-trump/)’s inner circle.)
+5. Brian McCormack – [National Security Council](https://www.whitehouse.gov/nsc/) Official (Included as the [NSC](https://www.whitehouse.gov/nsc/)’s representative. His activity in the thread wasn’t detailed, but his inclusion reflects institutional coordination.)
+6. Dan Caldwell – [Department of Defense Liaison](https://www.defense.gov/) (Named by Hegseth as [DoD](https://www.defense.gov/)’s point person for the operation.(
+7. [Mike Needham](https://www.linkedin.com/in/michael-a-needham-2a725a18/) – Counselor to the [State Department](https://www.state.gov/) (Designated by [Rubio](https://www.state.gov/biographies/marco-rubio/) to represent [State](https://www.state.gov/) in follow-up planning and coordination.)
+8. Andy Baker – Representative from the [Vice President](https://www.whitehouse.gov/administration/)’s Office (Named by [JD Vance](https://www.linkedin.com/in/jd-vance-770a9047/) as his liaison for operational coordination.)
+9. Dan Katz – [Treasury Department](https://home.treasury.gov/) Liaison (Selected by [Treasury](https://home.treasury.gov/) [Secretary Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) to represent Treasury in the group.)
+10. Jeffrey Goldberg (accidental) – Editor in Chief, [The Atlantic](https://www.theatlantic.com/)
 
 ## Thursday, March 13
 
-BrHow Pete Hegseth Signal group chat reacted to war plans leak
+How Pete Hegseth Signal group chat reacted to war plans leak
 
-**White House National Security Advisor Michael Waltz**: "Team – establishing a principles group for coordination on Houthis, particularly for over the next 72 hours. My deputy Alex Wong is pulling together a tiger team at deputies/agency Chief of Staff level following up from the meeting in the Sit Room this morning for action items and will be sending that out later this evening.
+**White House National Security Advisor Michael Waltz**: "Team – establishing a principles group for coordination on [Houthis](https://ansarollah.com.ye/), particularly for over the next 72 hours. My deputy Alex Wong is pulling together a tiger team at deputies/agency Chief of Staff level following up from the meeting in the Sit Room this morning for action items and will be sending that out later this evening.
 
 "Pls provide the best staff POC [point of contact] from your team for us to coordinate with over the next couple days and over the weekend. Thx."
 
@@ -70,17 +70,17 @@ _Goldberg added that CIA Director John Ratcliffe replied "with the name of a CIA
 
 **Joe Kent**: "There is nothing time sensitive driving the time line. We'll have the exact same options in a month.
 
-"The Israelis will likely take strikes & therefore ask us for more support to replenish whatever they use against the Houthis. But that's a minor factor. I will send you the unclass data we pulled on BAM shipping."
+"The Israelis will likely take strikes & therefore ask us for more support to replenish whatever they use against the [Houthis](https://ansarollah.com.ye/). But that's a minor factor. I will send you the unclass data we pulled on BAM shipping."
 
 **Ratcliffe**: "From CIA perspective, we are mobilizing assets to support now but a delay would not negatively impact us and additional time would be used to identify better starting points for coverage on Houthi leadership."
 
-**Hegseth**: "VP: I understand your concerns – and fully support you raising w/ POTUS. Important considerations, most of which are tough to know how they play out (economy, Ukraine peace, Gaza, etc). I think messaging is going to be tough no matter what – nobody knows who the Houthis are – which is why we would need to stay focused on: 1) Biden failed & 2) Iran funded.
+**Hegseth**: "VP: I understand your concerns – and fully support you raising w/ POTUS. Important considerations, most of which are tough to know how they play out (economy, Ukraine peace, Gaza, etc). I think messaging is going to be tough no matter what – nobody knows who the [Houthis](https://ansarollah.com.ye/) are – which is why we would need to stay focused on: 1) Biden failed & 2) Iran funded.
 
-"Waiting a few weeks or a month does not fundamentally change the calculus. 2 immediate risks on waiting: 1) this leaks, and we look indecisive; 2) Israel takes an action first – or Gaza cease fire falls apart – and we don't get to start this on our own terms. We can manage both. We are prepared to execute, and if I had final go or no go vote, I believe we should. This [is] not about the Houthis. I see it as two things: 1) Restoring Freedom of Navigation, a core national interest; and 2) Reestablish deterrence, which Biden cratered. But, we can easily pause. And if we do, I will do all we can to enforce 100% OPSEC [operations security]. I welcome other thoughts."
+"Waiting a few weeks or a month does not fundamentally change the calculus. 2 immediate risks on waiting: 1) this leaks, and we look indecisive; 2) Israel takes an action first – or Gaza cease fire falls apart – and we don't get to start this on our own terms. We can manage both. We are prepared to execute, and if I had final go or no go vote, I believe we should. This [is] not about the [Houthis](https://ansarollah.com.ye/). I see it as two things: 1) Restoring Freedom of Navigation, a core national interest; and 2) Reestablish deterrence, which Biden cratered. But, we can easily pause. And if we do, I will do all we can to enforce 100% OPSEC [operations security]. I welcome other thoughts."
 
 **Waltz**: "The trade figures we have are 15% of global and 30% of container. It's difficult to break that down to US. Specific because much of the container either going through the red sea still or around the Cape of Good Hope our components going to Europe that turns into manufactured good for transatlantic trade to the United States.
 
-"Whether we pull the plug or not today European navies do not have the capability to defend against the types of sophisticated, antiship, cruise missiles, and drones the Houthis are now using.
+"Whether we pull the plug or not today European navies do not have the capability to defend against the types of sophisticated, antiship, cruise missiles, and drones the [Houthis](https://ansarollah.com.ye/) are now using.
 
 "So whether it's now or several weeks from now, it will have to be the United States that reopens these shipping lanes. Per the president's request we are working with DOD and State to determine how to compile the cost associated and levy them on the Europeans."
 
@@ -136,7 +136,7 @@ _Goldberg added that CIA Director John Ratcliffe replied "with the name of a CIA
 
 **Susie Wiles**: "Kudos to all – most particularly those in theater and CENTCOM! Really great. God bless."
 
-**Steve Witkoff**: 🙏 💪 🇺🇸 🇺🇸 
+**[Steve Witkoff](https://www.witkoff.com/)**: 🙏 💪 🇺🇸 🇺🇸 
 
 **TG**: "Great work and effects!"
 
@@ -211,6 +211,7 @@ March 24, 2025, 12:06 PM ET
 | [National Security Council(NSC)](https://www.whitehouse.gov/nsc/) | The [National Security Council(NSC)](https://www.whitehouse.gov/nsc/) advises the President on national security and foreign policy. |
 | [Department of the Treasury](https://home.treasury.gov/) | The [Department of the Treasury](https://home.treasury.gov/) manages federal finances by collecting taxes and paying bills and by managing currency, government accounts and public debt. The Department of the Treasury also enforces finance and tax laws. |
 
+- [Houthis](https://ansarollah.com.ye/)
 - [The Mar-a-Lago Club](https://www.maralagoclub.com/)
 - [Trump Tower / New York, NY](https://www.trump.com/residential-real-estate-portfolio/trump-tower-new-york)
 - [Trump 721 Fifth Avenue](https://www.721fifth.com/)
@@ -248,7 +249,7 @@ March 24, 2025, 12:06 PM ET
 - [The State Council of the People's Republic of China](https://english.www.gov.cn/)
 - [中国政府网_中央人民政府门户网站](https://www.gov.cn/)
 - [European Union](https://commission.europa.eu/)
-- [Ukraine](https://www.gov.ua/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
 - [Egypt](https://gov.eg/)
 - [Yemen – Ministry of Foreign Affairs and Expatriates – Official Web Site](https://www.mofa-ye.org/)
 - [Official list of embassies from the U.S. Department of State](https://www.usembassy.gov/)
