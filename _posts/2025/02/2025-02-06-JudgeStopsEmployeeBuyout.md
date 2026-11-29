@@ -18,6 +18,6 @@ title: "A Fork In The Road Is A Dead-End: Federal Judge Stops President Elon Mus
 Feb 6, 2025  #marytrump [#trumpcabinet](https://www.whitehouse.gov/) >#donaldtrump](https://www.whitehouse.gov/)
 A judge just paused Trump’s mass federal worker buyout, sparking legal battles. Unions warn it’s a ploy to purge government employees and install loyalists. Here’s what happens next!
 
-- [Federal Courts of the United States (USFCS)](https://www uscourts.gov/)
+- [Federal Courts of the United States (USFCS)](https://www.uscourts.gov/)
 - [Office of Personnel Management (OPM)](https://www.opm.gov/)
 - [White House](https://www.whitehouse.gov/)

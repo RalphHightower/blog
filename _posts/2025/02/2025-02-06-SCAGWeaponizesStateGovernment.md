@@ -32,7 +32,7 @@ The letter follows the release of the [House Select Subcommittee on the Coronavi
 Key Findings from the [Congressional](https://www.congress.gov/) Report:
 
 - Origins of COVID-19 – Evidence suggests Dr. Fauci worked to discredit the “lab leak” theory despite mounting evidence supporting it.
-- Misleading [Congress](https://www.congress.gov%) on [NIH](https://www.nih.gov/) Funding – Dr. Fauci allegedly provided false testimony regarding [NIH](https://www.nih.gov/)-funded gain-of-function research at the [Wuhan Institute of Virology](https://whiov.cas.cn/).
+- Misleading [Congress](https://www.congress.gov/) on [NIH](https://www.nih.gov/) Funding – Dr. Fauci allegedly provided false testimony regarding [NIH](https://www.nih.gov/)-funded gain-of-function research at the [Wuhan Institute of Virology](https://whiov.cas.cn/).
 - [NIH](https://www.nih.gov/) Oversight Failures – The [NIH](https://www.nih.gov/) reportedly mismanaged taxpayer funds by failing to properly oversee grants to EcoHealth Alliance, which funneled funding to the Wuhan lab.
 - Suppression of Scientific Dissent – Prominent scientists who raised concerns about vaccine risks were allegedly silenced, limiting public awareness of potential side effects.
 - Despite these findings, former [President Joe Biden](https://bidenwhitehouse.archives.gov) issued a sweeping pardon for Dr. Fauci, shielding him from federal prosecution for any offenses committed during his tenure. However, the [attorneys general](https://republicanags.com/) assert that this federal pardon does not prevent state-level legal action.
