@@ -15,8 +15,8 @@ title: "Trump Halts Government Funding Research For Cures Of Cancer, Alzheimer's
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/it3N0j9fw8k?si=7110IYZYJ2Nud2zX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Jan 23, 2025  #MSNBC [#Trump](https://www whitehouse.gov/) #cancerresearch
-"As of today, it looks as though [Donald Trump](https://www whitehouse.gov/) is in the process of freezing federally-funded cancer research in the United States," says Chris Hayes.
+Jan 23, 2025  #MSNBC [#Trump](https://www.whitehouse.gov/) #cancerresearch
+"As of today, it looks as though [Donald Trump](https://www.whitehouse.gov/) is in the process of freezing federally-funded cancer research in the United States," says Chris Hayes.
 
 - [MSNBC](https://www.msnbc.com/)
 - [U.S. Department of Health and Human Services](https://www.hhs.gov/)

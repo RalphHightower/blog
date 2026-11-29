@@ -15,7 +15,7 @@ title: "Damnest, Dumbest Idea: Trump Wants 50/50 Ownership Of TikTok With Americ
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/TVOF8EvDRpU?si=VZPJfcgjbJyg3j2D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Jan 20, 2025  >#TikTok](https://www tiktok.com/) #Trump #billionaires
+Jan 20, 2025  [#TikTok](https://www.tiktok.com/) #Trump #billionaires
 Senator Chris Murphy reacts to the nation's richest tech billionaires having front-row seats at today's inauguration events, Trump's pardoning of 1,500 Jan. 6 defendants, and Trump's push for a 50% stake in TikTok.
 
 - [Canada](https://www.canada.ca/)

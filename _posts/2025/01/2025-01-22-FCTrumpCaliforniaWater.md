@@ -24,7 +24,7 @@ January 8, 2025
 
 #### Trump's Divide and Conquer Tactic
 
-- Trump on his social media site, *“Truth Social”*, Jan 08, 2025, 11:40 AM:</br > “[Governor Gavin Newscum](https://www.gov.ca.gov/) refused to sign the water restoration declaration put before him that would have allowed millions of gallons of water, from excess rain and snow melt from the North, to flow daily into many parts of [California](https://www ca.gov/), including the areas that are currently burning in a virtually apocalyptic way. He wanted to protect an essentially worthless fish called a smelt, by giving it less water (it didn’t work!), but didn’t care about the people of [California](https://www.ca.gov/). Now the ultimate price is being paid. I will demand that this incompetent [governor](https://www.gov.ca.gov/about/) allow beautiful, clean, fresh water to FLOW INTO [CALIFORNIA!](https://www ca.gov/) He is the blame for this. On top of it all, no water for fire hydrants, not firefighting planes. A true disaster!” 
+- Trump on his social media site, *“Truth Social”*, Jan 08, 2025, 11:40 AM:</br > “[Governor Gavin Newscum](https://www.gov.ca.gov/) refused to sign the water restoration declaration put before him that would have allowed millions of gallons of water, from excess rain and snow melt from the North, to flow daily into many parts of [California](https://www.ca.gov/), including the areas that are currently burning in a virtually apocalyptic way. He wanted to protect an essentially worthless fish called a smelt, by giving it less water (it didn’t work!), but didn’t care about the people of [California](https://www.ca.gov/). Now the ultimate price is being paid. I will demand that this incompetent [governor](https://www.gov.ca.gov/about/) allow beautiful, clean, fresh water to FLOW INTO [CALIFORNIA!](https://www.ca.gov/) He is the blame for this. On top of it all, no water for fire hydrants, not firefighting planes. A true disaster!” 
 
 - [California Governor Gavin Newsom](https://www.gov.ca.gov/about/) communications director Izzy Gordon: </br >“There is no such document as the water restoration declaration – that is pure fiction. The Governor is focused on protecting people, not playing politics, and making sure firefighters have all the resources they need.”
 
@@ -38,7 +38,7 @@ But here’s the kink in Trump’s logic: The Central Valley Project provides no
 by Alastair Bland
 January 8, 2025
 
-In this article, [Northern California](https://www ca.gov/) had an abundance of rain while [ Southern California](https://www.ca.gov/) is experiencing a severe drought
+In this article, [Northern California](https://www.ca.gov/) had an abundance of rain while [ Southern California](https://www.ca.gov/) is experiencing a severe drought
 
 ##### Fire Fighting Infrastructure 
 

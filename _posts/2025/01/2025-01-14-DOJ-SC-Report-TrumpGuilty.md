@@ -13,7 +13,7 @@ title: "Guilty of Election Interference & January 6, 2021 Insurrection, Trump Wo
 
 ## [Justice Dept. releases Trump special counsel report on Jan. 6 case - The Washington Post](https://www.washingtonpost.com/national-security/2025/01/13/trump-jan-6-classified-documents-investigations-report-jack-smith/)
 
-*[President-elect](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) had tried to prevent the release of [special counsel Jack Smith’](https://www.justice.gov/sco-smith)s report before taking office next week.*
+*[President-elect](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) had tried to prevent the release of [special counsel Jack Smith’s](https://www.justice.gov/sco-smith) report before taking office next week.*
 
 January 14, 2025 at 3:05 a.m. EST
 
@@ -100,7 +100,7 @@ JACK SMITH
 
 #### Except from the Washington Post
 
-“The [Department’s](https://www.justice.gov/) view that the [Constitution](https://constitution.congress.gov/constitution/) prohibits the continued indictment and prosecution of a [President](https://www.whitehouse.gov/) is categorical and does not turn on the gravity of the crimes charged, the strength of the [Government’s](https://www.usa.gov/)proof, or the merits of the prosecution, which the [Office](https://www.justice.gov/sco-smith) stands fully behind. Indeed, but for Mr. Trump’s election and imminent return to the [Presidency](https://www whitehouse.gov/), the [Office](https://www.justice.gov/sco-smith) assessed that the admissible evidence was sufficient to obtain and sustain a conviction at trial. The [Office](https://www.justice.gov/sco-smith) did not find any case in which a criminal defendant was charged with insurrection for acting within the government to maintain power, as opposed to overthrowing it or thwarting it from the outside.”
+“The [Department’s](https://www.justice.gov/) view that the [Constitution](https://constitution.congress.gov/constitution/) prohibits the continued indictment and prosecution of a [President](https://www.whitehouse.gov/) is categorical and does not turn on the gravity of the crimes charged, the strength of the [Government’s](https://www.usa.gov/)proof, or the merits of the prosecution, which the [Office](https://www.justice.gov/sco-smith) stands fully behind. Indeed, but for Mr. Trump’s election and imminent return to the [Presidency](https://www.whitehouse.gov/), the [Office](https://www.justice.gov/sco-smith) assessed that the admissible evidence was sufficient to obtain and sustain a conviction at trial. The [Office](https://www.justice.gov/sco-smith) did not find any case in which a criminal defendant was charged with insurrection for acting within the government to maintain power, as opposed to overthrowing it or thwarting it from the outside.”
 
 #### From the [Department of Justice (DOJ) Special Counsel](https://www.justice.gov/sco-smith) 
 

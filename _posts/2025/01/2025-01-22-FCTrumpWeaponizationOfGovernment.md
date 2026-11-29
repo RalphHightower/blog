@@ -56,7 +56,7 @@ This section does not affect other oaths required by law.
 <p style="text-align: center">EXECUTIVE ORDER</p>
 <p style="text-align: center">January 20, 2025</p>
 
-By the authority vested in me as [President](https://www whitehouse.gov/) by the Constitution and the laws of the [United States of America](https://www.usa.gov/), and [section 301 of title 3, United States Code](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title3-section301&num=0&edition=prelim), it is hereby ordered as follows:
+By the authority vested in me as [President](https://www.whitehouse.gov/) by the Constitution and the laws of the [United States of America](https://www.usa.gov/), and [section 301 of title 3, United States Code](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title3-section301&num=0&edition=prelim), it is hereby ordered as follows:
 
 Section 1.  Purpose.  The American people have witnessed the previous administration engage in a systematic campaign against its perceived political opponents, weaponizing the legal force of numerous Federal law enforcement agencies and the Intelligence Community against those perceived political opponents in the form of investigations, prosecutions, civil enforcement actions, and other related actions.  These actions appear oriented more toward inflicting political pain than toward pursuing actual justice or legitimate governmental objectives.  Many of these activities appear to be inconsistent with the [Constitution](https://congress.gov/)and/or the laws of the [United States](https://www.usa.gov/), including those activities directed at parents protesting at school board meetings, Americans who spoke out against the previous administration’s actions, and other Americans who were simply exercising constitutionally protected rights.
 
@@ -84,7 +84,7 @@ Sec. 4.  General Provisions.
 
 (b)  This order shall be implemented consistent with applicable law and subject to the availability of appropriations.
 
-(c)  This order is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the [United States](https:www.usa.gov/), its departments, agencies, or entities, its officers, employees, or agents, or any other person.
+(c)  This order is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the [United States](https://www.usa.gov/), its departments, agencies, or entities, its officers, employees, or agents, or any other person.
 
 THE [WHITE HOUSE](https://www.whitehouse.gov/),
 
