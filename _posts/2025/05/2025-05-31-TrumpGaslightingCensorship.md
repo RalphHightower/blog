@@ -47,7 +47,7 @@ On Wednesday the [State Department](https://www.state.gov/) issued a cable to em
 
 Put plainly, the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) is going to scour international students’ social media posts for potential thought crimes against [America](https://www.usa.gov/) — or even a lack thereof — in the name of protecting [American](https://www.usa.gov/) values.
 
-“[Free speech](https://constitution.congress.gov/constitution/amendment-1/) is essential to the [American](https://www.usa.gov/) way of life — a birthright over which foreign governments have no authority,” [Rubio](https://www.state.gov/biographies/marco-rubio/) posted Wednesday. Rhapsodizing about the glories of [free speech](https://constitution.congress.gov/constitution/amendment-1/) out of one side of his mouth while threatening draconian censorship out of the other is a long-standing [Trumpian](https://www.gop.com=) tactic. And some of [Trump](https://www.donaldjtrump.com/)’s most senior deputies this week proved adept at matching their boss’s deception and hypocrisy. 
+“[Free speech](https://constitution.congress.gov/constitution/amendment-1/) is essential to the [American](https://www.usa.gov/) way of life — a birthright over which foreign governments have no authority,” [Rubio](https://www.state.gov/biographies/marco-rubio/) posted Wednesday. Rhapsodizing about the glories of [free speech](https://constitution.congress.gov/constitution/amendment-1/) out of one side of his mouth while threatening draconian censorship out of the other is a long-standing [Trumpian](https://www.gop.com/) tactic. And some of [Trump](https://www.donaldjtrump.com/)’s most senior deputies this week proved adept at matching their boss’s deception and hypocrisy. 
 
 Anthony L. Fisher
 Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.msnbc.com/). He was previously the senior opinion editor for The Daily Beast and a politics columnist for Business Insider.
@@ -85,7 +85,7 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
 - [Department of State (DOS)](https://www.state.gov/)
 - [Department of Treasury](https://home.treasury.gov/)
 - [Department of Veterans Administration](https://www.va.gov/)
-- [Federal Bureau of Investigation (FBI)](https:www.fbi.gov/)
+- [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Internal Revenue Service (IRS)](https://www.irs.gov/)
 - [Medicare](https://www.medicare.gov/)
 - [Medicaid](https://www.medicaid.gov/)
