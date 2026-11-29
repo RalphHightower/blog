@@ -13,7 +13,7 @@ title: "For Our 45th Wedding Anniversary in 2022, I thought That I'd Do Somethin
 
 ## 1977
 
-I thought that I would do something different to announce our forty-fifth wedding anniversary. I took significant events from [Wikipedia](https://en.wikipedia.org/) and post that to [LinkedIn](https:www.linkedin.com/) and [Facebook](https://www.facebook.com/), instead of the plain, old "Hey everyone, today's our wedding anniversary."
+I thought that I would do something different to announce our forty-fifth wedding anniversary. I took significant events from [Wikipedia](https://en.wikipedia.org/) and post that to [LinkedIn](https://www.linkedin.com/) and [Facebook](https://www.facebook.com/), instead of the plain, old "Hey everyone, today's our wedding anniversary."
 
 | 1977[^11] |
 | ---- |

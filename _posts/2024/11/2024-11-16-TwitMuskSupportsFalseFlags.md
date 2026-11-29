@@ -36,7 +36,7 @@ Newsweek has reached out to [Musk](https://x.com/elonmusk) via X's email for com
 
 While [Musk](https://x.com/elonmusk) did not specify who he is referring to, the [Federal Bureau of Investigation \(FBI](https://www.fbi.gov/)) issued a stark warning about foreign interference in the U.S. elections a day before Election Day, singling out Russia and Iran as the biggest threats
 
-In a joint statement released on November 4, the [FBI](https://www.fbi.gov/), in collaboration with the Office of the Director of National Intelligence (ODNI) and the Cybersecurity and Infrastructure Security Agency (CISA), highlighted ongoing efforts by foreign adversaries—particularly Russia and Iran—to undermine public confidence in the electoral process and sow discord among Americans.
+In a joint statement released on November 4, the [FBI](https://www.fbi.gov/), in collaboration with the Office of the Director of National Intelligence (DNI) and the Cybersecurity and Infrastructure Security Agency (CISA), highlighted ongoing efforts by foreign adversaries—particularly Russia and Iran—to undermine public confidence in the electoral process and sow discord among Americans.
 
 "Since our statement on Friday, the Intelligence Community (IC) has been observing foreign adversaries, particularly Russia, conducting additional influence operations intended to undermine public confidence in the integrity of U.S. elections and stoke divisions among Americans," the statement read. "The IC expects these activities will intensify through Election Day and in the coming weeks, and that foreign influence narratives will focus on swing states."
 

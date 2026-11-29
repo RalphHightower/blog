@@ -1,7 +1,7 @@
 ---
 layout: post
-tags: [Elon Musk, Vivek Ramaswamy, Department of Government Efficiency (DOGE), Department of Commerce (DOC), Department of Defense (DOD), Department of Labor (DOL), Department of Transportation (DOT), Environmental Protection Agency (EPA), Federal Aviation Administration (FAA), Federal Communications Commission (FCC), Federal Trade Commission (FTC), Food and Drug Administration (FDA), Internal Revenit y it yui it y yyiyyuuuiuiuiiiiiii99iiuue Service (IRS), National Highway Traffic Safety Administration (NHTSA), National Aeronautics and Space Administration (NASA), National Institutes of Health (NIH), Securities and Exchange Commission (SEC), Supreme Court (SCOTUS), Social Security Administration (SSA), Federal Government, Federal Agencies, Tesla, SpaceX, Starlink, X-Twitter, Boring Company, Neuralink, xAI, Roivant Sciences,  Strive Asset Management, politics]
-categories: [Donald Trump]
+tags: [Elon Musk,Vivek Ramaswamy,Department of Government Efficiency (DOGE),Department of Commerce (DOC),Department of Defense (DOD),Department of Labor (DOL),Department of Transportation (DOT),Environmental Protection Agency (EPA),Federal Aviation Administration (FAA),Federal Communications Commission (FCC),Federal Trade Commission (FTC),Food and Drug Administration (FDA),Internal Revenue Service (IRS),National Highway Traffic Safety Administration (NHTSA),National Aeronautics and Space Administration (NASA),National Institutes of Health (NIH),Securities and Exchange Commission (SEC),Supreme Court (SCOTUS),Social Security Administration (SSA),Federal Government,Federal Agencies,Tesla,SpaceX,Starlink,X-Twitter,Boring Company,Neuralink,xAI,Roivant Sciences, Strive Asset Management,politics]
+categories: [Donald Trump,foxes guarding the henhous]
 date: 2024-11-28 10:19 PM
 excerpt: "“These are the people that they’re going to need to review all these regulations. If they really want to make a major dent in the stock of regulations, they’re going to need people who have been working with these regulations day in and day out, and that’s the career civil service staff.” – James Broughel, senior fellow at the Competitive Enterprise Institute"
 #image: 'BASEURL/assets/blog/img/.png'
@@ -23,7 +23,7 @@ title: 'Trump Administration: DOGE Are the Foxes Guarding the Hen Houses'
 - [Federal Drug Administration – FDA](https://www.fda.gov/)
 - [Federal Trade Commission](https://www.ftc.gov/)
 - [Internal Revenue Service – IRS](https://ww.irs.gov/)
-- [National Aeronautics and Space Administration – NASA](https:www.nasa.gov/)
+- [National Aeronautics and Space Administration – NASA](https://www.nasa.gov/)
 - [National Highway Traffic Safety Administration – NHTSA](https://www.nhtsa.gov/)
 - [National Institute of Health – NIH](https://www.nih.gov/)
 - [Securities and Exchange Commission – SEC](https://www.sec.gov/)
@@ -189,7 +189,7 @@ That could backfire, experts say.
 
 During [Trump's](https://www.donaldjtrump.com/) first administration, the [Council of Economic Advisers](https://www.whitehouse.gov/nec/) published a report in 2019 that said the president’s deregulatory actions would raise household income by $3,100 after five to 10 years. Also, it noted that the introduction of new regulations was being kept to a minimum.
 
-There is, however, a way to eliminate some of the regulations recently implemented by the [Biden administration](https://www.bidenwhitehouse.archives.gov/). [Trump Party](https://www.gop.com/) lawmakers can use the Congressional Review Act to overturn rules enacted in the final months of [President Joe Biden's](https://www.bidenwhitehouse.archives.gov/) term, and those reversal measures are not subject to the [Senate](https://www.senate.gov/)filibuster, meaning [Trumpians](https://www gop.com/) will only need 50 votes in the upper chamber to wipe those newly enacted [Biden](https://www.bidenwhitehouse.archives.gov/) rules off the books. Roughly 100 rules could be eligible, according to a list compiled by Public Citizen, a consumer advocacy group.
+There is, however, a way to eliminate some of the regulations recently implemented by the [Biden administration](https://www.bidenwhitehouse.archives.gov/). [Trump Party](https://www.gop.com/) lawmakers can use the Congressional Review Act to overturn rules enacted in the final months of [President Joe Biden's](https://www.bidenwhitehouse.archives.gov/) term, and those reversal measures are not subject to the [Senate](https://www.senate.gov/)filibuster, meaning [Trumpians](https://www.gop.com/) will only need 50 votes in the upper chamber to wipe those newly enacted [Biden](https://www.bidenwhitehouse.archives.gov/) rules off the books. Roughly 100 rules could be eligible, according to a list compiled by Public Citizen, a consumer advocacy group.
 
 #### Conflicts of interest
 

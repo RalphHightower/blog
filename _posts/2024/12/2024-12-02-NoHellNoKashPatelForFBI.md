@@ -25,4 +25,4 @@ Besides attacking Americans and the press, Trump and Patel are bent on the destr
 
 Dec 2, 2024  #Trump #KashPatel #FBI
 
-Donald Trump is handing control of the [FBI](https://www fbi.gov/) to his longtime advisor Kash Patel, a loyalist with plans to prosecute the media and disrupt intelligence-gathering efforts. Former Biden aide Meghan Hays and theGrio Washington Bureau Chief April Ryan discuss Patel's threat to national security with [MSNBC's](https:www.msnbc.con/) Jonathan Capehart.
+Donald Trump is handing control of the [FBI](https://www.fbi.gov/) to his longtime advisor Kash Patel, a loyalist with plans to prosecute the media and disrupt intelligence-gathering efforts. Former Biden aide Meghan Hays and theGrio Washington Bureau Chief April Ryan discuss Patel's threat to national security with [MSNBC's](https://www.msnbc.con/) Jonathan Capehart.

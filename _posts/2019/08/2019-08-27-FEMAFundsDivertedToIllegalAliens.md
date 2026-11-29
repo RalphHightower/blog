@@ -55,17 +55,17 @@ The [administration](https://trumpwhitehouse.archives.gov/) began sending Centra
 |---|---|
 | [U.S. Coast Guard (USCG)](https://www.uscg.mil/) | The [U.S. Coast Guard (USCG)](https://www.uscg.mil/) safeguards the maritime interests of the United States and the environment around the world. |
 | [U.S. Customs and Border Protection (CBP)](https://www.cbp.gov/) | [U.S. Customs and Border Protection (CBP)](https://www.cbp.gov/) prevents people from entering the country illegally or bringing anything harmful or illegal into the United States. |
-| [Department of Homeland Security (DHS)](https://www.dhs.gov/) | The Department of Homeland Security (DHS)](https://www.dhs.gov/) works to improve the security of the United States. The Department's work includes customs, border, and immigration enforcement, emergency response to natural and manmade disasters, antiterrorism work, and cybersecurity. |
+| [Department of Homeland Security (DHS)](https://www.dhs.gov/) | [The Department of Homeland Security (DHS)](https://www.dhs.gov/) works to improve the security of the United States. The Department's work includes customs, border, and immigration enforcement, emergency response to natural and manmade disasters, antiterrorism work, and cybersecurity. |
 | [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/) | [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/) enforces federal laws governing border control, customs, trade, and immigration. |
 | [Transportation Security Administration (TSA)](https://www.tsa.gov/) | The [Transportation Security Administration (TSA)](https://www.tsa.gov/) protects the nation's transportation systems to ensure freedom of movement for people and commerce. |
 
-- [Mexico](https://www.gob.mx/)
+- [Mexico (MX)](https://www.gob.mx/)
 - [Donald Trump](https://www.donaldjtrump.com/)
 - [Customs and Border Protection (CBP)](https://www.cbp.gov/)
 - [Federal Emergency Management Administration (FEMA)](https://www.fema.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Immigration and Customs Enforcement](https://www.ice.gov/)
-- [Transportation Security Administration (TSA)](https:www.tsa.gov/)
+- [Transportation Security Administration (TSA)](https//:www.tsa.gov/)
 - [US Coast Guard (USCG)](https://www.uscg.mil/)
 - [Congress](https://www.congress.gov/)
 - [House of Representatives](https://www.house.gov/)

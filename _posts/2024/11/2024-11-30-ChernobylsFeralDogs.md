@@ -30,7 +30,7 @@ Now, as the explosion reaches its 40th anniversary, biologists decided to take a
 
 ### Animals Under The CEZ
 
-The scientists from the [University of South Carolina](https://www sc.edu/) and the [Genome Research Institute](https://www.genome.gov/) put the plan into action. They began examining the DNA of 302 feral dogs that were found to roam around CEZ. The aim is to understand how radiation has altered their genomes.
+The scientists from the [University of South Carolina](https://www.sc.edu/) and the [Genome Research Institute](https://www.genome.gov/) put the plan into action. They began examining the DNA of 302 feral dogs that were found to roam around CEZ. The aim is to understand how radiation has altered their genomes.
 
 Co-author and dog genomics expert Elaine Ostrander provided an eye-opener for readers when she dropped these questions at the New York Times: Is there some kind of mutation that they've acquired that allowed them to breed successfully in the region, and What challenges do they face, now that they coped genetically? 
 
