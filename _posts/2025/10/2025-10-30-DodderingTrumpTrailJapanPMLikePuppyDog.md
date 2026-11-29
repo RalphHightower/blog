@@ -10,6 +10,8 @@ excerpt: ''
 title: "Doddering Trump Trails Japan Prime Minister, Sanae Takaichi, Like a Puppy Dog, Wandering Off Lost"
 ---
 
+“The Color Guard redirected [Trump](https://www.donaldjtrump.com/) with a move straight out of _The Nutcracker_ — a full toy‑soldier arm sweep — and Trump followed it like a man who’d just been told the buffet was on the other side of the room.”
+
 [Donnie's](https://www.donaldjtrump.com/) golfing days may be numbered as he Alzheimer's around. 
 
 ## Trump Puppy-Dogs Japan’s New PM and Rants About Magnets to U.S. Troops | The Daily Show
