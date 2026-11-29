@@ -13,7 +13,7 @@ title: "My Dumb State: South Carolina Attorney General Alan Wilson Sues Pennsylv
 
 ## Backdating Blog Post
 
-Since I started a "My Dumb State", I decided to go back to 2020 when [Trump](https://www.whitehouse.gov/) and the [Trump Party](https://www.gop.com/) were whining that there was widespread voter fraud. [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/) is the most hyper-partisan [Attorney General](https://www.scag.gov/) that [South Carolina](https://www sc.gov/) has ever had.
+Since I started a "My Dumb State", I decided to go back to 2020 when [Trump](https://www.donaldjtrump.com/) and the [Trump Party](https://www.gop.com/) were whining that there was widespread voter fraud. [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/) is the most hyper-partisan [Attorney General](https://www.scag.gov/) that [South Carolina](https://www.sc.gov/) has ever had.
 
 ### [Attorney General Alan Wilson, coalition of Attorneys General file amicus brief in Pennsylvania Supreme Court voting case - South Carolina Attorney General](https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-coalition-of-attorneys-general-file-amicus-brief-in-pennsylvania-supreme-court-voting-case/)
 
@@ -58,7 +58,7 @@ The brief finishes by urging the [Supreme Court of the United States](http://www
 
 “Free and fair elections are a cornerstone of our republic and make the [United States](https://https://www.usa.gov/) the envy of nations across the globe. To keep those elections free and fair, we must ensure that every legal vote is counted and every illegal vote is not. To not do so would disenfranchise millions of Americans. That’s why my office led a coalition of 10 [state attorneys general](https://republicanags.com/) in filing this amicus brief to urge the [Supreme Court of the United States](http://www.supremecourtus.gov/) to grant a writ of certiorari in [Trump Party](https://www.gop.com/) of [Pennsylvania's](https://www.pa.gov/) vs. Boockvar,” said [Missouri](https://www.mo.gov/) Attorney General Eric Schmitt.
 
-Along with [South Carolina](https://www scag.gov/), [attorneys general](https://republicanags.com/) from [Alabama](https://www.alabamaag.gov/), [Louisiana](https://ag.louisiana.gov/), [Arkansas](https://arkansasag.gov/), [Mississippi](https://www.ms.gov/Agencies/attorney-general), [Kentucky](https://ag.ky.gov/Pages/default.aspx), [Missouri](https://ago.mo.gov/), [South Dakota](https://atg.sd.gov/#gsc.tab=0), [Texas](https://www.texasattorneygeneral.gov/), and [Florida](https://www.myfloridalegal.com/) also joined the brief.
+Along with [South Carolina](https://www.scag.gov/), [attorneys general](https://republicanags.com/) from [Alabama](https://www.alabamaag.gov/), [Louisiana](https://ag.louisiana.gov/), [Arkansas](https://arkansasag.gov/), [Mississippi](https://www.ms.gov/Agencies/attorney-general), [Kentucky](https://ag.ky.gov/Pages/default.aspx), [Missouri](https://ago.mo.gov/), [South Dakota](https://atg.sd.gov/#gsc.tab=0), [Texas](https://www.texasattorneygeneral.gov/), and [Florida](https://www.myfloridalegal.com/) also joined the brief.
 
 @RalphHightower: I wrote a letter to [SC](https://www.sc.gov/) [AG](https://www.scag.gov/) [Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/). It began, *"Once again, another Wilson embarrassed South Carolina."[^63]*
 
@@ -81,7 +81,7 @@ Along with [South Carolina](https://www scag.gov/), [attorneys general](https://
 - Mike Hilgers – [Attorney General](https://ago.nebraska.gov/) of [Nebraska](https://www.nebraska.gov/)
 - [Drew Wrigley](https://attorneygeneral.nd.gov/attorney-generals-office/) – [Attorney General](https://attorneygeneral.nd.gov/) of [North Dakota](https://www.nd.gov/)
 - [Dave Yost](https://www.ohioattorneygeneral.gov/About-AG/Dave-Yost) – [Attorney General](https://www.ohioattorneygeneral.gov/) of [Ohio](https://ohio.gov/)
-- [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/) – [Attorney General](https://www scag.gov/) of [South Carolina](https://www.sc.gov/)
+- [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/) – [Attorney General](https://www.scag.gov/) of [South Carolina](https://www.sc.gov/)
 - [Marty Jackley](https://atg.sd.gov/OurOffice/bio.aspx#gsc.tab=0) – [Attorney General](https://atg.sd.gov/#gsc.tab=0) of [South Dakota](https://www.sd.gov/)
 - [Jonathan Skrmetti](https://www.tn.gov/attorneygeneral/about-the-office/general-skrmetti.html) – [Attorney General](https://www.tn.gov/attorneygeneral.html) of [Tennessee](https://www.tn.gov/)
 - [Ken Paxton](https://www.texasattorneygeneral.gov/about-office) – [Attorney General](https://www.texasattorneygeneral.gov/) of [Texas](https://www.texas.gov/)
