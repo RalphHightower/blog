@@ -29,7 +29,7 @@ There was, however, a rather glaring problem with the [senator](https://www.scot
 
 And it’d be an unfortunate example of a [senator](https://www.senate.gov/) taking aim at the [budget office](https://www.cbo.gov/), but stumbling over inconvenient facts, if we were to stop there. But as it turns out, that wasn’t the only problem with his pitch.
 
-[Scott](https://www.scott.senate.gov/) claimed, for example, “In 2017, the [CBO](https://www.cbo.gov/) said the Tax Cuts and Jobs Act would increase the deficit and the debt by trillions of dollars. What happened? They were wrong.” Actually, no, the [CBO](https://www.cbo.gov/) was right: The [Republicans](https://www.gop.com=)’ 2017 package of tax breaks for the wealthy and big corporations [really did increase the deficit and the debt by trillions of dollars](https://www.propublica.org/article/national-debt-trump) and the debt by trillions of dollars. That’s not a matter of opinion; it’s simply what happened.
+[Scott](https://www.scott.senate.gov/) claimed, for example, “In 2017, the [CBO](https://www.cbo.gov/) said the Tax Cuts and Jobs Act would increase the deficit and the debt by trillions of dollars. What happened? They were wrong.” Actually, no, the [CBO](https://www.cbo.gov/) was right: The [Republicans](https://www.gop.com/)’ 2017 package of tax breaks for the wealthy and big corporations [really did increase the deficit and the debt by trillions of dollars](https://www.propublica.org/article/national-debt-trump) and the debt by trillions of dollars. That’s not a matter of opinion; it’s simply what happened.
 
 Moments later, in the same video, the senator said [CBO](https://www.cbo.gov/) analysts “were wrong on the Mellon tax cuts in the 1930s.” The obvious problem with this is the fact that the [CBO](https://www.cbo.gov/) didn’t exist in the 1930s. However, the less obvious problem is that the Mellon tax cuts were approved in the 1920s, not the 1930s, shortly before the Great Depression.
 
@@ -69,7 +69,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Senate](https://www.senate.gov/)
 - [Senate – Banking, Housing, and Urban Affairs](http://www.banking.senate.gov/public)
 - [Senate – Finance](http://www.finance.senate.gov/)
-- [Tim Scott (T-SC)](https://www.ss9cott.senate.gov/)
+- [Tim Scott (T-SC)](https://www.scott.senate.gov/)
 - [House of Representatives](https://www.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)

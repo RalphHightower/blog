@@ -43,9 +43,9 @@ The 10 trading days since [Trump](https://www.donaldjtrump.com/) hit automakers 
 
 The [U.S. Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView) sell-off was among the factors that led [Trump](https://www.donaldjtrump.com/) to announce a 90-day pause on his "reciprocal" tariff plan, with [Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) likely playing a key role, according to sources close to the [White House](https://www.whitehouse.gov/).
 
-The raging trade war with [China](https://www gov.cn/) and the possibility of a U.S. recession have spurred talks of overseas investors reducing their dollar and U.S. debt positions - considered traditional hedges against market turmoil.
+The raging trade war with [China](https://www.gov.cn/) and the possibility of a U.S. recession have spurred talks of overseas investors reducing their dollar and U.S. debt positions - considered traditional hedges against market turmoil.
 
-Foreign holdings of [U.S. Treasuries](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView) rose 3.4% in February, data from the [Treasury Department](https://home.treasury.gov/) showed last month, with the two largest owners, [Japan](https://www.japan.go.jp/) and [China](https://www gov.cn/), building up their U.S. debt holdings.
+Foreign holdings of [U.S. Treasuries](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView) rose 3.4% in February, data from the [Treasury Department](https://home.treasury.gov/) showed last month, with the two largest owners, [Japan](https://www.japan.go.jp/) and [China](https://www.gov.cn/), building up their U.S. debt holdings.
 
 [Trump](https://www.donaldjtrump.com/) has hit [Japan](https://www.japan.go.jp/) with 24% tariffs on its exports to the U.S., although, like most of his levies, they have been paused until early July to allow room for negotiations. A 10% universal rate remains in place, as does a 25% duty on cars, a mainstay of [Japan](https://www.japan.go.jp/)'s export-heavy economy.
 

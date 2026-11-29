@@ -43,7 +43,7 @@ The [Times](https://www.nytimes.com/)’ report aligns with concerns about surve
 
 [As the outlet Mother Jones reported](https://www.motherjones.com/politics/2025/02/palantir-alex-karp-trump-private-prisons-profiteers/):
 
-> *‘I’m very happy to have you along for the journey,’ the CEO said. ‘We are crushing it. We are dedicating our company to the service of the West and the [United States of America](https://www.usa.gov=), and we’re super-proud of the role we play, especially in places we can’t talk about.’ ‘[Palantir](https://www.palantir.com/) is here to disrupt,’ he continued. ‘And, when it’s necessary, to scare our enemies and, on occasion, kill them.’ ([Palantir](https://www.palantir.com/) did not respond to a request for comment.)*
+> *‘I’m very happy to have you along for the journey,’ the CEO said. ‘We are crushing it. We are dedicating our company to the service of the West and the [United States of America](https://www.usa.gov/), and we’re super-proud of the role we play, especially in places we can’t talk about.’ ‘[Palantir](https://www.palantir.com/) is here to disrupt,’ he continued. ‘And, when it’s necessary, to scare our enemies and, on occasion, kill them.’ ([Palantir](https://www.palantir.com/) did not respond to a request for comment.)*
 
 Needless to say, putting [American](https://www.usa.gov/) data in the hands of a company whose CEO boasts about his company’s capacity to kill and intimidate doesn’t inspire confidence that the data will be handled responsibly.
 
@@ -75,7 +75,7 @@ Ja’han Jones is an [MSNBC](https://www.msnbc.com/) opinion blogger. He previou
 - [Medicare](https://www.medicare.gov/)
 - [Medicaid](https://www.medicaid.gov/)
 - [Department of Veterans Administration](https://www.va.gov/)
-- [Federal Bureau of Investigation (FBI)](https:www.fbi.gov/)
+- [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Centers for Disease Control and Prevention (CDC)](https://www.cdc.gov/)
 - [United States Postal Service](https://www.uspzs.com/)
 - [Census Bureau](https://www.census.gov/)

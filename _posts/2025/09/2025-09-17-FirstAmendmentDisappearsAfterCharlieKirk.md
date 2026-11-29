@@ -46,7 +46,7 @@ But the people in power who are threatening an unprecedented crackdown on free t
 
 > *The people in power have not defined where the line that must not be crossed is with regards to commenting on [Kirk](https://www.charliekirk.com/)’s murder.*
 
-[White House](https://www whitehouse.gov/) deputy chief of staff [Stephen Miller](https://bsky.app/profile/atrupar.com/post/3lyveaabf4s2s) — unlike Vance, never one to hide his demagoguery behind false pleasantness — said: “We are gonna channel all the anger we have over the organized campaign that led to this assassination to uproot & dismantle these terrorist networks … we are going to use every resource we have at the [DOJ](https://www.justice.gov/), [Homeland Security](https"//www.dhs.gov/) & throughout this govt to dismantle & destroy these networks.”
+[White House](https://www.whitehouse.gov/) deputy chief of staff [Stephen Miller](https://bsky.app/profile/atrupar.com/post/3lyveaabf4s2s) — unlike Vance, never one to hide his demagoguery behind false pleasantness — said: “We are gonna channel all the anger we have over the organized campaign that led to this assassination to uproot & dismantle these terrorist networks … we are going to use every resource we have at the [DOJ](https://www.justice.gov/), [Homeland Security](https"//www.dhs.gov/) & throughout this govt to dismantle & destroy these networks.”
 
 On his podcast, MAGA stalwart [Steve Bannon](https://warroom.org/) said, “They are at war with us,” adding, “Everybody’s accountable … the politicians, the media, and all these rats out there. … This is a turning point and we know which direction we’re going.” [Writing for The Dispatch](https://thedispatch.com/newsletter/gfile/charlie-kirk-jesse-watters-steve-bannon-rhetoric/), Never [Trump](https://www.donaldjtrump.com/) conservative [Jonah Goldberg](https://tribunecontentagency.com/premium-content/opinion/conservative/jonah-goldberg/) likened [Bannon](https://warroom.org/)’s rhetoric to the kind that incited the [Rwanda](https://www.gov.rw/) genocide of 1994. “The Hutus seeded the airwaves with claims that the Tutsis were the ones waging war on the Hutus and that turning machetes on them wasn’t an act of aggression, but one of self-defense against the ‘fifth columnists,’ the ‘snakes,’ ‘rats,’ and inyenzi (cockroaches),” [Goldberg](https://tribunecontentagency.com/premium-content/opinion/conservative/jonah-goldberg/) wrote.
 
@@ -114,7 +114,7 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC](https://www.msnbc.co
     - [U.S. Constitution - First Amendment / Library of Congress](https://constitution.congress.gov/constitution/amendment-1/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)

@@ -105,7 +105,7 @@ We regret to inform you that as of Friday, June 27, 2025, First Liberty has ceas
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Department of Commerce (DOC)](https://www.commerce.gov/)
     - [Bureau of Labor Statistics (BLS)](https://www.bls.gov/)
-    - [Securities and Exchange Commission (SEC)](https://www sec.gov/)
+    - [Securities and Exchange Commission (SEC)](https://www.sec.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
