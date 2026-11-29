@@ -55,7 +55,7 @@ The as-filed briefs are available [here](https://www.scag.gov/media/onaat03s/del
 - [Drew Wrigley](https://attorneygeneral.nd.gov/attorney-generals-office/), [Attorney General](https://attorneygeneral.nd.gov/) of [North Dakota](https://www.nd.gov/)
 - [Dave Yost](https://www.ohioattorneygeneral.gov/About-AG/Dave-Yost), [Attorney General](https://www.ohioattorneygeneral.gov/) of [Ohio](https://ohio.gov/)
 - [Gentner Drummond](https://oklahoma.gov/oag/about/bio.html), [Attorney General](https://oklahoma.gov/oag.html) of [Oklahoma](https://oklahoma.gov/)
-- [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/), [Attorney General](https://www scag.gov/) of [South Carolina](https://www.sc.gov/)
+- [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/), [Attorney General](https://www.scag.gov/) of [South Carolina](https://www.sc.gov/)
 - [Marty Jackley](https://atg.sd.gov/OurOffice/bio.aspx#gsc.tab=0), [Attorney General](https://atg.sd.gov/#gsc.tab=0) of [South Dakota](https://www.sd.gov/)
 - [Ken Paxton](https://www.texasattorneygeneral.gov/about-office), [Attorney General](https://www.texasattorneygeneral.gov/) of [Texas](https://www.texas.gov/)
 - [John McCuskey](https://ago.wv.gov/about/Pages/Meet-The-Attorney-General.aspx), [Attorney General](https://ago.wv.gov/Pages/default.aspx) of [West Virginia](https://www.wv.gov/)

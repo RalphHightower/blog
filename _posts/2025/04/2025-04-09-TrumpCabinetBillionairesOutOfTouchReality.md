@@ -36,7 +36,7 @@ But it’s not just members of [Trump)(https://www.donaldjtrump.com/)’s [Cabin
 
 On Saturday, [Trump](https://www.donaldjtrump.com/) took time away from his busy weekend to tell Americans that “THIS IS AN ECONOMIC REVOLUTION, AND WE WILL WIN,” and urged them to “HANG TOUGH” in a post [on his Truth Social platform](https://truthsocial.com/@realDonaldTrump/posts/114285375813275308).
 
-This is the consequence of [Trump](https://www.donaldjtrump.com/)’s “big business” administration. When he retook the [White House](https://www.whitehouse.gov/), the [president](https:www.whitehouse.gov/) said he had a mandate from the American people to run this country like a [business](https://www.trump.com/)[^41]. Well, here you have it. He’s doing just that. The government is now in the hands of these hugely wealthy guys in these hugely important jobs, who are so far out of touch with where the American people are.
+This is the consequence of [Trump](https://www.donaldjtrump.com/)’s “big business” administration. When he retook the [White House](https://www.whitehouse.gov/), the [president](https://www.whitehouse.gov/) said he had a mandate from the American people to run this country like a [business](https://www.trump.com/)[^41]. Well, here you have it. He’s doing just that. The government is now in the hands of these hugely wealthy guys in these hugely important jobs, who are so far out of touch with where the American people are.
 
 [^41]: @RalphHightower: Except [Trump](https://www.donaldjtrump.com/) bankrupted his business, losing two casinos.
 

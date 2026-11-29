@@ -81,6 +81,6 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Department of Government Efficiency (DOGE)](https://www.doge.gov/)
 - [President Donald J Trump Cabinet](https://www.whitehouse.gov/administration/the-cabinet/)
 - [President Donald J Trump Administration](https://www.whitehouse.gov/administration/)
-- [President of the United States (POTUS)](https://www whitehouse.gov/)
+- [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [White House (WH)](https://www.whitehouse.gov/)
 {% include TrumpTariffs.html %}

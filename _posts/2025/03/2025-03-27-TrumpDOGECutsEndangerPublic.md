@@ -19,7 +19,7 @@ NORMAN, Okla. — Meteorologists and climate scientists are raising alarms about
 
 Hundreds of employees, including some of the country’s top meteorologists and researchers, had their jobs terminated on Feb. 27, part of a broader elimination of probationary employees by billionaire [Elon Musk](https://ir.tesla.com/corporate/elon-musk) and his team at the [Department of Government Efficiency](https://www.doge.gov/).
 
-[NOAA](https://www.noaa.gov/) is now tasked with cutting an estimated 10 percent of its workforce, or 1,029 jobs, current and former employees told [PBS News](https:www.pbs.org/). If plans for these latest cuts move forward, nearly 20 percent of [NOAA](https://www.noaa.gov/)’s 13,000-person workforce would be cut.
+[NOAA](https://www.noaa.gov/) is now tasked with cutting an estimated 10 percent of its workforce, or 1,029 jobs, current and former employees told [PBS News](https://www.pbs.org/). If plans for these latest cuts move forward, nearly 20 percent of [NOAA](https://www.noaa.gov/)’s 13,000-person workforce would be cut.
 
 The federal agency is responsible for monitoring and forecasting weather across the U.S. and tracking climate trends. [NOAA](https://www.noaa.gov/) also oversees the [National Weather Service](https://www.weather.gov/) and the [National Hurricane Center](https://www.nhc.noaa.gov/), maintaining a network of radar systems, satellites and weather balloons to help predict and track extreme weather events.
 
@@ -73,7 +73,7 @@ Frame said the privatization of weather data is only possible because of [NOAA](
 
 DOGE listed the [Radar Operations Center](https://www.roc.noaa.gov/) as part of its federal leases to be terminated. The center is a crucial hub for maintaining the nation’s Doppler radar network, which provides real-time data that operates 24 hours a day. It provides precipitation and wind data to meteorologists across the country.
 
-[Rep.](https://www.house.gov=) [Tom Cole (T-OK4(](https://cole.house.gov/) has attempted to reassure constituents, stating that the [National Weather Center](http://www.ou.edu/nwc.html) in [Norman](http://www.ou.edu/nwc.html), including the radar center, will remain operational.
+[Rep.](https://www.house.gov/) [Tom Cole (T-OK4(](https://cole.house.gov/) has attempted to reassure constituents, stating that the [National Weather Center](http://www.ou.edu/nwc.html) in [Norman](http://www.ou.edu/nwc.html), including the radar center, will remain operational.
 
 Cole said he doesn’t support the cuts to staff at [NOAA](https://www.noaa.gov) and the [NWS](https://www.weather.gov/) because he believes they provide vital services. He also said the federal cuts directed by DOGE are necessary.
 

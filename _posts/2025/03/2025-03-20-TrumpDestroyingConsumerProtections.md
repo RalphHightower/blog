@@ -32,7 +32,7 @@ By Nate Robson
 
 By firing commissioners [Alvaro Bedoya](https://www.ftc.gov/about-ftc/commissioners-staff/alvaro-bedoya) and [Rebecca Kelly Slaughter](https://www.linkedin.com/in/becca-kelly-slaughter-360a8467/) Tuesday night, [Trump](https://www.whitehouse.gov/administration/donald-j-trump/) overturned decades of precedent at a key consumer protection and competition regulator.
 
-The [agency](https://www.ftc.gov/), under leadership from both parties, has challenged several major companies, including [Facebook](https://www.facebook.com/) for privacy violations, [Amazon](https://www.amazon.com/) for antitrust practices and [Volkswagen](https://www vw.com/) for false emissions claims. A major antitrust case against [Meta](https://www.meta.com/) is scheduled to go to trial in April.
+The [agency](https://www.ftc.gov/), under leadership from both parties, has challenged several major companies, including [Facebook](https://www.facebook.com/) for privacy violations, [Amazon](https://www.amazon.com/) for antitrust practices and [Volkswagen](https://www.vw.com/) for false emissions claims. A major antitrust case against [Meta](https://www.meta.com/) is scheduled to go to trial in April.
 
 “If this stands, it totally ends the [Federal Trade Commission](https://www.ftc.gov/) as we have known it,” said [Stephen Calkins](https://www.linkedin.com/in/stephen-calkins-2110107/), a former [FTC](https://www.ftc.gov/) general counsel who teaches law at [Wayne State University](https://law.wayne.edu/).
 
@@ -40,7 +40,7 @@ The [agency](https://www.ftc.gov/), under leadership from both parties, has chal
 
 [Trump](https://www.whitehouse.gov/administration/donald-j-trump/) issued an executive order in February saying all such agencies, including the [FTC](https://www.ftc.gov/), [Federal Communications Commission](https://www.fcc.gov/) and [Securities and Exchange Commission](https://www.sec.gov/), fall within the president’s purview, meaning he can directly control their agendas and fire their commissioners.
 
-[Trump](https://www.whitehouse.gov/administration/donald-j-trump/) is already facing lawsuits after he removed [Democratic](https://www.democrats.org/) members of two other agencies, the [National Labor Relations Board](https://www.nlrb.gov/) and [Merit Systems Protection Board](https://www mspb.gov/).
+[Trump](https://www.whitehouse.gov/administration/donald-j-trump/) is already facing lawsuits after he removed [Democratic](https://www.democrats.org/) members of two other agencies, the [National Labor Relations Board](https://www.nlrb.gov/) and [Merit Systems Protection Board](https://www.mspb.gov/).
 
 Even among those challenges, the [FTC](https://www.ftc.gov/) firings hit the business and political world as a particular shock. Since its founding in the 1920s, it has run as a bipartisan commission with nominees from both parties drafting rules, conducting investigations and bringing enforcement cases — a structure that created stability and predictability for the companies subject to its oversight.
 

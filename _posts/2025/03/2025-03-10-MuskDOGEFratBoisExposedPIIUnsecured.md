@@ -52,7 +52,7 @@ The recount follows a dire warning by former [SSA](https://www.ssa.gov/) Commiss
 
 While O'Malley has predicted a 90-day timeline for a potential [SSA](https://www.ssa.gov/) meltdown, other experts haven't agreed on a specific date for a potential collapse. "It will lead to interruptions in service, and that will ultimately cascade into more frequent system interruptions for the processing of claims, ultimately leading to system collapse and eventually the interruption of benefits," O'Malley said.
 
-[President Donald Trump](https://www.https://www.whitehouse.gov/administration/donald-j-trump) has nominated financial tech CEO Frank Bisignano as his new head of [Social Security](https://www.ssa.gov/)—he currently awaits [Senate](https:www.senate.gov/) confirmation.
+[President Donald Trump](https://www.https://www.whitehouse.gov/administration/donald-j-trump) has nominated financial tech CEO Frank Bisignano as his new head of [Social Security](https://www.ssa.gov/)—he currently awaits [Senate](https://www.senate.gov/) confirmation.
 
 - [Elon Musk](https://ir.tesla.com/corporate/elon-musk)
 - [Elon Musk](https://x.com/elonmusk/)

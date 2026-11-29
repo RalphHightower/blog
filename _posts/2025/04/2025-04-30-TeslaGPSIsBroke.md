@@ -58,7 +58,7 @@ In Black’s view, the consumer demographic that typically purchases a pickup tr
 - [Chevrolet Silverado](https://www.chevrolet.com/trucks/silverado/1500)
 - [Ford](https://www.ford.com/)
 - [Ford F-150® Truck](https://www.ford.com/trucks/f150/2024/)
-- [Dodge](https://www dodge.com/)
+- [Dodge](https://www.dodge.com/)
 - [EpicVIN](https://epicvin.com/)
 - [OptiMine Software](https://optimine.com/)
 - [Pando Electric: Scalable EV Charging Solutions (US)](https://www.pandoelectric.com/)

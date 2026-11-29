@@ -35,13 +35,13 @@ Widespread funding cuts across the government and new restrictions on funding fo
 
 At the same time, key positions in the [Trump administration](https://www.whitehouse.gov/) central to responding to the threat of a pandemic have remained unfilled. And the secretaries running the [Health and Human Services](https://www.hhs.gov/) and [Agriculture](https://www.usda.gov/) departments weren’t confirmed until this week, though [bird flu](https://www.cdc.gov/bird-flu/index.html) was one of the first items on [Agriculture Secretary](https://www.usda.gov/) Brooke Rollins' agenda after her confirmation.
 
-The disruptions come at a potentially perilous time. The virus has been decimating poultry flocks, causing egg prices to more than [double](https://www.cnbc.com/2025/02/10/wholesale-egg-prices-have-blown-way-past-prior-record.html). It has been showing signs it can evolve to more easily thrive in a variety of species, including a [new strain](https://www.nbcnews.com/health/health-news/usda-detects-second-bird-flu](https://www.cdc.gov/bird-flu/index.html)-strain-dairy-cows-rcna190903) detected among dairy cattle this month. While there are no indications the virus can be transmitted among humans, at least 68 people in the U.S. have contracted [avian flu](https://www.cdc.gov/bird-flu/index.html) and one person has [died](https://www.nbcnews.com/health/health-news/first-human-bird-flu-death-us-louisiana-rcna186466a no!zdz), according to the [CDC](https://www cdc.gov/). Researchers worry that the more the virus replicates, the more opportunities it will have to develop a mutation that would enable it to spread easily from human to human.
+The disruptions come at a potentially perilous time. The virus has been decimating poultry flocks, causing egg prices to more than [double](https://www.cnbc.com/2025/02/10/wholesale-egg-prices-have-blown-way-past-prior-record.html). It has been showing signs it can evolve to more easily thrive in a variety of species, including a [new strain](https://www.nbcnews.com/health/health-news/usda-detects-second-bird-flu](https://www.cdc.gov/bird-flu/index.html)-strain-dairy-cows-rcna190903) detected among dairy cattle this month. While there are no indications the virus can be transmitted among humans, at least 68 people in the U.S. have contracted [avian flu](https://www.cdc.gov/bird-flu/index.html) and one person has [died](https://www.nbcnews.com/health/health-news/first-human-bird-flu-death-us-louisiana-rcna186466a no!zdz), according to the [CDC](https://www.cdc.gov/). Researchers worry that the more the virus replicates, the more opportunities it will have to develop a mutation that would enable it to spread easily from human to human.
 
 “This is getting more and more dangerous and urgent, and the scientific community is setting off alarm flares,” said [Stephen Morrison](https://www.csis.org/people/j-stephen-morrison), who directs the global health policy center at the [Center for Strategic and International Studies](https://www.csis.org/). “But are they translating into the government moving at a faster pace or with a different resolve? No. Instead, we’re in a period of confused transition that’s been made worse by the disruptions in government function and the normal slowness of getting the new team in.”
 
 The [White House](https://www.whitehouse.gov/) didn’t respond to a request for comment on its strategy for addressing [avian flu](https://www.cdc.gov/bird-flu/index.html) and what additional steps it planned to take to address the spread of the virus.
 
-Rollins, who was confirmed by the [Senate](https://www senate.gov/) Thursday, told reporters that she had a briefing in the [Oval Office](https://www.whitehouse.gov/) Thursday night and would be announcing more on the department’s plan to address egg prices “in the coming days.”
+Rollins, who was confirmed by the [Senate](https://www.senate.gov/) Thursday, told reporters that she had a briefing in the [Oval Office](https://www.whitehouse.gov/) Thursday night and would be announcing more on the department’s plan to address egg prices “in the coming days.”
 
 “We are looking at every possible scenario to ensure that we are doing everything we can in a safe, secure manner, but also to ensure that Americans have the food that they need,” Rollins said when asked about the price of eggs. “And as a mom of four teenagers, actually, I fully understand and feel the pain of the cost of these eggs.”
 
@@ -53,15 +53,15 @@ In a statement on egg prices earlier this week, the [White House](https://www.wh
 
 So far, though, public health officials say the [White House](https://www.whitehouse.gov/) has created more confusion than clarity.
 
-In [West Virginia](https://www.wv.gov/), [Michael Kilkenny](https://cabellhealth.org/about/leadership-team/), head of the [Huntington Health Department](http://www.cabellhealth.org/), said he hasn’t been getting regular updates from the [CDC](https://www cdc.gov/) for the past several weeks.
+In [West Virginia](https://www.wv.gov/), [Michael Kilkenny](https://cabellhealth.org/about/leadership-team/), head of the [Huntington Health Department](http://www.cabellhealth.org/), said he hasn’t been getting regular updates from the [CDC](https://www.cdc.gov/) for the past several weeks.
 
-“We just don’t know what’s happening right now. We don’t know if this is expanding into our area if we aren’t getting that communication from the [CDC](https://www cdc.gov/),” said [Kilkenny](https://cabellhealth.org/about/leadership-team/i). “In more rural areas, there are small health departments that, without the information they need coming from the [CDC](https://www cdc.gov/), they’re not going to be able to inform their small-flock farmers, poultry farmers or higher-risk agricultural workers that depend on the local health department for information or services.”
+“We just don’t know what’s happening right now. We don’t know if this is expanding into our area if we aren’t getting that communication from the [CDC](https://www.cdc.gov/),” said [Kilkenny](https://cabellhealth.org/about/leadership-team/i). “In more rural areas, there are small health departments that, without the information they need coming from the [CDC](https://www.cdc.gov/), they’re not going to be able to inform their small-flock farmers, poultry farmers or higher-risk agricultural workers that depend on the local health department for information or services.”
 
 The prospect of potential federal funding cuts have also caused his and other health departments he works with to begin contingency planning and put hiring and new projects on hold.
 
 “We are holding on hiring and we are holding on planning while we are waiting to see that there is clear evidence that things are going to be funded before we can spend our work time planning or even submitting for a project,” said [Kilkenny](https://cabellhealth.org/about/leadership-team/). “That is how this disrupts us.”
 
-Along with limiting [CDC](https://www cdc.gov/) communications with local health officials, the [World Health Organization](https://www.who.int/) has also been receiving limited information on the spread of [avian flu](https://www.cdc.gov/bird-flu/index.html) in the U.S. since [Trump](https://www.whitehouse.gov/) signed an [executive order](https://www.whitehouse.gov/presidential-actions/2025/01/withdrawing-the-united-states-from-the-worldhealth-organization/) to withdraw from the global health organization, [WHO](https://www.who.int/) director-general [Tedros Adhanom Ghebreyesus](https://www.who.int/director-general) said during a Feb. 12 press conference.
+Along with limiting [CDC](https://www.cdc.gov/) communications with local health officials, the [World Health Organization](https://www.who.int/) has also been receiving limited information on the spread of [avian flu](https://www.cdc.gov/bird-flu/index.html) in the U.S. since [Trump](https://www.whitehouse.gov/) signed an [executive order](https://www.whitehouse.gov/presidential-actions/2025/01/withdrawing-the-united-states-from-the-worldhealth-organization/) to withdraw from the global health organization, [WHO](https://www.who.int/) director-general [Tedros Adhanom Ghebreyesus](https://www.who.int/director-general) said during a Feb. 12 press conference.
 
 The “near-total communication freeze” at public health agencies “is deeply unprecedented, and that alone scares me more than anything else,” said [Jennifer Nuzzo](https://vivo.brown.edu/display/jnuzzo), director of the pandemic center at the [Brown University](https://www.brown.edu/) [School of Public Health](https://www.brown.edu/undergraduate-programs/public-health-ab).
 
@@ -73,15 +73,15 @@ Nearly a month in, [Trump](https://www.whitehouse.gov/) has yet to name an offic
 
 [Trump’s](https://www.whitehouse.gov/) key Cabinet officials who will be overseeing the federal response have given little insight into their strategy.
 
-Rollins said during her [Senate](https://www senate.gov/) confirmation hearing last month that one of her top four priorities would be to put a team in place to stem the spread of [avian flu](https://www.cdc.gov/bird-flu/index.html), though she didn’t say what changes she would like to see the Agriculture Department make.
+Rollins said during her [Senate](https://www.senate.gov/) confirmation hearing last month that one of her top four priorities would be to put a team in place to stem the spread of [avian flu](https://www.cdc.gov/bird-flu/index.html), though she didn’t say what changes she would like to see the Agriculture Department make.
 
 “There is a lot that I have to learn on this, and if confirmed, this will be, as I mentioned in my opening statement, one of the very top priorities,” Rollins said when asked about her response to [avian flu](https://www.cdc.gov/bird-flu/index.html). “We are hyperfocused on finding the team right now. I’m sure they’re already working. I have, obviously, respected the process and not gotten too involved. I know that the current team and the future team will be working hand in hand to do everything we can on animal disease.”
 
-[Health and Human Services](https://www.hhs.gov/) [Secretary Robert F. Kennedy Jr.](https://www.hhs.gov/about/leadership/robert-kennedy.html), who was confirmed by the [Senate](https://www senate.gov/) on Thursday, said during his confirmation hearing that he would focus more on tackling chronic disease, like heart disease and diabetes, and less on infectious diseases. When asked about devoting resources to [avian flu](https://www.cdc.gov/bird-flu/index.html) during his confirmation hearing, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) said he “intends to devote the appropriate resources to preventing pandemics. That’s essential for my job.”
+[Health and Human Services](https://www.hhs.gov/) [Secretary Robert F. Kennedy Jr.](https://www.hhs.gov/about/leadership/robert-kennedy.html), who was confirmed by the [Senate](https://www.senate.gov/) on Thursday, said during his confirmation hearing that he would focus more on tackling chronic disease, like heart disease and diabetes, and less on infectious diseases. When asked about devoting resources to [avian flu](https://www.cdc.gov/bird-flu/index.html) during his confirmation hearing, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) said he “intends to devote the appropriate resources to preventing pandemics. That’s essential for my job.”
 
 Previously, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) has said the currently available vaccines for [avian flu](https://www.cdc.gov/bird-flu/index.html) that the U.S. has stockpiled may be dangerous and ineffective. Researchers are working on developing a new generation of [avian flu](https://www.cdc.gov/bird-flu/index.html) vaccines based on the same mRNA technology used to develop the Covid vaccines, which Kennedy [called](https://www.nbcnews.com/health/health-news/rfk-jr-health-stances-vaccines-fluoride-raw-milk-rcna180244) the “the deadliest vaccine ever made,” though [studies have shown it to be safe](https://www.nbcnews.com/health/health-news/cdc-finds-covid-vaccines-not-linked-sudden-death-young-people-rcna147188).
 
-[Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) has also been a proponent of drinking raw milk, which can put people at risk of foodborne illness, including [avian flu](https://www.cdc.gov/bird-flu/index.html). The [CDC](https://www cdc.gov/) has warned that it might be possible to contract [bird flu](https://www.cdc.gov/bird-flu/index.html) from drinking raw milk and urged Americans to drink only pasteurized milk.
+[Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) has also been a proponent of drinking raw milk, which can put people at risk of foodborne illness, including [avian flu](https://www.cdc.gov/bird-flu/index.html). The [CDC](https://www.cdc.gov/) has warned that it might be possible to contract [bird flu](https://www.cdc.gov/bird-flu/index.html) from drinking raw milk and urged Americans to drink only pasteurized milk.
 
 Agriculture industry officials and infectious disease researchers have been calling on the federal government to significantly ramp up its response with greatly expanded testing, funding for research to better understand the virus and develop new treatments, and more assistance for dairy farmers to encourage them to test their cattle.
 
@@ -93,7 +93,7 @@ The [organization](https://unitedegg.com/) says its industry has lost more than 
 
 Public health researchers have said the Biden administration didn’t react quickly enough to stop the spread of the virus among dairy cattle after it was first detected in herds in March. It wasn’t until December that the [Agriculture Department](https://www.usda.gov/) rolled out a national milk testing program, and [three of the country’s](https://www.nbcnews.com/news/us-news/push-detect-virus-milk-supply-testing-bird-flu-cows-rcna188612) top milk-producing states still aren’t a part of that federal surveillance effort.
 
-The [Trump administration](https://www whitehouse.gov/) will have to work with officials in states that still aren’t regularly testing their milk to try to get them on board, said Morrison. [Texas’ state agriculture commissioner](https://texasagriculture.gov/), [Sid Miller](https://texasagriculture.gov/About/Commissioner-Miller), told [NBC News](https://www.nbcnews.com/news/us-news/push-detect-virus-milk-supply-testing-bird-flu](https://www.cdc.gov/bird-flu/index.html)-cows-rcna188612) that surveillance milk testing was unnecessary in [Texas](https://www.texas.gov/) since there weren’t any active cases of [bird flu](https://www.cdc.gov/bird-flu/index.html) in the state’s commercial cattle or poultry.
+The [Trump administration](https://www.whitehouse.gov/) will have to work with officials in states that still aren’t regularly testing their milk to try to get them on board, said Morrison. [Texas’ state agriculture commissioner](https://texasagriculture.gov/), [Sid Miller](https://texasagriculture.gov/About/Commissioner-Miller), told [NBC News](https://www.nbcnews.com/news/us-news/push-detect-virus-milk-supply-testing-bird-flu](https://www.cdc.gov/bird-flu/index.html)-cows-rcna188612) that surveillance milk testing was unnecessary in [Texas](https://www.texas.gov/) since there weren’t any active cases of [bird flu](https://www.cdc.gov/bird-flu/index.html) in the state’s commercial cattle or poultry.
 
 Researchers worry the U.S. is running out of time to strengthen its response.
 
@@ -112,7 +112,7 @@ Researchers worry the U.S. is running out of time to strengthen its response.
 
 At [Sam’s Club](https://www.samscmub.com/), purchasers are allowed to buy two cartons of each brand of eggs on the shelves, a spokesperson said.
 
-But at [Kroger](https://www kroger.com/) and [Aldi](https://www.aldi.us) there is a two dozen eggs per trip limit, while [Whole Foods](https://www.wholegoods.com/) and [Costco](https://www.costco.com/) are capping egg purchases at three one-dozen cartons per person in select stores.
+But at [Kroger](https://www.kroger.com/) and [Aldi](https://www.aldi.us/) there is a two dozen eggs per trip limit, while [Whole Foods](https://www.wholegoods.com/) and [Costco](https://www.costco.com/) are capping egg purchases at three one-dozen cartons per person in select stores.
 
 [Congressional Dads Caucus](https://gomez.house.gov/dadscaucus/) said in a letter Thursday to [Trump](https://www.whitehouse.gov/):
 - “Over the last several weeks, you have done nothing to address these rising costs. Moreover, your [flu](https://www.cdc.gov/bird-flu/index.html)rry of executive actions has hampered the government’s response to effectively address the underlying causes of this crisis. Eggs are a basic necessity for families in our districts, and the financial burden caused by these surging prices must be resolved.”
@@ -260,7 +260,7 @@ You can find the full letter text [HERE](https://gomez.house.gov/UploadedFiles/D
 - [Congress](https://www.congress.gov/)
 - [Health and Human Services (HHS)](https://www.hhs.gov/)
 - [Secretary Robert F. Kennedy Jr. (RFKJr)](https://www.hhs.gov/about/leadership/robert-kennedy.html)
-- [Senate](https://www senate.gov/)
+- [Senate](https://www.senate.gov/)
 - [US House of Representatives](https://www.house.gov/)
 - [Congressional Dads Caucus](https://gomez.house.gov/dadscaucus/)
 - [Jimmy (D-CA34)](https://gomez.house.gov/)
@@ -315,8 +315,8 @@ You can find the full letter text [HERE](https://gomez.house.gov/UploadedFiles/D
 - [Trader Joe’s](https://www.traderjoes.com/)
 - [Walmart](https://www.walmart.com/)
 - [Sam’s Club](https://www.samscmub.com/)
-- [Kroger](https://www kroger.com/)
-- [Aldi](https://www.aldi.us)
+- [Kroger](https://www.kroger.com/)
+- [Aldi](https://www.aldi.us/)
 - [Whole Foods](https://www.wholegoods.com/) 
 - [Costco](https://www.costco.com/) 
 - [Texas Department of Agriculture](https://texasagriculture.gov/)

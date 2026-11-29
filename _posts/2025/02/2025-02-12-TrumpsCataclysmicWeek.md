@@ -21,7 +21,7 @@ These are the key points from the article on cybersecurity.
 
 2. **Cyber Safety Review Board**: The CSRB, established in 2022, investigated major cybersecurity events but was disbanded by [Trump](https://www.whitehouse.gov/). Key investigations affected included the Log4Shell crisis and Chinese state-sponsored hacking.
 
-3. **[CISA](https://www.cisa.gov/) Criticism**: [South Dakota](https://www dhs.gov/) Governor Kristi Noem, newly confirmed as [DHS](https://www.dhs.gov/) director, criticized [CISA](https://www.cisa.gov/) for its focus on **misinformation[^31]**, suggesting a shift back to its core mission of hardening federal IT systems and addressing digital intrusions.
+3. **[CISA](https://www.cisa.gov/) Criticism**: [South Dakota](https://www.dhs.gov/) Governor Kristi Noem, newly confirmed as [DHS](https://www.dhs.gov/) director, criticized [CISA](https://www.cisa.gov/) for its focus on **misinformation[^31]**, suggesting a shift back to its core mission of hardening federal IT systems and addressing digital intrusions.
 
 [^31]: @RalphHightower: Here we get to the crux of the matter. [Trump](https://www.whitehouse.gov/) depends on misinformation. It is his very lifeblood. 
 

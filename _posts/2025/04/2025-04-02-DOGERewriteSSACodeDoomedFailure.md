@@ -37,7 +37,7 @@ The important thing about the existing [SSA](https://www.ssa.gov/) technical inf
 
 > *What could be the legitimate purpose of this incredibly dangerous operation?*
 
-If [Twitter](https:x.com/) accidentally goes down for a few hours, nothing terrible happens. But if just one person misses a [Social Security](https://www.ssa.gov/) payment, that could drop the person off a financial cliff. Replacing the [SSA](https://www.ssa.gov/)’s core infrastructure with an entirely new system all at once is performing a high-wire act without a net, only it’s not [DOGE](https://www.doge.gov/) staffers who risk falling — it’s the [Social Security](https://www.ssa.gov/) beneficiaries who depend on that social safety net.
+If [Twitter](https://x.com/) accidentally goes down for a few hours, nothing terrible happens. But if just one person misses a [Social Security](https://www.ssa.gov/) payment, that could drop the person off a financial cliff. Replacing the [SSA](https://www.ssa.gov/)’s core infrastructure with an entirely new system all at once is performing a high-wire act without a net, only it’s not [DOGE](https://www.doge.gov/) staffers who risk falling — it’s the [Social Security](https://www.ssa.gov/) beneficiaries who depend on that social safety net.
 
 Complex systems theoretically reflect a complex set of documented rules — in this case, laws, regulations and policies — but, in practice, there are additional rules that are encoded only in the software, documented nowhere else. To the inexperienced software developer, it can seem self-evident that you can replace an old system with a new one by using the documented, but the experienced software developer knows that’s a trap.
 
@@ -49,7 +49,7 @@ There are two possible explanations: either the [DOGE](https://www.doge.gov/) pr
 
 That the [SSA](https://www.ssa.gov/)’s systems are old is not evidence of them being problematic — on the contrary, it is evidence of their reliability and sustainability. There is no “one neat trick” that will make a complete overhaul possible in the span of a few months. Hard things are hard. [DOGE](https://www.doge.gov/)’s effort is likely to fail and threatens to bring down [Social Security](https://www.ssa.gov/) along with it.
 
-*Waldo Jaquith was an [Obama administration](https://obamawhitehouse.archives.gov/) appointee in the [White House](https://www whitehouse.gov/) Office of Science and Technology Policy, a [Biden administration](https://bidenwhitehouse.archives.gov/) appointee at the [General Services Administration](https://www.gsa.gov/), and a special government employee at the [Treasury Department](https://home.treasury.gov/).*
+*Waldo Jaquith was an [Obama administration](https://obamawhitehouse.archives.gov/) appointee in the [White House](https://www.whitehouse.gov/) Office of Science and Technology Policy, a [Biden administration](https://bidenwhitehouse.archives.gov/) appointee at the [General Services Administration](https://www.gsa.gov/), and a special government employee at the [Treasury Department](https://home.treasury.gov/).*
 
 ### Related Videos 
 
@@ -65,7 +65,7 @@ After [Elon Musk](https://x.com/elonmusk/) called [social security](https://www.
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Odhb6GNeiSk?si=B3Oomj-KCwp92l5Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Mar 29, 2025  #socialsecurity #trump #doge
-Many Americans across the country are sharing their worries about the [Trump](https://www whitehouse.gov/administration/donald-j-trump/) [administration](https://www.whitehouse.gov/administration/)’s plans to make cuts to the [Social Security Administration](https://www.ssa.gov/). [Sen.](https://www.senate.gov/) [Tina Smith (D-MN)](https://www.smith.senate.gov/) has fielded these concerns with her constituents and joins Alex Witt to share what they’re saying. [Sen.](https://www.senate.gov/) [Smith](https://www.smith.senate.gov/) also discusses cuts to the [Health & Human Services](https://www.hhs.gov/) department and [President](https://www whitehouse.gov/) [Trump](https://www whitehouse.gov/administration/donald-j-trump/)’s new upcoming tariffs.
+Many Americans across the country are sharing their worries about the [Trump](https://www.whitehouse.gov/administration/donald-j-trump/) [administration](https://www.whitehouse.gov/administration/)’s plans to make cuts to the [Social Security Administration](https://www.ssa.gov/). [Sen.](https://www.senate.gov/) [Tina Smith (D-MN)](https://www.smith.senate.gov/) has fielded these concerns with her constituents and joins Alex Witt to share what they’re saying. [Sen.](https://www.senate.gov/) [Smith](https://www.smith.senate.gov/) also discusses cuts to the [Health & Human Services](https://www.hhs.gov/) department and [President](https://www.whitehouse.gov/) [Trump](https://www.whitehouse.gov/administration/donald-j-trump/)’s new upcoming tariffs.
 
 ## [DOGE Plans to Rebuild SSA Code Base in Months, Risking Benefits and System Collapse / WIRED](https://www.wired.com/story/doge-rebuild-social-security-administration-cobol-benefits/)
 
