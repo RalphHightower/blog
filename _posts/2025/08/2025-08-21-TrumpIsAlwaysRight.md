@@ -108,7 +108,7 @@ Michael Steele is a co-host of [“The Weeknight,”](https://www.msnbc.com/week
         - [National Oceanic and Atmospheric Administration (NOAA)](https://www.noaa.gov/)
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [Bureau of Labor Statistics (BLS)](https://www.bls.gov/)
-    - [Securities and Exchange Commission (SEC)](https://www sec.gov/)
+    - [Securities and Exchange Commission (SEC)](https://www.sec.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
