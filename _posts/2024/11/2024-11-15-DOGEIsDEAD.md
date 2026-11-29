@@ -15,7 +15,7 @@ title: 'DOGE Is DEAD!'
 
 Story by Kelly Rissman. November 14, 2024.
 
-[Trump](https:x.com/realdonaldtrump) sycophants, Elon Musk and Vivek Ramaswamy, were rewarded for their support of [Trump](https://x.com/realdonaldtrump) to lead the newly-created Department of Government Efficiency, proposed defunding federal programs that no longer have congressional authorization - which includes money for veterans’ health care, [NASA](hhttps://www.nasa.gov/) and early education.
+[Trump](https://x.com/realdonaldtrump) sycophants, Elon Musk and Vivek Ramaswamy, were rewarded for their support of [Trump](https://x.com/realdonaldtrump) to lead the newly-created Department of Government Efficiency, proposed defunding federal programs that no longer have congressional authorization - which includes money for veterans’ health care, [NASA](hhttps://www.nasa.gov/) and early education.
 
 Fortunately, DOGE Is not a government agency and bound to get blowback. Getting rid of veterans health benefits will unleash a firestorm. [NASA](https://www.nasa.gov/) is essential for space research, exploration, which benefits Earth. [NASA](https://www.nasa.gov/) is safe since legislators s view [NASA](https://www.nasa.gov/) as a jobs program for their state even though it is **America's space program.** [NOAA](https://www.noaa.gov/) will be on the chopping block because Trumpers don't believe science, but it monitors our atmosphere and oceans. A number of administrations ago, one senator wanted [NOAA's](https://www.noaa.gov) [National Weather Service](https://nws.noaa.gov/) forecasts to be private which would benefit a private weather company in their state.
 

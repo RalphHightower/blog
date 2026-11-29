@@ -17,7 +17,7 @@ Story by Jim Carlton, Rebecca Ballhaus. November 22, 2024.
 
 ### Elon Musk Doxing[^1] Federal Employees Is A Fucking Dangerous Tactic!
 
-[Musk](https://x.com/elonmusk) claims that [X/Twitter](https:x.com/) supports free speech, but after buying X/Twitter, he closed the @ElonJet account because that threatens his personal safety. 
+[Musk](https://x.com/elonmusk) claims that [X/Twitter](https://x.com/) supports free speech, but after buying X/Twitter, he closed the @ElonJet account because that threatens his personal safety. 
 
 **Guess what [Musk!](https://x.com/elonmusk) You're doing the same damn thing!**
 
