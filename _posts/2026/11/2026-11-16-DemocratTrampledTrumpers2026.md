@@ -47,7 +47,7 @@ American politics doesn’t happen in a vacuum, either. [Democrats](https://www.
 
 In 2008, after heavy losses in the 2006 midterms during [George W. Bush](https://georgewbush-whitehouse.archives.gov/)’s second term, [Republicans](https://www.gop.com/) effectively pushed the incumbent aside as the party’s undisputed leader.
 
-The [GOP](https://www.gop.com/) could try the same thing with [Trump](https://www.donaldjtrump.com/). But that would mean breaking a hold that once looked fragile. A decade ago, the reality television star and real estate mogul upended the [Republican](https://www.gop.com/) establishment and remade the right in his own image. His grip held even after he lost the [2020 election](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf) and a mob of his supporters attacked the [U.S. Capitol](http://www.visitthecapitol.gov/) and threw the transfer of power into chaos. Then he won back the [White House](https://www.whitehouse.gov/) in [2024](https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf) decisively.
+The [GOP](https://www.gop.com/) could try the same thing with [Trump](https://www.donaldjtrump.com/). But that would mean breaking a hold that once looked fragile. A decade ago, the reality television star and real estate mogul upended the [Republican](https://www.gop.com/) establishment and remade the right in his own image. His grip held even after he lost the [2020 election](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf) and a mob of his supporters attacked the [U.S. Capitol](https://www.visitthecapitol.gov/) and threw the transfer of power into chaos. Then he won back the [White House](https://www.whitehouse.gov/) in [2024](https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf) decisively.
 
 [Democrats](https://www.democrats.org/) have their own warning signs. Some of this month’s winners got there by keeping their distance from the party.
 
@@ -80,7 +80,7 @@ Both parties face a trust deficit, which is hardly surprising. The irony for [De
 - [2024 Presidential Election Results – Federal Election Commission (FEC)](https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf)
 - [2020 Presidential Election Results – Federal Election Commission (FEC)](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf)
 - [2016 Presidential Election Results – Federal Election Commission (FEC)](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf)
-- [U.S. Capitol](http://www.visitthecapitol.gov/)
+- [U.S. Capitol](https://www.visitthecapitol.gov/)
 - [President Biden](https://bidenwhitehouse.archives.gov/)
 - [President George W. Bush](https://georgewbush-whitehouse.archives.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -122,7 +122,7 @@ Both parties face a trust deficit, which is hardly surprising. The irony for [De
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
     - [Department of State (DOS)](https://www.state.gov/)
-    - [U.S. Capitol](http://www.visitthecapitol.gov/)
+    - [U.S. Capitol](https://www.visitthecapitol.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)

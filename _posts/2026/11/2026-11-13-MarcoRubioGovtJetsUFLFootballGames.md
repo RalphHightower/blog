@@ -19,7 +19,7 @@ By [Steve Benen](https://www.ms.now/author/steve-benen)
 
 Nov. 11, 2026, 3:57 PM EST
 
-Given the number of positions [Marco Rubio](https://www.state.gov/biographies/marco-rubio/) holds on [Donald Trump](https://www.donaldjtrump.com/)’s team — the president has tapped the [Florida](https://www.myflorida.gov/) [Republican](https://www.gop.com/) [to serve as](https://www.ms.now/rachel-maddow-show/maddowblog/rubio-trump-white-house-national-security-adviser) [secretary of state](https://www.state.gov/), [White House](https://www.whitehouse.gov/) national security adviser, acting administrator of the [U.S. Agency for International Development](http://www.usaid.gov/), the acting archivist for the [National Archives](https://www.archives.gov/) and the de facto viceroy of [Venezuela](https://gob.ve/), [among other things](https://www.ms.now/rachel-maddow-show/maddowblog/rubio-trump-white-house-national-security-adviser) — it’s tempting to assume he doesn’t have a lot of down time.
+Given the number of positions [Marco Rubio](https://www.state.gov/biographies/marco-rubio/) holds on [Donald Trump](https://www.donaldjtrump.com/)’s team — the president has tapped the [Florida](https://www.myflorida.gov/) [Republican](https://www.gop.com/) [to serve as](https://www.ms.now/rachel-maddow-show/maddowblog/rubio-trump-white-house-national-security-adviser) [secretary of state](https://www.state.gov/), [White House](https://www.whitehouse.gov/) national security adviser, acting administrator of the [U.S. Agency for International Development](https://www.usaid.gov/), the acting archivist for the [National Archives](https://www.archives.gov/) and the de facto viceroy of [Venezuela](https://gob.ve/), [among other things](https://www.ms.now/rachel-maddow-show/maddowblog/rubio-trump-white-house-national-security-adviser) — it’s tempting to assume he doesn’t have a lot of down time.
 
 But as it turns out, [Rubio](https://www.state.gov/biographies/marco-rubio/) has managed to carve out time to attend several college football games. And while it’s certainly true the secretary can do as he pleases during his free time, there is some concern about how he’s arranged to attend several college football games. [The Washington Post reported](https://www.washingtonpost.com/politics/2026/11/11/flying-by-pricey-military-jet-marco-rubio-never-misses-florida-game/):
 
@@ -84,7 +84,7 @@ An audit found that [Buttigieg](https://en.wikipedia.org/wiki/Pete_Buttigieg?wpr
 - [Department of State (DOS)](https://www.state.gov/)
 - [Department of Transportation (DOT)](https://www.transportation.gov/)
 - [Department of the Treasury](https://home.treasury.gov/)
-- [U.S. Agency for International Development (USAID)](http://www.usaid.gov/)
+- [U.S. Agency for International Development (USAID)](https://www.usaid.gov/)
 - [Pete Buttigieg](https://en.wikipedia.org/wiki/Pete_Buttigieg?wprov=sfla1)
 - [Gulfstream Aerospace](https://www.gulfstream.com/en/)
 - political parties
@@ -123,7 +123,7 @@ An audit found that [Buttigieg](https://en.wikipedia.org/wiki/Pete_Buttigieg?wpr
     - [Department of State (DOS)](https://www.state.gov/)
     - [Department of Transportation (DOT)](https://www.transportation.gov/)
     - [Department of the Treasury](https://home.treasury.gov/)
-    - [U.S. Agency for International Development (USAID)](http://www.usaid.gov/)
+    - [U.S. Agency for International Development (USAID)](https://www.usaid.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
