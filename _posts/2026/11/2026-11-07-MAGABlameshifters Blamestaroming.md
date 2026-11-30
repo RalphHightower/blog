@@ -148,7 +148,7 @@ While this does seem like the irrevocable end of [Trump](https://www.donaldjtrum
 - [Omeed Malik — 1789 Capital](https://1789capital.vc/omeed-malik)
 - [Paul Abrahimzadeh — 1789 Capital](https://1789capital.vc/paul-abrahimzadeh)
 - [Rebekah Mercer — 1789 Capital](https://1789capital.vc/rebekah-mercer)
-- [Project 2025](http://www.project2025.org/)
+- [Project 2025](https://www.project2025.org/)
 - Daren Bakst
 - Robert Bowles
 - Donald Devine
@@ -200,7 +200,7 @@ While this does seem like the irrevocable end of [Trump](https://www.donaldjtrum
 - [American Cornerstone Institute](https://americancornerstone.org/)
 - [The American Conservative](https://www.theamericanconservative.com/)
 - [American Council of Trustees and Alumni](https://www.goacta.org/)
-- [American Family Association](http://afa.net/)
+- [American Family Association](https://afa.net/)
 - [American Juris Link](https://americanjurislink.org/)
 - [American Legislative Exchange Council](https://alec.org/)
 - [american main street initiative](https://www.americanmainstreet.org/)
@@ -445,7 +445,7 @@ While this does seem like the irrevocable end of [Trump](https://www.donaldjtrum
 {% include TrumpCrimeBusinesses.html %}
 - criminal media
 - criminal organizations
-- [Project 2025](http://www.project2025.org/)
+- [Project 2025](https://www.project2025.org/)
     - Daren Bakst
     - Robert Bowles
     - Donald Devine
@@ -501,7 +501,7 @@ While this does seem like the irrevocable end of [Trump](https://www.donaldjtrum
     - [American Cornerstone Institute](https://americancornerstone.org/)
     - [The American Conservative](https://www.theamericanconservative.com/)
     - [American Council of Trustees and Alumni](https://www.goacta.org/)
-    - [American Family Association](http://afa.net/)
+    - [American Family Association](https://afa.net/)
     - [American Juris Link](https://americanjurislink.org/)
     - [American Legislative Exchange Council](https://alec.org/)
     - [american main street initiative](https://www.americanmainstreet.org/)
