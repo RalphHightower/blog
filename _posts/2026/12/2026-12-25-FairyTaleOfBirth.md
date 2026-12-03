@@ -12,6 +12,7 @@ title: 'title'
 
 ## "Fairytale of New Born" - "Fairytale of New York" by Shane MacGowan adapted by The Marsh Family
 <iframe width="560" height="315" src="https://www.youtube.com/embed/0AZj2bbY8i8?si=17CqQtx46RwtB3l9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Dec 16, 2023  FAVERSHAM
 Unquestionable one of the greatest Christmas songs of all time, and hopefully on track to be the number one this year in the UK. So in the year that Ireland and the world lost one of its great modern troubadours, Shane MacGowan, here’s our adaptation of “Fairytale of New York” – first released by the Pogues with the wonderful Kirsty MacColl in 1987, and the most played non-carol Christmas song of the 21st century, written by MacGowan and Jem Finer. Its most powerful reincarnation was the amazing performance at his funeral by the Pogues and Glen Hansard and Lisa O’Neill.
 
@@ -34,38 +35,6 @@ Hope you like it – and wishing everyone a massive Merry Christmas or alternati
 - state, local governments
 - federal government
 - [Constitution of the United States](https://constitution.congress.gov/constitution/)
-    - [U.S. Constitution - Article I / Library of Congress](https://constitution.congress.gov/constitution/article-1/)
-    - [U.S. Constitution - Article II / Library of Congress](https://constitution.congress.gov/constitution/article-2/)
-    - [U.S. Constitution - Article III / Library of Congress](https://constitution.congress.gov/constitution/article-3/)
-    - [U.S. Constitution - Article IV / Library of Congress](https://constitution.congress.gov/constitution/article-4/)
-    - [U.S. Constitution - Article V / Library of Congress](https://constitution.congress.gov/constitution/article-5/)
-    - [U.S. Constitution - Article VI / Library of Congress](https://constitution.congress.gov/constitution/article-6/)
-    - [U.S. Constitution - Article VII / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
-    - [U.S. Constitution - First Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-1/)
-    - [U.S. Constitution - Second Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-2/)
-    - [U.S. Constitution - Third Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-3/)
-    - [U.S. Constitution - Fourth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-4/)
-    - [U.S. Constitution - Fifth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-5/)
-    - [U.S. Constitution - Sixth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-6/)
-    - [U.S. Constitution - Seventh Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-7/)
-    - [U.S. Constitution - Eighth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-8/)
-    - [U.S. Constitution - Tenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-10/)
-    - [U.S. Constitution - Eleventh Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-11/)
-    - [U.S. Constitution - Twelfth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-12/)
-    - [U.S. Constitution - Thirteenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-13/)
-    - [U.S. Constitution - Fourteenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-14/)
-    - [U.S. Constitution - Fifteenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-15/)
-    - [U.S. Constitution - Sixteenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-16/)
-    - [U.S. Constitution - Seventeenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-17/)
-    - [U.S. Constitution - Nineteenth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-19/)
-    - [U.S. Constitution - Twentieth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-20/)
-    - [U.S. Constitution - Twenty-First Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-21/)
-    - [U.S. Constitution - Twenty-Second Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-22/)
-    - [U.S. Constitution - Twenty-Third Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-23/)
-    - [U.S. Constitution - Twenty-Fourth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-24/)
-    - [U.S. Constitution - Twenty-Fifth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-25/)
-    - [U.S. Constitution - Twenty-Sixth Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-26/)
-    - [U.S. Constitution - Twenty-Seventh Amendment /  Library of Congress](https://constitution.congress.gov/constitution/amendment-27/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
         - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
