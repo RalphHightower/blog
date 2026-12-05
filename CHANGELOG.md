@@ -1,0 +1,24 @@
+# Changelog
+
+## 1.0.0 (2026-12-05)
+
+
+### Features
+
+* **blog:** awk utilities update ([#5165](https://github.com/RalphHightower/blog/issues/5165)) ([9e36606](https://github.com/RalphHightower/blog/commit/9e36606ae21fce1738e59ad8b48a15522c22cfc4))
+
+
+### Bug Fixes
+
+* **blog:** Markdown(fix broken links) ([#5201](https://github.com/RalphHightower/blog/issues/5201)) ([eccdc13](https://github.com/RalphHightower/blog/commit/eccdc13e9c70ce80131344fc60196ec10cd69c46))
+* **blog:** Markdown(fix broken links) ([#5202](https://github.com/RalphHightower/blog/issues/5202)) ([e795895](https://github.com/RalphHightower/blog/commit/e795895dc1383b152f2fd7a2b7af12a5d7505eb9))
+* **blog:** Markup(fix links) ([#5179](https://github.com/RalphHightower/blog/issues/5179)) ([023083d](https://github.com/RalphHightower/blog/commit/023083d395dbd96a0cfac6603a50805ec697b952))
+* **blog:** PR[#5173](https://github.com/RalphHightower/blog/issues/5173) Jekyll Error ([#5177](https://github.com/RalphHightower/blog/issues/5177)) ([7111660](https://github.com/RalphHightower/blog/commit/71116609bb607baaa8961db950b743f2574a20a8))
+* **blogs:** Markdown(fix broken links) ([#5200](https://github.com/RalphHightower/blog/issues/5200)) ([b3e4104](https://github.com/RalphHightower/blog/commit/b3e410482c23fc131539405d39ff28847a4e522b))
+* **build:** move permissions ([#5162](https://github.com/RalphHightower/blog/issues/5162)) ([f4e4d01](https://github.com/RalphHightower/blog/commit/f4e4d01c417389ede918e08e89fd6ee9375ed2c8))
+* **code:** Javascript(iataDatabase.js syntax) ([#5026](https://github.com/RalphHightower/blog/issues/5026)) ([d696187](https://github.com/RalphHightower/blog/commit/d696187c032082259c1619aa50650b819ea61e2a))
+* **doc:** fix table(Trump Golf) ([#5080](https://github.com/RalphHightower/blog/issues/5080)) ([1503658](https://github.com/RalphHightower/blog/commit/15036587418b84765a126c3ba74cb9f802071b36))
+* **doc:** Markdown(fix table) ([#4932](https://github.com/RalphHightower/blog/issues/4932)) ([de4544e](https://github.com/RalphHightower/blog/commit/de4544e90790732c6d3e0f99c6e381c0b647e083))
+* **doc:** Trump golf ([#5001](https://github.com/RalphHightower/blog/issues/5001)) ([0b11fd9](https://github.com/RalphHightower/blog/commit/0b11fd92d1c0bd976cd50d7267603c3725746e2d))
+* **info:** fix stats ([#5125](https://github.com/RalphHightower/blog/issues/5125)) ([3ea6320](https://github.com/RalphHightower/blog/commit/3ea63202fdcd34f65df5f7c2eb2e17794b891a5a))
+* **js:** iataDatabase.js(fix definition) ([#5031](https://github.com/RalphHightower/blog/issues/5031)) ([db18b1e](https://github.com/RalphHightower/blog/commit/db18b1eabc7e4dfb3e9311e1455f4d8a1bc17ea1))
