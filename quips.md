@@ -4,7 +4,7 @@ title: "Useful Quips"
 toc: false
 ---
 
-- Bless [your|his|her|their] heart(s). Classic Southern putdown. [What "Bless Your Heart" Really Means](https://youtube.com/watch?v=w4nRIw_ATJA&is=ZAz8UMVcrhjGaK3Z)
+- Bless [your\|his\|her\|their] heart(s). Classic Southern putdown. [What "Bless Your Heart" Really Means](https://youtube.com/watch?v=w4nRIw_ATJA&is=ZAz8UMVcrhjGaK3Z)
 - “I know nothing!”. Sergeant Schultz. Hogan's Heroes. CBS. September 17, 1965 – April 4, 1971
 - “Never give up, never surrender! Activate the Omega 13!” Commander Peter Taggart, NSEA Protector. Galaxy Quest. DreamWorks Pictures. December 25, 1999
 - “I love it when a plan comes together”. Lt. Col. John “Hannibal" Smith. NBC. January 23, 1983 – March 8, 1987
