@@ -20,18 +20,18 @@ Each term includes a permalink anchor for deep‑linking.
 ## A
 
 <details id="ahab-complex-2020">
-  <summary><strong>Ahab Complex (2020)</strong> (noun)</summary>
-  <p><em>pronunciation:</em> /ˈeɪ.hæb ˈkɒm.plɛks twɛn.ti ˈtwɛn.ti/</p>
+ <summary><strong>Ahab Complex (2020)</strong> (noun)</summary>
+ <p><em>pronunciation:</em> /ˈeɪ.hæb ˈkɒm.plɛks twɛn.ti ˈtwɛn.ti/</p>
 
 1. A persistent, identity‑defining fixation on the 2020 election loss, characterized by continual pursuit of new procedural, rhetorical, or symbolic “sightings” of potential reversal despite the certified outcome.
 2. A political analogue to Captain Ahab’s pursuit of the white whale in Herman Melville’s <em>Moby‑Dick</em>, wherein the chase becomes more important than the attainable objective.
 3. The narrative pattern in which each audit, lawsuit, recount, seizure, or clerical irregularity is treated as another glimpse of the whale’s spout — a reason to resume or intensify the pursuit.
 
-  <p><em>origin:</em> Coined in Ralphian commentary drawing structural parallels between Melville’s depiction of obsession and Donald Trump’s continued focus on the 2020 election.</p>
+ <p><em>origin:</em> Coined in Ralphian commentary drawing structural parallels between Melville’s depiction of obsession and Donald Trump’s continued focus on the 2020 election.</p>
 
-  <p><em>notes:</em> Often referenced alongside the quotation from <em>Moby‑Dick</em>, “All my means are sane; my motive and my object mad,” used here to illustrate the contrast between procedural actions and the unattainable goal.</p>
+ <p><em>notes:</em> Often referenced alongside the quotation from <em>Moby‑Dick</em>, “All my means are sane; my motive and my object mad,” used here to illustrate the contrast between procedural actions and the unattainable goal.</p>
 
-  <p><em>cross‑reference:</em> See also <a href="#dumbassedness">dumbassedness</a>, <a href="#institutional-overreachery">institutional overreachery</a>.</p>
+ <p><em>cross‑reference:</em> See also <a href="#dumbassedness">dumbassedness</a>, <a href="#institutional-overreachery">institutional overreachery</a>.</p>
 </details>
 
 <!-- B -->
@@ -106,6 +106,21 @@ Related terms:
 
 </details>
 
+<details markdown='1'><summary><strong>Cinderella Ballroom</strong></summary>
+
+Cin·​der·​el·​la ball·​room | \ ˌsin-də-ˈre-lə \ ˈbȯl-ˌrüm , -ˌru̇m \
+
+noun
+
+Catherine Rampell’s nickname for Donald Trump’s ballroom, a gold encrusted "Saddam Husssein palace" big bloated, wart built on top of the demolished White House East Wing.
+
+Source: [Rampell: 'Not since Cinderella has someone been so delighted about entering a ballroom' / MS NOW](https://www.ms.now/katy-tur/watch/rampell-not-since-cinderella-has-someone-been-so-delighted-about-entering-a-ballroom-2500246083860)
+
+`The Moment with Katy Tur • May 15, 2026
+President Trump continues to plan the construction of his triumphal arch and massive White House ballroom despite Americans' economic concerns amid soaring inflation. Co-host of MS NOW's "The Weekend: Primetime" Catherine Rampell, University of Michigan Professor of Economics Justin Wolfers and former Governor of Ohio John Kasich join Katy Tur to analyze the symbolism behind the monuments.`
+
+</details>
+
 <!-- D -->
 ## D
 
@@ -134,11 +149,11 @@ Related terms:
 </details>
 
 <details id="dumbassedness">
-  <summary><strong>dumbassedness</strong> (noun)</summary>
-  dumbassedness
+ <summary><strong>dumbassedness</strong> (noun)</summary>
+ dumbassedness
 noun
-  <p><em>pronunciation:</em> / ˈdəm‑ˌba‑səd‑nəs /</p>
-  dumb·ass·ed·ness \ ˈdəm‑ˌba‑səd‑nəs \
+ <p><em>pronunciation:</em> / ˈdəm‑ˌba‑səd‑nəs /</p>
+ dumb·ass·ed·ness \ ˈdəm‑ˌba‑səd‑nəs \
 
 1. the quality or state of engaging in behavior that ignores evidence, experience, or basic common sense, often with great confidence
 2. a persistent pattern of decisions marked by preventable error, misplaced certainty, or enthusiastic misunderstanding
@@ -160,15 +175,15 @@ prudence, sound judgment, competence, sense
 
 > In a moment of pure dumbassedness, she attempted to fix the server by “just rebooting everything.”
 
-  </details>
+ </details>
 
 <!-- F -->
 ## F
 
 <details id="flying-fortress">
-  <summary><strong>Flying Fortress</strong> (noun)</summary>
-  <p><em>pronunciation:</em> fly·​ing for·​tress | \ ˈflī-iŋ  ˈfȯr-trəs  \</p>
-  
+ <summary><strong>Flying Fortress</strong> (noun)</summary>
+ <p><em>pronunciation:</em> fly·​ing for·​tress | \ ˈflī-iŋ ˈfȯr-trəs \</p>
+ 
 Boeing VC-25 is a military version of the Boeing 747 airliner, modified for presidential transport and commonly operated by the United States Air Force (USAF) as Air Force One, the call sign of any U.S. Air Force aircraft carrying the president of the United States.
 
 The presidential air transport fleet consists of two specially configured Boeing 747-200B's — tail numbers 28000 and 29000 — with the Air Force designation VC-25. When the president is aboard either aircraft, or any Air Force aircraft, the radio call sign is "Air Force One."
@@ -179,15 +194,15 @@ Accommodations for the president include an executive suite consisting of a stat
 
 Two galleys provide up to 100 meals at one sitting. Six passenger lavatories, including disabled access facilities, are provided as well as a rest area and mini-galley for the aircrew. The VC-25 also has a compartment outfitted with medical equipment and supplies for minor medical emergencies. 
 
-    <p><em>origin:</em> Presidential Air Force One</p>
+  <p><em>origin:</em> Presidential Air Force One</p>
 <!--
-  <p><em>cross‑reference:</em> See also <a href="#dumbassedness">dumbassedness</a>.</p>
+ <p><em>cross‑reference:</em> See also <a href="#dumbassedness">dumbassedness</a>.</p>
 -->
 </details>
 
 <details id="flying-palace">
-  <summary><strong>Flying Palace</strong> (noun)</summary>
-  <p><em>pronunciation:</em> fly·​ing pal·​ace | \ ˈflī-iŋ  ˈpa-ləs  \</p>
+ <summary><strong>Flying Palace</strong> (noun)</summary>
+ <p><em>pronunciation:</em> fly·​ing pal·​ace | \ ˈflī-iŋ ˈpa-ləs \</p>
 
 A Boeing 747-8 luxury upfitted by the Qatari royal family for their personal use. The US$400 million bribe was gifted to Donald Trump, not the Trump Administration, to use as it's new Air Force One.
 
@@ -197,7 +212,7 @@ It has a fucking chandelier!
 
 <p><em>origin:</em> Presidential Air Force One</p>
 <!--
-  <p><em>cross‑reference:</em> See also <a href="#dumbassedness">dumbassedness</a>.</p>
+ <p><em>cross‑reference:</em> See also <a href="#dumbassedness">dumbassedness</a>.</p>
 -->
 </details>
 
@@ -238,7 +253,7 @@ Related terms:
 <details markdown='1' id="paycheck-diversity"><summary>Paycheck Diversity</summary>
 
 (noun)
-pay·​check di·​ver·​si·​ty | \ ˈpā-ˌchek  də-ˈvər-sə-tē \
+pay·​check di·​ver·​si·​ty | \ ˈpā-ˌchek də-ˈvər-sə-tē \
 | \ 
 
 paycheck diversity
@@ -262,16 +277,26 @@ Related terms:
 
 </details>
 
+<!-- T -->
+## T
+
+<details markdown='1'><summary>Trump Fatigue Syndrome</summary>
+
+<p><em>pronunciation:</em>ˈtrəmp fa·​tigue | \ fə-ˈtēg syn·​drome | \ ˈsin-ˌdrōm</p>
+
+</details>
+
 <!-- W -->
 ## W
 
+
 <details id="writ-of-common-sense">
-  <summary><strong>writ of common sense</strong> (noun)</summary>
-  <p><em>pronunciation:</em> /rɪt əv ˈkɒmən sɛns/</p>
+ <summary><strong>writ of common sense</strong> (noun)</summary>
+ <p><em>pronunciation:</em> /rɪt əv ˈkɒmən sɛns/</p>
 
 1. A hypothetical legal instrument invoked when institutional behavior defies basic reasoning.
 2. A rhetorical device used to highlight the absence of practical judgment.
 
-  <p><em>origin:</em> Appears in constitutional commentary and satirical legal analysis.</p>
+ <p><em>origin:</em> Appears in constitutional commentary and satirical legal analysis.</p>
 </details>
 
