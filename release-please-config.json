@@ -1,0 +1,4 @@
+{
+    skip-github-release: true,
+    skip-github-pull-request: true
+}
