@@ -108,7 +108,7 @@ Related terms:
 
 <details markdown='1'><summary><strong>Cinderella Ballroom</strong></summary>
 
-Cin·​der·​el·​la ball·​room | \ ˌsin-də-ˈre-lə \ ˈbȯl-ˌrüm , -ˌru̇m \
+Cin·​der·​el·​la ball·​room \| \ ˌsin-də-ˈre-lə \ ˈbȯl-ˌrüm , -ˌru̇m \
 
 noun
 
@@ -182,7 +182,7 @@ prudence, sound judgment, competence, sense
 
 <details id="flying-fortress">
  <summary><strong>Flying Fortress</strong> (noun)</summary>
- <p><em>pronunciation:</em> fly·​ing for·​tress | \ ˈflī-iŋ ˈfȯr-trəs \</p>
+ <p><em>pronunciation:</em> fly·​ing for·​tress \| \ ˈflī-iŋ ˈfȯr-trəs \</p>
  
 Boeing VC-25 is a military version of the Boeing 747 airliner, modified for presidential transport and commonly operated by the United States Air Force (USAF) as Air Force One, the call sign of any U.S. Air Force aircraft carrying the president of the United States.
 
@@ -253,8 +253,8 @@ Related terms:
 <details markdown='1' id="paycheck-diversity"><summary>Paycheck Diversity</summary>
 
 (noun)
-pay·​check di·​ver·​si·​ty | \ ˈpā-ˌchek də-ˈvər-sə-tē \
-| \ 
+pay·​check di·​ver·​si·​ty \| \ ˈpā-ˌchek də-ˈvər-sə-tē \
+\| \ 
 
 paycheck diversity
 noun
@@ -282,7 +282,7 @@ Related terms:
 
 <details markdown='1'><summary>Trump Fatigue Syndrome</summary>
 
-<p><em>pronunciation:</em>ˈtrəmp fa·​tigue | \ fə-ˈtēg syn·​drome | \ ˈsin-ˌdrōm</p>
+<p><em>pronunciation:</em>ˈtrəmp fa·​tigue \| \ fə-ˈtēg syn·​drome \| \ ˈsin-ˌdrōm</p>
 
 </details>
 
