@@ -19,7 +19,25 @@ The telephone numbers below have called and there is an empty person on the othe
 [^12]: @RalphHightower: 🚫 denotes [Verizon](https://www.verizon.com/) spam filter blocked call
 
 | Telephone Number | Location | Date Time[^11]<sup>,</sup>[^12] | Caller | Social Media |
-|---|---|---|---|---|
+|---:|:---|---:|:---|---|
+| [\+1 (561) 930-9487](tel:+15619309487) | FL. Boca Raton | 2026-12-05 10:50 AM | #SPIT [HireQuest](https://hirequest.com/) | ~ |
+| [\+1 (854) 442-1981](tel:+18544421981) | SC. Clio | 2026-12-03 02:47 PM | | ~ |
+| [\+1 (803) 848-8027](tel:+18038488027) | SC. Sumter | 2026-12-02 08:14 AM | [McLeod Health](https://www.mcleodhealth.org/) | ~ |
+| [\+1 (803) 991-7591](tel:+18039917591) | SC. North Augusta | 2026-12-01 06:58 PM | | ~ |
+| [\+1 (803) 266-2675](tel:+18032662675) | SC. Williston | 2026-12-01 04:07 PM | Odom Nadine (EDGAR WHITE) | ~ |
+| [\+1 (803) 547-9973](tel:+18035479973) | SC. Fort Mill | 2026-12-01 12:59 PM | John & Kathy Moellman (KATHLEEN M MOELLMAN) | ~ |
+| [\+1 (803) 618-7216](tel:+18036187216) | SC. Johnston | 2026-12-01 11:48 AM | — | ~ |
+| [\+1 (843) 557-0332](tel:+18435570332) | SC. Charleston | 2026-12-01 11:35 AM | BENJAMIN ROBINSON | ~ |
+| [\+1 (803) 496-2111](tel:+18034962111) | SC. Holly Hill | 2026-12-01 09:25 AM | Heidelberg MTL (CHRIS M MARTIN) | ~ |
+| [\+1 (803) 283-2242](tel:+18032832242) | SC. Lancaster | 2026-12-01 07:43 AM | Rayfort Stewart (R STEWARD) | ~ |
+| [\+1 (864) 760-0977](tel:+18647600977) | SC. Anderson | 2026-11-30 05:32 PM | C Waters (CHRIS WALTERS) | ~ |
+| [\+1 (843) 428-5855](tel:+18434285855) | SC. Conway | 2026-11-28 12:49 PM | JUNE H JOHNSON | ~ |
+| [\+1 (864) 720-2724](tel:+18647202724) | SC. Greenville | 2026-11-25 04:21 PM | Segra | ~ |
+| [\+1 (571) 794-7145](tel:+15717947145) | DC. Washington | 2026-11-25 10:05 AM | #TaxFraud In Bound | ~ |
+| [\+1 (877) 202-4761](tel:+18772024761) | TF. Toll Free | 2026-11-25 10:05 AM | #TaxFraud Out Bound | ~ |
+| [\+1 (803) 881-0623](tel:+18038810623) | SC. Columbia | 2026-11-24 04:25 PM | — | ~ |
+| [\+1 (803) 684-4157](tel:+18036844157) | SC. York | 2026-11-24 11:31 AM | MARK C LECHNER | ~ |
+| [\+1 (803) 746-6215](tel:+18037466215) | SC. Lake Wylie | 2026-11-23 12:04 PM | — | ~ |
 | [\+1 (803) 405-7671](tel:+18034057671) | SC. Newberry | 2026-11-17 11:43 AM | [Newberry Hospital](https://www.newberryhealth.org/) ([NEWBERRY COUNTY](https://www.newberrycounty.gov/)) | ~ |
 | [\+1 (803) 485-3875](tel:+18034853875) | SC. Manning | 2026-11-12 11:51 AM | (SC. Summerton) | ~ |
 | [\+1 (803) 865-4669](tel:+18038654669) | SC. Columbia | 2026-11-11 09:34 AM | Provident Health | ~ |
