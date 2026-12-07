@@ -34,9 +34,9 @@
     "anti-trump"
   ],
   "devDependencies": {
-    "semantic-release": "^26.0.2",
-    "markdownlint-cli2-action": "^v25.1.0",
-    "markdownlint-cli2": "^0.24.2"
+    "semantic-release",
+    "markdownlint-cli2-action",
+    "markdownlint-cli2"
   },
   "dependencies": {
     "npm": "^12.2.3"
