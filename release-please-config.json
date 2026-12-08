@@ -1,4 +1,4 @@
 {
-    skip-github-release: true,
-    skip-github-pull-request: true
+    "skip-github-release": true,
+    "skip-github-pull-request": true
 }
