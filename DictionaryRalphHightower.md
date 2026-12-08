@@ -116,8 +116,9 @@ Catherine Rampell’s nickname for Donald Trump’s ballroom, a gold encrusted "
 
 Source: [Rampell: 'Not since Cinderella has someone been so delighted about entering a ballroom' / MS NOW](https://www.ms.now/katy-tur/watch/rampell-not-since-cinderella-has-someone-been-so-delighted-about-entering-a-ballroom-2500246083860)
 
-`The Moment with Katy Tur • May 15, 2026
-President Trump continues to plan the construction of his triumphal arch and massive White House ballroom despite Americans' economic concerns amid soaring inflation. Co-host of MS NOW's "The Weekend: Primetime" Catherine Rampell, University of Michigan Professor of Economics Justin Wolfers and former Governor of Ohio John Kasich join Katy Tur to analyze the symbolism behind the monuments.`
+The Moment with Katy Tur • May 15, 2026
+
+President Trump continues to plan the construction of his triumphal arch and massive White House ballroom despite Americans' economic concerns amid soaring inflation. Co-host of MS NOW's "The Weekend: Primetime" Catherine Rampell, University of Michigan Professor of Economics Justin Wolfers and former Governor of Ohio John Kasich join Katy Tur to analyze the symbolism behind the monuments.
 
 </details>
 
