@@ -1,48 +1,49 @@
 name: release-please.yml – Automate releases with Conventional Commit Messages.
 on:
-    push:
-        branches:
-            - main
-    
+  push:
+    branches:
+      - main
+
 permissions:
-    actions: none
-    attestations: none
-    checks: none
-    contents: none
-    deployments: none
-    id-token: none
-    issues: none
-    discussions: none
-    packages: none
-    pages: none
-    pull-requests: none
-    repository-projects: none
-    security-events: none
-    statuses: none
-    
+  actions: none
+  attestations: none
+  checks: none
+  contents: none
+  deployments: none
+  id-token: none
+  issues: none
+  discussions: none
+  packages: none
+  pages: none
+  pull-requests: none
+  repository-projects: none
+  security-events: none
+  statuses: none
+
 jobs:
-    release-please:
-        runs-on: ubuntu-latest
-        permissions:
-            contents: write
-            pull-requests: write
-            issues: write
-            statuses: write
-            id-token: write
+  release-please:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
 
     steps:
-        - name: Harden Runner
-          uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
-           with:
-                egress-policy: audit
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
 
-            - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
-               with:
-                    # this assumes that you have created a personal access token
-                    # (PAT) and configured it as a GitHub action secret named
-                    # `MY_RELEASE_PLEASE_TOKEN` (this secret name is not important).
-                    token: ${{ secrets.GITHUB_TOKEN }}
-                    # this is a built-in strategy in release-please, see "Action Inputs"
-                    # for more options
-                    release-type: simple
-                    config-file: release-please-config.json
+      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        with:
+          contents: write
+          pull-requests: write
+          issues: write
+          # this assumes that you have created a personal access token
+          # (PAT) and configured it as a GitHub action secret named
+          # `MY_RELEASE_PLEASE_TOKEN` (this secret name is not important).
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # this is a built-in strategy in release-please, see "Action Inputs"
+          # for more options
+          release-type: simple
+          config-file: release-please-config.json
