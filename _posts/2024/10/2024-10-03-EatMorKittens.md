@@ -19,18 +19,18 @@ title: "Eat Mor' Kittens"
 Sep 15, 2024 #jdvance #trump #2024election
 Republican VP nominee JD Vance discusses Donald Trump’s debate performance, false claims about Haitian immigrants, abortion and health care during an interview with Meet the Press.
 
-» Subscribe to NBC News: http://nbcnews.to/SubscribeToNBC
-» Watch more NBC video: http://bit.ly/MoreNBCNews
+» Subscribe to NBC News: https://nbcnews.to/SubscribeToNBC
+» Watch more NBC video: https://bit.ly/MoreNBCNews
 
 NBC News Digital is a collection of innovative and powerful news brands that deliver compelling, diverse and engaging news stories. NBC News Digital features NBCNews.com, MSNBC.com, TODAY.com, Nightly News, Meet the Press, Dateline, and the existing apps and digital extensions of these respective properties. We deliver the best in breaking news, live video coverage, original journalism and segments from your favorite NBC News Shows.
 
 Connect with NBC News Online!
 NBC News App: https://apps.nbcnews.com/mobile
 Breaking News Alerts: https://link.nbcnews.com/join/5cj/bre...
-Visit NBCNews.Com: http://nbcnews.to/ReadNBC
-Find NBC News on Facebook: http://nbcnews.to/LikeNBC
-Follow NBC News on Twitter: http://nbcnews.to/FollowNBC
-Follow NBC News on Instagram: http://nbcnews.to/InstaNBC
+Visit NBCNews.Com: https://nbcnews.to/ReadNBC
+Find NBC News on Facebook: https://nbcnews.to/LikeNBC
+Follow NBC News on Twitter: https://nbcnews.to/FollowNBC
+Follow NBC News on Instagram: https://nbcnews.to/InstaNBC
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/kRh6598RmHM?si=8eSm6_pmrmJCXHkb&amp;start=1814" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -49,7 +49,7 @@ Watch 24/7 coverage of breaking news and live events on ABC News Live:  • LIVE
 
 Watch full episodes of World News Tonight with David Muir here:  • ABC World News Tonight with David Mui...  
 
-Read ABC News reports online: http://abcnews.go.com
+Read ABC News reports online: https://abcnews.go.com
 
 ABC News is the home to the #1 evening newscast “World News Tonight” with David Muir, “Good Morning America,” “20/20,” “Nightline,” “This Week” with George Stephanopoulos, “ABC News Live Prime” with Linsey Davis, plus the daily news podcast “Start Here.”
 

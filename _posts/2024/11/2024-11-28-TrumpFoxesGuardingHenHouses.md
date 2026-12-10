@@ -45,7 +45,7 @@ Source: Conversation with Copilot, 11/28/2024
 (4) Elon Musk's [X](https://x.com/) claims ownership of user accounts in [InfoWars](https://www.infowars.com/) sale dispute with [The Onion](https://wwwtheonion.com/). https://www.techspot.com/news/105749-elon-musk-x-challenges-infowars-sale-claims-ownership.html.
 (5) Elon Musk Claims ‘Superior Ownership’ Over [Alex Jones InfoWars](https://www.infowars.com/) [X](https://x.com/) Accounts as [The Onion Pursues Acquisition](https://www.msn.com/en-us/money/companies/elon-musk-claims-superior-ownership-over-alex-jones-infowars-x-accounts-as-the-onion-pursues-acquisition/ar-AA1uOuKG).
 (6) Elon Musk Claims [X](https://x.com/) Owns All User Accounts in a New Filing, Amidst the [Onion's InfoWars Purchase]( https://www.techtimes.com/articles/308480/20241127/elon-musk-claims-x-owns-all-user-accounts-new-filing-amidst-onions-infowars-purchase.htm).
-(7) undefined. http://observermedia.com/terms.
+(7) undefined. https://observermedia.com/terms.
 
 Vivek Ramaswamy is a prominent entrepreneur and investor involved in several companies. Here are the key ones:
 
@@ -150,22 +150,22 @@ Source: Conversation with Copilot, 11/28/2024
 
 Story by Tami Luhby, CNN. November 28, 2024.
 
-- **[Supreme Court](http://www.supremecourtus.gov/) Rulings**: Elon Musk and Vivek Ramaswamy plan to use recent [Supreme Court](http://www.supremecourtus.gov/) decisions to reduce federal regulations, but experts argue these rulings might actually complicate their efforts.
+- **[Supreme Court](https://www.supremecourt.gov/) Rulings**: Elon Musk and Vivek Ramaswamy plan to use recent [Supreme Court](https://www.supremecourt.gov/) decisions to reduce federal regulations, but experts argue these rulings might actually complicate their efforts.
 - **Regulatory Challenges**: Overturning existing regulations requires a lengthy administrative process, including public comments and justifications, which could take years and face legal challenges.
 - **Staff Reductions**: Musk and Ramaswamy's proposal to cut federal workers could backfire, as these staffers are essential for reviewing and changing regulations.
 - **Conflicts of Interest**: Both Musk and Ramaswamy have business interests that would benefit from fewer regulations, raising concerns about potential conflicts of interest.
 
-Elon Musk and Vivek Ramaswamy intend to lean on two recent [Supreme Court](http://www.supremecourtus.gov/) rulings that they argue will make it easier to tear up a multitude of federal regulations.
+Elon Musk and Vivek Ramaswamy intend to lean on two recent [Supreme Court](https://www.supremecourt.gov/) rulings that they argue will make it easier to tear up a multitude of federal regulations.
 
 The duo, who [President-elect Donald Trump](https://www.donaldjtrump.com/) named to lead the newly formed Department of Government Efficiency, known as DOGE, point to the decisions in West Virginia v. Environmental Protection Agency in 2022 and in Loper Bright Enterprises v. Raimondo earlier this year, both of which limited federal agencies’ regulatory authority.
 
 However, multiple legal and regulatory experts told CNN that Musk and Ramaswamy are misinterpreting the decisions, which could actually make it harder to overturn existing rules.
 
-“These recent [Supreme Court](http://www.supremecourtus.gov/) rulings won’t make their life easier in reducing the stock of existing regulations,” said James Broughel, senior fellow at the [Competitive Enterprise Institute](https://cei.com/), a free-market think tank that aims to reduce regulations. Decisions “like Loper Bright work against them,” he said.
+“These recent [Supreme Court](https://www.supremecourt.gov/) rulings won’t make their life easier in reducing the stock of existing regulations,” said James Broughel, senior fellow at the [Competitive Enterprise Institute](https://cei.com/), a free-market think tank that aims to reduce regulations. Decisions “like Loper Bright work against them,” he said.
 
 #### Major rulings
 
-In the Loper Bright ruling, the justices overturned long-standing judicial precedent that required courts to give deference to federal agencies’ rulemaking when a law is ambiguous, with the new decision meaning that courts will give more scrutiny to the regulatory moves the executive branch is making. In the [West Virginia](https://wv.gov/) case, the [Supreme Court](http://www.supremecourtus.gov/) cut back agencies’ power to address issues of major economic and political significance when [Congress](https://www.congress.gov/) hasn’t explicitly given the agencies those authorities.
+In the Loper Bright ruling, the justices overturned long-standing judicial precedent that required courts to give deference to federal agencies’ rulemaking when a law is ambiguous, with the new decision meaning that courts will give more scrutiny to the regulatory moves the executive branch is making. In the [West Virginia](https://wv.gov/) case, the [Supreme Court](https://www.supremecourt.gov/) cut back agencies’ power to address issues of major economic and political significance when [Congress](https://www.congress.gov/) hasn’t explicitly given the agencies those authorities.
 
 “Together, these cases suggest that a plethora of current federal regulations exceed the authority [Congress](https://www.congress.gov/) has granted under the law,” Musk and Ramaswamy, who have many business ventures that would benefit from fewer regulations, wrote in a recent op-ed in [The Wall Street Journal](https://www.wsj.com/). “DOGE will present this list of regulations to [President Trump](https://www.donaldjtrump.com/), who can, by executive action, immediately pause the enforcement of those regulations and initiate the process for review and rescission. This would liberate individuals and businesses from illicit regulations never passed by Congress and stimulate the U.S. economy.”
 

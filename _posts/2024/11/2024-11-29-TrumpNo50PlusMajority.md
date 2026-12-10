@@ -11,7 +11,7 @@ title: 'Trump Lost His Fifty-plus Percent Victory. He Can Try to Rule Like a Kin
 ---
 
 
-## [Trump Has Lost His Popular-Vote Majority](http://nymag.com/intelligencer/article/election-results-show-trump-has-lost-popular-vote-majority.html?)
+## [Trump Has Lost His Popular-Vote Majority](https://nymag.com/intelligencer/article/election-results-show-trump-has-lost-popular-vote-majority.html?)
 
 Story by Ed Kilgore. November 29, 2024.
 
