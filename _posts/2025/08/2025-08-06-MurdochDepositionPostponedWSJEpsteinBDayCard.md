@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Deadline –  Legal Blog, Jordan Rubin, Wall Street Journal (WSJ), organizations, companies, Dow Jones – Trusted News & Data, News Corp, foreign countries, state local governments, political parties, Trumpian Party, Democrat Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, President of the United States (POTUS), Senate, House of Representatives, White House (WH), President Donald Trump (45), President Donald Trump (47), Donald J Trump, President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, criminal associates, crime partners, Jeffrey Epstein, human trafficking, sex trafficking, pedophile]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-08-06 8:15 PM
 #excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -30,7 +30,7 @@ Among the reasons the [president](https://www.whitehouse.gov/)’s lawyers had c
 
 > *Among the reasons the [president](https://www.whitehouse.gov/)’s lawyers had cited in seeking the quick deposition was the 94-year-old civil defendant’s health.*
 
-The [president](https://www.whitehouse.gov/)’s civil complaint was filed in Florida federal court against [Dow Jones & Company Inc.](https://www.dowjones.com/), which publishes the [Journal](https://www.wsj.com/); [News Corp.](http://newscorp.com/), which owns [Dow Jones](https://www.dowjones.com/); Murdoch, director and majority owner of [News Corp.](http://newscorp.com/); [News Corp.](http://newscorp.com/) CEO Robert Thomson; and the [Journal](https://www.wsj.com/) reporters on the story, Khadeeja Safdar and Joseph Palazzolo.
+The [president](https://www.whitehouse.gov/)’s civil complaint was filed in Florida federal court against [Dow Jones & Company Inc.](https://www.dowjones.com/), which publishes the [Journal](https://www.wsj.com/); [News Corp.](https://newscorp.com/), which owns [Dow Jones](https://www.dowjones.com/); Murdoch, director and majority owner of [News Corp.](https://newscorp.com/); [News Corp.](https://newscorp.com/) CEO Robert Thomson; and the [Journal](https://www.wsj.com/) reporters on the story, Khadeeja Safdar and Joseph Palazzolo.
 
 [That story](https://www.wsj.com/politics/trump-jeffrey-epstein-birthday-letter-we-have-certain-things-in-common-f918d796?gaa_at=eafs&gaa_n=ASWzDAg3zXc0PZ6R159c8B_Nk7NTjlUZYGu-eTJcCLYaRnU2q9pZEjHGCtqe&gaa_ts=687e43cd&gaa_sig=DxKiAsWEZrzyxHAnioY4JWjIpd989E3g29tR4vGxEqiIZ6tYjjqjm7u0unOhPHk3eJgmHf1PoNbFRv78SkcGXQ%3D%3D), published last month, described what the paper called a “bawdy” letter bearing [Trump](https://www.donaldjtrump.com/)’s name that was part of a collection of letters given to Epstein by friends of the now-deceased financier for his 50th birthday in 2003 (before his first arrest in 2006). Epstein ded in 2019 while being held on [sex trafficking charges](https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors), in what the medical examiner [ruled a suicide](https://www.pbs.org/newshour/nation/medical-examiner-dismisses-doubts-about-epstein-autopsy).
 
@@ -52,7 +52,7 @@ Subscribe to the [Deadline: Legal Newsletter](https://link.msnbc.com/join/5ck/ms
 - [Reuters](https://www.reuters.com/)
 - [Public Broadcasting System (PBS)](https://www.pbs.org/)
 - [Dow Jones & Company Inc.](https://www.dowjones.com/)
-- [News Corp.](http://newscorp.com/)
+- [News Corp.](https://newscorp.com/)
 - organizations 
 - companies
 - foreign countries 
@@ -74,7 +74,7 @@ Subscribe to the [Deadline: Legal Newsletter](https://link.msnbc.com/join/5ck/ms
         - [FPC Bryan](https://www.bop.gov/locations/institutions/bry/)
     - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)

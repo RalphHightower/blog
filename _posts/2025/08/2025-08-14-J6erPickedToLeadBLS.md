@@ -104,7 +104,7 @@ If [Tillis](https://www.tillis.senate.gov/) sticks to that position — and [sen
                 - [Deputy Director Dan Bongino — FBI](https://www.fbi.gov/about/leadership-and-structure/deputy-director-dan-bongino)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
             - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-            - [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/)
+            - [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/)
 - bribery 
 - grifter
 - tariffs

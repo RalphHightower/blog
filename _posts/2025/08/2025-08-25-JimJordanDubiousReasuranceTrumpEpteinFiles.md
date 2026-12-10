@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, The Rachel Maddow Show, MaddowBlog, Steve Benen, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, organizations, universities, Home / The Ohio State University, companies, foreign countries, state local governments, political parties, Democrat Party, Trumpian Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Northern District of Florida / Northern District of Florida, Federal Bureau of Prisons (BOP), Federal Bureau of Prisons (BOP), FCI Tallahassee, FPC Bryan, Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, House of Representatives, Jim Jordan (T-OH4), House Judiciary Committee Republicans /, The Chairman / House Judiciary Committee Republicans, President of the United States (POTUS), White House (WH), Trump crime family, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Office of the Deputy Attorney General / Office of the Deputy Attorney General, Todd Blanche / LinkedIn, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con artist, crime, cryptocurrency, criminal associates, criminal businesses, criminal media, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-08-25 2:45 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -22,7 +22,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
 
 Late last week, as my MSNBC colleague [Jordan Rubin reported](https://www.msnbc.com/deadline-white-house/deadline-legal-blog/ghislaine-maxwell-todd-blanche-doj-transcripts-audio-rcna226676) reported, the [administration](https://www.whitehouse.gov/administration/) released transcripts and audio recordings of the interview and — wouldn’t you know it? — Maxwell said exactly what the [White House](https://www.whitehouse.gov/) wanted to hear. “I never witnessed the [president](https://www.whitehouse.gov/) in any inappropriate setting in any way. The [president](https://www.whitehouse.gov/) was never inappropriate with anybody,” she said. “In the times that I was with him, he was a gentleman in all respects.”
 
-Given that Maxwell seems to be desperately looking for a [Trump](https://www.donaldjtrump.com/) pardon, her comments were difficult to accept at face value. That said, for [House Judiciary Committee](http://judiciary.house.gov/) [Chairman](http://judiciary.house.gov/the-committee/the-chairman) [Jim Jordan (T-OH4)](https://jordan.house.gov/), it apparently wasn’t obvious at all.
+Given that Maxwell seems to be desperately looking for a [Trump](https://www.donaldjtrump.com/) pardon, her comments were difficult to accept at face value. That said, for [House Judiciary Committee](https://judiciary.house.gov/) [Chairman](https://judiciary.house.gov/the-committee/the-chairman) [Jim Jordan (T-OH4)](https://jordan.house.gov/), it apparently wasn’t obvious at all.
 
 “This confirms what we all knew,” [Jordan](https://jordan.house.gov/) told [Faux News](https://www.foxnews.com/) the day after the transcript was released. “We knew [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) didn’t do anything wrong here. He said that repeatedly. This transcript is the whole transcript, and it confirms that. So I think there’s nothing there, it seems, based on what we got from the interview of Ms. Maxwell.”
 
@@ -64,13 +64,13 @@ The [congressman](https://jordan.house.gov/) has repeatedly said he didn’t kno
         - [FPC Bryan](https://www.bop.gov/locations/institutions/bry/)
     - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [Jim Jordan (T-OH4)](https://jordan.house.gov/)
-- [House Judiciary Committee Republicans /](http://judiciary.house.gov/)
-- [The Chairman / House Judiciary Committee Republicans](http://judiciary.house.gov/the-committee/the-chairman)
+- [House Judiciary Committee Republicans /](https://judiciary.house.gov/)
+- [The Chairman / House Judiciary Committee Republicans](https://judiciary.house.gov/the-committee/the-chairman)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump crime family 

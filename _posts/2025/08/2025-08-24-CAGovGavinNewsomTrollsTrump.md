@@ -40,7 +40,7 @@ Another [Faux News](https://www.foxnews.com/) host, [Trace Gallagher](https://ww
 
 [Newsom](https://www.gov.ca.gov/about/) obviously cannot ride this train all the way to the [White House](https://www.whitehouse.gov/). But his new routine represents a rare foray by a politician from a largely milquetoast and earnest party toward something playful, transgressive and edgy. The real challenge ahead for [Newsom](https://www.gov.ca.gov/about/) and his colleagues is to carve out something of their own that excites the public.
 
-[Zeeshan Aleem](https://www.msnbc.com/author/zeeshan-aleem-ncpn1235332) is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). Previously, he worked at [Vox](https://www.vox.com/), [HuffPost](https://www.huffpost.com/) and [Politico](https://www.politico.com/), and he has also been published in, among other places, [The New York Times](https://www.nytimes.com/), [The Atlantic](https://www.theatlantic.com/), [The Nation](https://www.thenation.com/), and [The Intercept](https://theintercept.com/).
+[Zeeshan Aleem](https://www.msnbc.com/author/zeeshan-aleem-ncpn1235332) is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). Previously, he worked at [Vox](https://www.vox.com/), [HuffPost](https://www.huffpost.com/) and [Politico](https://www.politico.com/), and he has also been published in, among other places, [The New York Times](https://www.nytimes.com/), [The Atlantic](https://www.theatlantic.com/), [The Nation](https://www.thenation.com/), and [The Intercept](https://theintercept.com/).,
 
 
 ### 'Talk about snowflakes': The right-wing meltdown over Newsom's new social media style
@@ -96,8 +96,8 @@ Order our new book, join our Substack, and more by clicking here: https://linktr
 - media
     - [MSNBC](https://www.msnbc.com/)
         - [Zeeshan Aleem](https://www.msnbc.com/author/zeeshan-aleem-ncpn1235332)
-- [Mary Trump Media](http://www.youtube.com/@MaryTrumpMedia)
-- [I've Had It Podcast](http://www.youtube.com/@ivehaditpodcast)
+- [Mary Trump Media](https://www.youtube.com/@MaryTrumpMedia)
+- [I've Had It Podcast](https://www.youtube.com/@ivehaditpodcast)
 - organizations 
 - [Nobel Prize](https://www.nobelprize.org/)
     - [Nobel Peace Prize](https://www.nobelpeaceprize.org/)

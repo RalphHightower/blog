@@ -7,7 +7,7 @@ date: 2025-08-20 9:24 PM
 #image: 'BASEURL/assets/blog/img/.png'
 #description:
 #permalink:
-title: Trump’s Authoritarianism Experiment in Washington, D.C. to Export to Blue Cities, States"
+title: "Trump’s Authoritarianism Experiment in Washington, D.C. to Export to Blue Cities, States"
 ---
 
 
@@ -86,9 +86,9 @@ I am sympathetic to how hard it is to be a [Democrat](https://www.democrats.org/
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)

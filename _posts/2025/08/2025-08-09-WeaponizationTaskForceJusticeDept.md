@@ -64,8 +64,8 @@ I have some bad news for anybody who believed any of these claims.
 Dec 8, 2024  #trump #trumpadministration #politics
 President-elect Donald Trump sits down with Kristen Welker for an exclusive and wide-ranging interview on Meet the Press.
 
-» Subscribe to NBC News: http://nbcnews.to/SubscribeToNBC
-» Watch more NBC video: http://bit.ly/MoreNBCNews
+» Subscribe to NBC News: https://nbcnews.to/SubscribeToNBC
+» Watch more NBC video: https://bit.ly/MoreNBCNews
 
 NBC News Digital is a collection of innovative and powerful news brands that deliver compelling, diverse and engaging news stories. NBC News Digital features NBCNews.com, MSNBC.com, TODAY.com, Nightly News, Meet the Press, Dateline, and the existing apps and digital extensions of these respective properties.  We deliver the best in breaking news, live video coverage, original journalism and segments from your favorite NBC News Shows.
 

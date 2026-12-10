@@ -27,7 +27,7 @@ Thanks to a [radical offensive](https://www.msnbc.com/rachel-maddow-show/maddowb
 
 In an interview that was [published online](https://www.youtube.com/watch?v=cpQCbrObsbw) two weeks ago, the [Missouri [Trumpian congressman](https://burlison.house.gov/) appeared on a conservative media outlet and referenced his belief that giant humans once existed. As [Meidas Touch News reported](https://meidasnews.com/news/gop-oversight-member-suggests-smithsonian-hiding-bones-of-giants), [Burlison](https://burlison.house.gov/) specifically said he would appear at “a conference focused on fringe topics including the biblical Nephilim — figures in Genesis that some interpret as the giant offspring of angels and human women.”
 
-After an exchange about angels and [“interdimensional travel,”](https://www.rawstory.com/eric-burlison-2673871421/) [Burlison](https://burlison.house.gov/) added that he believed the [Smithsonian](http://www.si.edu/) might be hiding skeletal evidence that would prove the existence of past giants — and he hoped to use his role on the [House Oversight Committee](https://oversight.house.gov/) to investigate this further.
+After an exchange about angels and [“interdimensional travel,”](https://www.rawstory.com/eric-burlison-2673871421/) [Burlison](https://burlison.house.gov/) added that he believed the [Smithsonian](https://www.si.edu/) might be hiding skeletal evidence that would prove the existence of past giants — and he hoped to use his role on the [House Oversight Committee](https://oversight.house.gov/) to investigate this further.
 
 This week, one of the GOP congressman’s colleagues made some related comments. [The Hill reported](https://thehill.com/homenews/house/5451464-luna-lawmakers-evidence-interdimensional-beings/?tbref=hp):
 
@@ -89,7 +89,7 @@ Four people (Pedro Pascal, Woody Harrelson, Kate McKinnon, Meryl Streep) share t
 - [Trumpian Party](https://www.gop.com/) 
 - companies 
 - universities 
-- [Smithsonian Institution](http://www.si.edu/)
+- [Smithsonian Institution](https://www.si.edu/)
 - foreign countries 
 - state, local governments 
 - [Minnesota State Government (MN)](https://www.mn.gov/)
