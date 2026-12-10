@@ -67,7 +67,7 @@ Hayes Brown is a writer and editor for [MSNBC Daily](https://www.msnbc.com/), wh
 - [National Cancer Act of 1971 - NCI](https://www.cancer.gov/about-nci/overview/history/national-cancer-act-1971)
 - [National Institutes of Health (NIH)](https://www.nih.gov/)
 - [National Institute for Occupational Safety and Health (NIOSH)](https://www.cdc.gov/niosh/)
-- [National Institute of Allergy and Infectious Diseases (NIAID)](http://www.niaid.nih.gov/)
+- [National Institute of Allergy and Infectious Diseases (NIAID)](https://www.niaid.nih.gov/)
 - [National Institute of Arthritis, Musculoskeletal and Skin Diseases (NIAMS)](https://www.niams.nih.gov/)
 - [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/)
 - [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/)

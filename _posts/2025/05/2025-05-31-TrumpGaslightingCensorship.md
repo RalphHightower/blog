@@ -25,11 +25,11 @@ By Anthony L. Fisher, Senior Editor, [MSNBC Daily](https://www.msnbc.com/)
 
 [Health and Human Services](https://www.hhs.gov/) [Secretary](https://www.hhs.gov/about/leadership/robert-kennedy.html) [Robert F. Kennedy, Jr](https://www.msnbc.com/opinion/msnbc-opinion/rfk-jr-hhs-vaccines-covid-bird-flu-moderna-rcna209745) — who during the 2024 campaign frequently cosplayed as a [free speech](https://constitution.congress.gov/constitution/amendment-1/) activist and a victim of censorship — said on a podcast Tuesday that he might bar government scientists from publishing in some of the most venerable and respected, peer-reviewed medical journals. “They’re all corrupt,” [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) claimed, citing the fact that they sometimes publish studies that are funded by pharmaceutical companies. [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) also said he’d like to create an in-house publication, a nifty way of controlling what government-employed scientists publish. Already, [Dr. Kevin Hall](https://www.msnbc.com/top-stories/latest/rfk-jr-censorship-national-institutes-of-health-rcna201881), a nutrition scientist at the [National Institutes of Health](https://www.nih.gov/), resigned last month, [citing censorship of his work](https://x.com/KevinH_PhD/status/1912611967493177674) “because of agency concerns that it did not appear to fully support preconceived narratives of my agency’s leadership about ultra-processed food addiction.”
 
-In an [interview with CNBC on Wednesday](https://www.cnbc.com/video/2025/05/28/watch-cnbcs-full-interview-with-education-secretary-linda-mcmahon.html), [Education](https://www.ed.gov/) [Secretary Linda McMahon](http://www.ed.gov/about/ed-organization/meet-secretary-of-education) was asked about the administration’s intent to cancel all federal grants to [Harvard University](https://www.harvard.edu/) — upwards of \$9 billion in research funding. The secretary’s reply was telling: “Universities should continue to be able to do research as long as they’re abiding by the laws and in sync, I think, with the administration and what the administration is trying to accomplish.”
+In an [interview with CNBC on Wednesday](https://www.cnbc.com/video/2025/05/28/watch-cnbcs-full-interview-with-education-secretary-linda-mcmahon.html), [Education](https://www.ed.gov/) [Secretary Linda McMahon](https://www.ed.gov/about/ed-organization/meet-secretary-of-education) was asked about the administration’s intent to cancel all federal grants to [Harvard University](https://www.harvard.edu/) — upwards of \$9 billion in research funding. The secretary’s reply was telling: “Universities should continue to be able to do research as long as they’re abiding by the laws and in sync, I think, with the administration and what the administration is trying to accomplish.”
 
 The [free speech tourists](https://www.msnbc.com/opinion/msnbc-opinion/trump-vance-free-speech-phonies-first-amendment-rcna163102) of the [Trump administration](https://www.msnbc.com/opinion/msnbc-opinion/free-speech-supreme-court-sullivan-v-new-york-times-wynn-rcna192110) probably know this already — which is why it’s fair to call it gaslighting — but it is not the mission of academic institutions to be “in sync” with any presidential administration. They’re supposed to be bastions of free thought and inquiry, and though many ([especially Harvard](https://www.thefire.org/news/harvard-gets-worst-score-ever-fires-college-free-speech-rankings)) [haven’t kept to those principles](https://www.vox.com/the-big-idea/2016/12/13/13931524/free-speech-pen-america-campus-censorship) in recent decades, it’s hard to fathom how blackmailing colleges into ideological submission could possibly further anyone’s rights to freedom of expression.
 
-Moreover, [McMahon](http://www.ed.gov/about/ed-organization/meet-secretary-of-education)’s justification for sanctions on [Harvard](https://www.harvard.edu/) — that the university violated the [Civil Rights Act of 1964](https://www.archives.gov/milestone-documents/civil-rights-act) by insufficiently policing antisemitism on its campus — is remarkable insincerity.
+Moreover, [McMahon](https://www.ed.gov/about/ed-organization/meet-secretary-of-education)’s justification for sanctions on [Harvard](https://www.harvard.edu/) — that the university violated the [Civil Rights Act of 1964](https://www.archives.gov/milestone-documents/civil-rights-act) by insufficiently policing antisemitism on its campus — is remarkable insincerity.
 
 For starters, just this week the [administration](https://www.whitehouse.gov/administration/) promoted Kingsley Wilson — [who posted multiple antisemitic conspiracy theories](https://www.timesofisrael.com/us-official-who-promoted-antisemitic-conspiracies-appointed-pentagon-press-secretary/) last year — to [Defense Department](https://www.defense.gov/) press secretary. On Thursday, [Trump](https://www.donaldjtrump.com/) announced his nomination of former far-right podcast host [Paul Ingrassia](https://www.linkedin.com/in/paul-ingrassia-22b05810b/) to lead the [U.S. Office of Special Counsel](https://osc.gov/). [Ingrassia](https://www.linkedin.com/in/paul-ingrassia-22b05810b/), [in 2023](https://x.com/PaulIngrassia/status/1801961225833570790), advocated for conservatives to welcome “dissident voices” like antisemitic white nationalist Nick Fuentes [into the larger MAGA movement](https://paulingrassia.substack.com/p/free-nick-fuentes?).
 
@@ -109,9 +109,9 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)
@@ -138,7 +138,7 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
 - [Robert F Kennedy Jr](https://www.hhs.gov/about/leadership/robert-kennedy.html)
-- [Meet the Secretary of Education / U.S. Department of Education](http://www.ed.gov/about/ed-organization/meet-secretary-of-education)
+- [Meet the Secretary of Education / U.S. Department of Education](https://www.ed.gov/about/ed-organization/meet-secretary-of-education)
 - Nick Fuentes
 - Kingsley Wilson
 - censorship 

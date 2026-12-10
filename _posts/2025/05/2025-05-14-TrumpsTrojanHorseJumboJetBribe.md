@@ -20,7 +20,7 @@ By Dan De Luce, Tom Winter, Laura Strickler, Courtney Kube and Gordon Lubold
 
 Converting a [Qatari](https://hukoomi.gov.qa/)-owned 747 jet into a new [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) for [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) would involve installing multiple top-secret systems, cost over \$1 billion and take years to complete, three aviation experts told [NBC News](https://www.nbcnews.com/). 
 
-They said that accepting the 13-year-old jet would likely cost U.S. taxpayers hundreds of millions of dollars over time, noting that refurbishing the commercial plane would exceed its current value of \$400 million. The project might also not be completed by the end of [Trump](https://www.donaldjtrump.com/)’s term in 2029, at which time the plane is expected to be handed over to [Trump](https://www.donaldjtrump.com/)’s [presidential library foundation](http://www.trumplibrary.gov/).
+They said that accepting the 13-year-old jet would likely cost U.S. taxpayers hundreds of millions of dollars over time, noting that refurbishing the commercial plane would exceed its current value of \$400 million. The project might also not be completed by the end of [Trump](https://www.donaldjtrump.com/)’s term in 2029, at which time the plane is expected to be handed over to [Trump](https://www.donaldjtrump.com/)’s [presidential library foundation](https://www.trumplibrary.gov/).
 
 [Richard Aboulafia](https://www.aerodynamicadvisory.com/team/richard-aboulafia), an analyst and consultant on commercial and military aviation, said he thought turning the [Qatari](https://hukoomi.gov.qa/) jetliner into [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) would cost billions and take years. 
 
@@ -44,7 +44,7 @@ It would then have to be fitted with costly, sophisticated systems for secure go
 
 Installing the new systems could push the project into the 2030s, according to [Aboulafia](https://www.aerodynamicadvisory.com/team/richard-aboulafia), who said that equipping the plane with midair refueling capability alone would be “enormously time-consuming.” 
 
-The [White House](https://www.whitehouse.gov/) has said the jet would be handed over to [Trump](https://www.donaldjtrump.com/)’s [presidential library foundation](http://www.trumplibrary.gov/) by the end of his term, in January 2029. That would presumably require the removal of all the sensitive government equipment installed on the aircraft.
+The [White House](https://www.whitehouse.gov/) has said the jet would be handed over to [Trump](https://www.donaldjtrump.com/)’s [presidential library foundation](https://www.trumplibrary.gov/) by the end of his term, in January 2029. That would presumably require the removal of all the sensitive government equipment installed on the aircraft.
 
 [Trump](https://www.donaldjtrump.com/) could override current [Air Force security rules](https://www.af.mil/) but usually employees working on presidential aircraft or similar sensitive projects need a high-level security clearance, known as a “Yankee White” clearance, according to an industry member who asked not to be named. In the past, [Boeing](https://www.boeing.com/) has struggled to find enough workers with the necessary security clearances to do the work.
 
@@ -77,7 +77,7 @@ Gordon Lubold is a national security reporter for [NBC News](https://www.nbcnews
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -119,8 +119,8 @@ Gordon Lubold is a national security reporter for [NBC News](https://www.nbcnews
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -207,7 +207,7 @@ Gordon Lubold is a national security reporter for [NBC News](https://www.nbcnews
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -233,8 +233,8 @@ Gordon Lubold is a national security reporter for [NBC News](https://www.nbcnews
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

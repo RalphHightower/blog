@@ -43,7 +43,7 @@ But [Qatar](https://hukoomi.gov.qa/) has offered the [U.S.](https://www.usa.gov/
 
 [Qatar](https://hukoomi.gov.qa/) is now free to court high net worth individuals from around the world [and a secure Islamic banking infrastructure](https://investqatar.ft.com/article/qatars-new-value-proposition-a-wealth-of-opportunities). [Qatar](https://hukoomi.gov.qa/)’s [Investment Authority](https://www.qia.qa/), which invests more than half a trillion dollars in projects around the globe, continues to secure deals. Not wanting to be outdone by [Saudi Arabia](https://my.gov.sa/) or [UAE](https://u.ae/), which have also inked major economic deals with [Trump](https://www.donaldjtrump.com/), the [White House](https://www.whitehouse.gov/) announced more than \$200 billion of economic deals with [Qatar](https://hukoomi.gov.qa/), including the sale of 210 [Boeing](https://www.boeing.com/) aircraft.
 
-On April 30, 1840, the [Sultana](https://www.mei.edu/sites/default/files/mei_library/pdf/23681.pdf#:~:text=Similarly%2C%20April%2030%20of%20this%20year%20marks,and%20commercial%20mission%20to%20the%20United%20States.), a vessel sent by the sultan of [Oman](https://www.oman.om/), arrived in [New York](https://www.ny.gov/). It was laden with gifts meant for the personal use of President Martin Van Buren. There were two Arabian stud horses, gold mounted swords, Persian carpets and other luxury items. The ship’s arrival caused a political crisis for Van Buren who, in the middle of a re-election campaign, was caught between not wanting to offend the sultan and not wanting to take emoluments from a foreign power. [Congress](https://www.congress.gov/) eventually agreed to accept the gifts on behalf of the government of the [United States](https://www.usa.gov=). The horses were sold (including one to a former member of Andrew Jackson’s Cabinet) and other items became a part of the future collections of the [Smithsonian](https://www.si.edu/). To avoid a constitutional crisis, perhaps [Trump](https://www.donaldjtrump.com/) could cite the Van Buren precedent and offer to sell the plane and add the proceeds to the [U.S. Treasury](https://home.treasury.gov/).
+On April 30, 1840, the [Sultana](https://www.mei.edu/sites/default/files/mei_library/pdf/23681.pdf#:~:text=Similarly%2C%20April%2030%20of%20this%20year%20marks,and%20commercial%20mission%20to%20the%20United%20States.), a vessel sent by the sultan of [Oman](https://www.oman.om/), arrived in [New York](https://www.ny.gov/). It was laden with gifts meant for the personal use of President Martin Van Buren. There were two Arabian stud horses, gold mounted swords, Persian carpets and other luxury items. The ship’s arrival caused a political crisis for Van Buren who, in the middle of a re-election campaign, was caught between not wanting to offend the sultan and not wanting to take emoluments from a foreign power. [Congress](https://www.congress.gov/) eventually agreed to accept the gifts on behalf of the government of the [United States](https://www.usa.gov/). The horses were sold (including one to a former member of Andrew Jackson’s Cabinet) and other items became a part of the future collections of the [Smithsonian](https://www.si.edu/). To avoid a constitutional crisis, perhaps [Trump](https://www.donaldjtrump.com/) could cite the Van Buren precedent and offer to sell the plane and add the proceeds to the [U.S. Treasury](https://home.treasury.gov/).
 
 As for [Qatar](https://hukoomi.gov.qa/), offering [Trump](https://www.donaldjtrump.com/) a plane may not turn out to be as deft of an investment and [Qatar](https://hukoomi.gov.qa/)’s original intent could have been misunderstood. A few days after the story broke, the prime minister of [Qatar](https://hukoomi.gov.qa/) explained that the gift was actually meant to be a “[“government-to-government transaction.”](https://www.cnn.com/2025/05/14/politics/qatari-prime-minister-boeing-air-force-one-cnntv)” [Qatar](https://hukoomi.gov.qa/)’s government seems aware that too obvious of an attempt to influence [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) could open [Qatar](https://hukoomi.gov.qa/) up to the risk of again being out of favor when Republicans are no longer in control.
 
@@ -54,7 +54,7 @@ Allen Fromherz is a professor of Middle East, Gulf and Mediterranean history at 
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -96,8 +96,8 @@ Allen Fromherz is a professor of Middle East, Gulf and Mediterranean history at 
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -184,7 +184,7 @@ Allen Fromherz is a professor of Middle East, Gulf and Mediterranean history at 
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -210,8 +210,8 @@ Allen Fromherz is a professor of Middle East, Gulf and Mediterranean history at 
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 
