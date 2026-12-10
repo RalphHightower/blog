@@ -31,7 +31,7 @@ I use [5 Calls](https://www.5calls.org/)[^11] to contact my legislators, but I f
 | **Aiken/Barnwell Office** |
 | 1930 University Parkway, Suite 1600 <br /> Aiken, SC  29801 <br /> Phone: [803) 642-6416](tel:+18036426416) <br /> Fax: [803) 642-6418](tel:+18036426418) |
 
-[^21]: @RalphHightower: I made a personal vow on September 9, 2009 to never vote for [Wilson](https//joewilson.house.gov/) when he embarrassed [South Carolina](https://www.sc.gov/) on national TV, even when he ran with no opposition. 
+[^21]: @RalphHightower: I made a personal vow on September 9, 2009 to never vote for [Wilson](https://joewilson.house.gov/) when he embarrassed [South Carolina](https://www.sc.gov/) on national TV, even when he ran with no opposition. 
 
 | [Graham, Lindsey (T-SC)](https://www.lgraham.senate.gov/)[^22] |
 |---|
@@ -83,7 +83,7 @@ I rarely ask myself questions like “How proud are you to be an [American](http
 
 First off, the “my country, right or wrong” brand of patriotism never made sense to me. Why couldn’t I be ashamed of some of [America](https://www.usa.gov/)’s immutable sins — centuries of chattel slavery and the ethnic cleansing of [Native Americans](https://www.bia.gov/) come to mind — while also feeling a sense of pride in the country’s ability to consistently evolve for the better? Why can’t I be both mortified at the bloody, history-changing stupidity that was [George W. Bush](https://www.georgewbushlibrary.gov/)’s [Iraq](https://ur.gov.iq/) [War](https://www.cfr.org/timeline/iraq-war) and proud that both of my grandfathers fought the Nazis in World War II?
 
-But I still can’t really get a sense of where I fall on the patriotism spectrum based strictly on historical events. When I think of what makes me uniquely proud to be an [American](https://www.usa.gov/), it’s things like the generally accepted reverence for the [Constitution](https://constitution.congress.gov/). We don’t do kings. Our government has checks and balances. Bad actors can be removed from office.
+But I still can’t really get a sense of where I fall on the patriotism spectrum based strictly on historical events. When I think of what makes me uniquely proud to be an [American](https://www.usa.gov/), it’s things like the generally accepted reverence for the [Constitution](https://constitution.congress.gov/constitution/). We don’t do kings. Our government has checks and balances. Bad actors can be removed from office.
 
 I’m proud of [America](https://www.usa.gov/)’s tradition of freedom of speech that to this day is considered radical even in much of the “free world.” Our [First Amendment](https://constitution.congress.gov/constitution/amendment-1/) protects the right to express so-called offensive speech — be it worthless, rancid hate speech or politically unpopular agitation for civil rights. The freedom to express both poles of thought and everything in between is what makes the [First Amendment](https://constitution.congress.gov/constitution/amendment-1/) so radical — and so just.
 
@@ -124,13 +124,13 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
     - [State of Alaska](https://www.alaska.gov/)
 - Federal Government 
 - [Declaration of Independence](https://www.archives.gov/founding-docs/declaration)
-    - [Constitution of the United States](https://constitution.congress.gov/)
+    - [Constitution of the United States](https://constitution.congress.gov/constitution/)
     - [First Amendment](https://constitution.congress.gov/constitution/amendment-1/)
     - [2024 Presidential Election Results – Federal Election Commission (FEC)](https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Bureau of Indian Affairs](https://www.bia.gov/)
     - [National Center for Biotechnology Information](https://www.ncbi.nlm.nih.gov/)
     - [U.S. National Park Service](https://www.nps.gov/)
@@ -153,9 +153,9 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Air Force](https://www.af.mil/)
             - [Joint Base Andrews](https://www.jba.af.mil/)
@@ -166,7 +166,7 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
             - [U.S. Navy](https://www.navy.mil/)
             - [National Guard](https://www.nationalguard.mil/)
             - [U.S. Space Command](https://www.spacecom.mil/)
-    - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+    - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -249,7 +249,7 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

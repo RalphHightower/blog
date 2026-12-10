@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live, Rachel Maddow Blog / The Rachel Maddow Show - MSNBC, Steve Benen, Ministry of Truth – HarperCollins, Wall Street Journal (WSJ), Axios, NBC News, CBS News, ABC News, The Des Moines Register - Des Moines Iowa News and Sports, The New Republic, Breaking News Latest News and Videos / CNN, Jake Tapper - Anchor and Chief Washington Correspondent / CNN, organizations, House Freedom Caucus, companies, Dow Jones – Trusted News & Data, News Corp, foreign countries, state local governments, political parties, Trumpian Party, Democrat Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Southern District of Florida / United States District Court, Department of Justice (DOJ), Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Ron Johnson (T-WI), House of Representatives, Ralph Norman (T-SC5), Marjorie Taylor Greene (T-GA14), Barry Loudermilk (T-GA11), Buddy Carter (T-GA1), Monica De La Cruz (T-TX15), Wesley Hunt (T-TX38), Morgan Lutrell (T-TX8), Michael McCaul (T-TX19), Thomas Massie (T-KY4), Andy Ogles (T-TN5), Jim McGovern (D-MA2), House Rules Committee, President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, criminal associates, crime partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-15 7:02 PM
 #excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -58,7 +58,7 @@ Or put another way, as many congressional [Republicans](https://www.gop.com/) [s
 - [House Freedom Caucus](https://freedomcaucus.org/)
 - companies
 - [Dow Jones – Trusted News & Data](https://www.dowjones.com/)
-- [News Corp](http://newscorp.com/)
+- [News Corp](https://newscorp.com/)
 - foreign countries 
 - state, local governments
 - political parties 
@@ -72,7 +72,7 @@ Or put another way, as many congressional [Republicans](https://www.gop.com/) [s
     - [Department of Justice (DOJ)](https://www.justice.gov/)
    - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Ron Johnson (T-WI)](https://www.ronjohnson.senate.gov/)

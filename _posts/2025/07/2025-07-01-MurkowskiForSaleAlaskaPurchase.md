@@ -18,11 +18,11 @@ title: "Klondike Kickback: Senator Lisa Murkowski (T-AK) Sold Her Soul to the De
 July 1, 2025, 1:43 PM EDT
 By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
-Around this time eight years ago, [House](https://www.house.gov/) [Republicans](https://www.gop.com/) had already passed a right-wing heath care bill intended to “repeal and replace” the [Affordable Care Act](http://housedocs.house.gov/energycommerce/ppacacon.pdf), but [Senate](https://www.senate.gov/) [Republicans](https://www.gop.com/) were struggling to keep their members in line. [Lisa Murkowski (T-AK)](https://www.murkowski.senate.gov/), in particular, said she simply couldn’t get on board.
+Around this time eight years ago, [House](https://www.house.gov/) [Republicans](https://www.gop.com/) had already passed a right-wing heath care bill intended to “repeal and replace” the [Affordable Care Act](https://housedocs.house.gov/energycommerce/ppacacon.pdf), but [Senate](https://www.senate.gov/) [Republicans](https://www.gop.com/) were struggling to keep their members in line. [Lisa Murkowski (T-AK)](https://www.murkowski.senate.gov/), in particular, said she simply couldn’t get on board.
 
 To win her over, [GOP](https://www.gop.com/) leaders came up with a variety of ideas intended to help [Alaskans](https://www.alaska.gov/) so they wouldn’t feel the punishments that [Republicans](https://www.gop.com/) were eager to impose on the rest of the country. The [proposed carve-outs and schemes](https://www.msnbc.com/rachel-maddow-show/gop-eyes-special-side-deal-buy-key-senators-health-care-vote-msna1023011) were even given memorable, albeit unflattering, nicknames: “Alaska Purchase,” “Klondike Kickback” and, my personal favorite, “Polar Payoff.”
 
-The core of the party’s offer was simple: If [Murkowski](https://www.murkowski.senate.gov/) let [Republicans](https://www.gop.com/) repeal [Obamacare](http://housedocs.house.gov/energycommerce/ppacacon.pdf), [GOP](https://www.gop.com/) leaders would agree to let [Alaska](https://www.alaska.gov/) keep [Obamacare](http://housedocs.house.gov/energycommerce/ppacacon.pdf).
+The core of the party’s offer was simple: If [Murkowski](https://www.murkowski.senate.gov/) let [Republicans](https://www.gop.com/) repeal [Obamacare](https://housedocs.house.gov/energycommerce/ppacacon.pdf), [GOP](https://www.gop.com/) leaders would agree to let [Alaska](https://www.alaska.gov/) keep [Obamacare](https://housedocs.house.gov/energycommerce/ppacacon.pdf).
 
 It didn’t work. [Murkowski](https://www.murkowski.senate.gov/) remained unconvinced, and she ultimately helped derail the gambit and rescue the country’s health care system.
 
@@ -70,7 +70,7 @@ If, [as expected](https://www.msnbc.com/rachel-maddow-show/maddowblog/senate-rep
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
     - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
@@ -98,11 +98,11 @@ If, [as expected](https://www.msnbc.com/rachel-maddow-show/maddowblog/senate-rep
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -182,7 +182,7 @@ If, [as expected](https://www.msnbc.com/rachel-maddow-show/maddowblog/senate-rep
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

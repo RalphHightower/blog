@@ -101,7 +101,7 @@ But I won’t. I’ll say I told you so. And then I’ll get to work on cleaning
         - [S.1582 - 119th Congress (2025-2026): GENIUS Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/senate-bill/1582)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [House Budget Committee ](https://budget.house.gov/)
             - [U.S. House Committee on Financial Services](https://financialservices.house.gov/)

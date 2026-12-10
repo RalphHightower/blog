@@ -17,7 +17,7 @@ title: "Trump Crime Family: Latest Trump Branded Product to Shill"
 July 7, 2025, 7:23 PM EDT
 By Hannah Holland, [MSNBC](https://www.msnbc.com/) producer
 
-Last week, while much of the country was focused on [the sweeping legislative bill](https://www.nbcnews.com/politics/congress/house-final-vote-trump-big-beautiful-bill-republicans-rcna216626) that will affect every single American in one way or another, [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) debuted a fragrance that he calls [Victory 45-47](https://gettrumpfragrances.com/products/victory-47-the-trump-perfume-for-women). [Trump](https://www.donaldjtrump.com/) made the announcement on [Truth Social](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/posts/114774905224497775), where he urged Americans to go buy it: “Get yourself a bottle, and don’t forget to get one for your loved ones too. Enjoy, have fun, and keep winning!”
+Last week, while much of the country was focused on [the sweeping legislative bill](https://www.nbcnews.com/politics/congress/house-final-vote-trump-big-beautiful-bill-republicans-rcna216626) that will affect every single American in one way or another, [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) debuted a fragrance that he calls [Victory 45-47](https://gettrumpfragrances.com/products/victory-47-the-trump-perfume-for-women). [Trump](https://www.donaldjtrump.com/) made the announcement on [Truth Social](https://truthsocial.com/@realDonaldTrump/posts/114774905224497775), where he urged Americans to go buy it: “Get yourself a bottle, and don’t forget to get one for your loved ones too. Enjoy, have fun, and keep winning!”
 
 > *Get yourself a bottle, and don’t forget to get one for your loved ones too. Enjoy, have fun, and keep winning!* <br /><br />[Donald Trump](https://www.donaldjtrump.com/,)'s pitch for victory 45-47 fragrance on truth social
 
@@ -65,7 +65,7 @@ Hannah Holland is a producer for MSNBC's "Velshi" and editor for the "Velshi Ban
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
     - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
@@ -93,11 +93,11 @@ Hannah Holland is a producer for MSNBC's "Velshi" and editor for the "Velshi Ban
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -180,7 +180,7 @@ Hannah Holland is a producer for MSNBC's "Velshi" and editor for the "Velshi Ban
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

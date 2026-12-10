@@ -25,11 +25,11 @@ The [so-called birthright citizenship case](https://www.msnbc.com/top-stories/la
 
 Consolidated from [three cases](https://news.northwestern.edu/stories/2025/05/northwestern-legal-experts-on-scotus-oral-arguments-on-birthright-citizenship) in which [lower courts](https://www.uscourts.gov/) stayed implementation of [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/)’s [executive order revoking the U.S. Constitution’s guarantee of birthright citizenship](https://constitution.congress.gov/constitution/amendment-14/), the case involved only the question of whether [lower court judges](https://www.uscourts.gov/) can issue nationwide injunctions. But at oral argument, the [justices](https://www.supremecourt.gov/) couldn’t help themselves, wading repeatedly into the question of [birthright citizenship](https://constitution.congress.gov/constitution/amendment-14/) itself, thus lending legitimacy to a once-fringe conservative theory.
 
-The [Constitution](https://constitution.congress.gov/) couldn’t be clearer. [Section 1 of the 14th Amendment](https://constitution.congress.gov/constitution/amendment-14/) states: “All persons born or naturalized in the [United States](https://www.usa.gov/), and subject to the jurisdiction thereof, are citizens of the [United States](https://www.usa.gov/) and of the State wherein they reside.”
+The [Constitution](https://constitution.congress.gov/constitution/) couldn’t be clearer. [Section 1 of the 14th Amendment](https://constitution.congress.gov/constitution/amendment-14/) states: “All persons born or naturalized in the [United States](https://www.usa.gov/), and subject to the jurisdiction thereof, are citizens of the [United States](https://www.usa.gov/) and of the State wherein they reside.”
 
 It’s difficult to see how fans of “originalism” could read this to mean that children born in the [United States](https://www.usa.gov/) somehow aren’t citizens — but that is exactly what [Trump](https://www.donaldjtrump.com/)’s [Justice Department](https://www.justice.gov/) argued.
 
-Keep in mind that the [14th Amendment](https://constitution.congress.gov/constitution/amendment-14=) itself arose after a civil war was fought over the question of whether slaves possess the same rights as other people in the country — and was specifically meant to counter the backlash against Black people and recalcitrance in the Southern states to treating freed slaves as equals.
+Keep in mind that the [14th Amendment](https://constitution.congress.gov/constitution/amendment-14/) itself arose after a civil war was fought over the question of whether slaves possess the same rights as other people in the country — and was specifically meant to counter the backlash against Black people and recalcitrance in the Southern states to treating freed slaves as equals.
 
 In particular, the [amendment](https://constitution.congress.gov/constitution/amendment-14/) struck back at the [Supreme Court](https://www.supremecourt.gov/)’s racist decision in the [1857 Dred Scott case](https://www.archives.gov/milestone-documents/dred-scott-v-sandford#:~:text=In%20this%20ruling%2C%20the%20U.S.,slavery%20from%20a%20Federal%20territory), in which it ruled that enslaved people weren’t citizens of the [United States](https://www.usa.gov/). The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)’s argument rested upon an outlandish conservative theory that asserts the [14th Amendment](https://constitution.congress.gov/constitution/amendment-14/)’s grant of citizenship to anyone born in the [United States](https://www.usa.gov/) is actually limited only to the children of freed slaves. It is a theory promoted by John Eastman, a law professor who was elevated from obscurity for his role in developing the bogus legal arguments used by [Trump](https://www.donaldjtrump.com/) in his attempt to overturn the results of the 2020 election. (Eastman is likely to [lose his law license](https://www.npr.org/2024/03/27/1240905447/john-eastman-trump-lawyer-california) for making these arguments about the election.)
 
@@ -43,7 +43,7 @@ In a coldly beautiful piece of legal writing, [Justice Amy Coney Barrett](https:
 
 The dissents have the better argument, because they accurately call out the problem of the [court](https://www.supremecourt.gov/)’s reluctance to rein in acts of the executive.
 
-The real reason for the [court](https://www.supremecourt.gov/)’s decision lies in its hubristic thinking that the [justices](https://www.supremecourt.gov/) really are elevated above the rest of the judiciary — not by the org chart of the [Constitution](https://constitution.congress.gov/), but by their legal acumen.
+The real reason for the [court](https://www.supremecourt.gov/)’s decision lies in its hubristic thinking that the [justices](https://www.supremecourt.gov/) really are elevated above the rest of the judiciary — not by the org chart of the [Constitution](https://constitution.congress.gov/constitution/), but by their legal acumen.
 
 > *In their eagerness to convert themselves from being a court of last resort to a court of only resort, the [justices](https://www.supremecourt.gov/) do the country a disservice.*
 
@@ -53,7 +53,7 @@ This was aptly revealed in [Chief Justice John Roberts](https://www.supremecourt
 
 This view is startlingly myopic.
 
-It’s myopic because issues like [birthright citizenship](https://constitution.congress.gov/constitution/amendment-14/) are national by definition — they’re fundamental interpretations of the [Constitution](https://constitution.congress.gov/) affecting all [Americans](https://www.usa.gov/). When they arise in a specific case, it’s critical that a [lower court](https://www.uscourts.gov/) be able to freeze the status quo until there is enough time to fully litigate the issues. That’s exactly what an injunction does — it freezes the status quo to make sure irreparable harm doesn’t occur before the legality of the controversy can be properly litigated.
+It’s myopic because issues like [birthright citizenship](https://constitution.congress.gov/constitution/amendment-14/) are national by definition — they’re fundamental interpretations of the [Constitution](https://constitution.congress.gov/constitution/) affecting all [Americans](https://www.usa.gov/). When they arise in a specific case, it’s critical that a [lower court](https://www.uscourts.gov/) be able to freeze the status quo until there is enough time to fully litigate the issues. That’s exactly what an injunction does — it freezes the status quo to make sure irreparable harm doesn’t occur before the legality of the controversy can be properly litigated.
 
 It’s also myopic because [Roberts](https://www.supremecourt.gov/about/justices.aspx)’ idea of speed is on [Supreme Court](https://www.supremecourt.gov/) time. Sure, taking a month to decide to hear a case and — in the case of [birthright citizenship](https://constitution.congress.gov/constitution/amendment-14/) — another month or more to decide might be fast by high court standards, but in the real world it’s forever. Too much harm across the country can occur while [Roberts and his fellow justices](https://www.supremecourt.gov/) use their version of a “fast track.”
 
@@ -76,7 +76,7 @@ Shan Wu is a legal analyst and former federal prosecutor who served as counsel t
     - [Los Angeles](https://lacity.gov/)
         - [Ethics Commission, City / City of Los Angeles](https://lacity.gov/directory/ethics-commission-city)
 - Federal Government 
-    - [Constitution of the United States](https://constitution.congress.gov/)
+    - [Constitution of the United States](https://constitution.congress.gov/constitution/)
         - [U.S. Constitution - Article II / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-2/)
         - [U.S. Constitution - Article III / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-3/)
         - [First Amendment](https://constitution.congress.gov/constitution/amendment-1/)
@@ -91,7 +91,7 @@ Shan Wu is a legal analyst and former federal prosecutor who served as counsel t
         - Ketanji Brown Jackson 
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
     - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
@@ -119,11 +119,11 @@ Shan Wu is a legal analyst and former federal prosecutor who served as counsel t
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -203,7 +203,7 @@ Shan Wu is a legal analyst and former federal prosecutor who served as counsel t
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)
