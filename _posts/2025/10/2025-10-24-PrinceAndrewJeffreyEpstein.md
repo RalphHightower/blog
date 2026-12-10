@@ -48,7 +48,7 @@ British lawmakers have a tricky path to navigate as outrage grows among their co
 
 For years the [royal family](https://www.royal.uk/) and palace aides, believing [Andrew](https://www.royal.uk/prince-andrew)’s denials, deferred to the prince. But the issue of action on [Andrew](https://www.royal.uk/prince-andrew) is no longer a question of if but when and who — whether it will be lawmakers or the [royals](https://www.royal.uk/) themselves who draw a line, and whether he will lose his grand mansion, his titles or both.
 
-Autumn Brewington is an opinion editor at [MSNBC Daily](https://www.msnbc.com/). She was previously an opinion editor at [The Washington Post](https://www.washingtonpost.com/), where she oversaw the op-ed page for seven years, and has also edited at The [Wall Street Journal](https://www.wsj.com/) and [Lawfare](https://www.lawfaremedia.org/). She launched The Post's royal newsletter and writes about the British royal family on [Substack](http://autumnbrewington.substack.com/).
+Autumn Brewington is an opinion editor at [MSNBC Daily](https://www.msnbc.com/). She was previously an opinion editor at [The Washington Post](https://www.washingtonpost.com/), where she oversaw the op-ed page for seven years, and has also edited at The [Wall Street Journal](https://www.wsj.com/) and [Lawfare](https://www.lawfaremedia.org/). She launched The Post's royal newsletter and writes about the British royal family on [Substack](https://autumnbrewington.substack.com/).
 
 ----
 - media

@@ -37,7 +37,7 @@ Twitter:   / thedailyshow
 Facebook:   / thedailyshow  
 Instagram:   / thedailyshow  
 
-Stream full episodes of The Daily Show on Paramount: http://www.paramountplus.com/thedaily...
+Stream full episodes of The Daily Show on Paramount: https://www.paramountplus.com/thedaily...
 
 Follow Comedy Central:
 Twitter:   / comedycentral  

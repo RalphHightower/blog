@@ -46,7 +46,7 @@ On that note, Halligan’s name was alone on the government side of [the docket]
 
 [Comey](https://www.fbi.gov/history/directors/james-b-comey/) is represented by experienced attorneys Patrick Fitzgerald and Jessica Carmichael.
 
-How the case unfolds will be partly up to the jurist assigned to the matter, U.S. District Judge [Michael Nachmanoff](https://www.washingtonpost.com/national-security/2025/10/07/nachmanoff-comey-judge-virginia/), a [Biden](https://bidenwhitehouse.archives.gov=) appointee. [Trump wrote on social media](https://truthsocial.com/@realDonaldTrump/posts/115270236987768479) that [Comey](https://www.fbi.gov/history/directors/james-b-comey/) “is a Dirty Cop, and always has been, but he was just assigned a Crooked Joe Biden appointed Judge, so he’s off to a very good start.”
+How the case unfolds will be partly up to the jurist assigned to the matter, U.S. District Judge [Michael Nachmanoff](https://www.washingtonpost.com/national-security/2025/10/07/nachmanoff-comey-judge-virginia/), a [Biden](https://bidenwhitehouse.archives.gov/) appointee. [Trump wrote on social media](https://truthsocial.com/@realDonaldTrump/posts/115270236987768479) that [Comey](https://www.fbi.gov/history/directors/james-b-comey/) “is a Dirty Cop, and always has been, but he was just assigned a Crooked Joe Biden appointed Judge, so he’s off to a very good start.”
 
 Subscribe to the [Deadline: Legal Newsletter](https://link.msnbc.com/join/5ck/msnbc-deadlinelegal-signup-inline) for expert analysis on the top legal stories of the week, including updates from the [Supreme Court](https://www.supremecourt.gov/) and developments in the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)’s legal cases.
 
@@ -104,7 +104,7 @@ Subscribe to the [Deadline: Legal Newsletter](https://link.msnbc.com/join/5ck/ms
         - [Senate](https://www.senate.gov/)
             - [Ted Cruz (T-TX)](https://www.cruz.senate.gov/)
             - [Adam Schiff (D-CA)](https://www.schiff.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)

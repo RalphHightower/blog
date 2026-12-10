@@ -40,12 +40,12 @@ The agency has also refused to say how it verified that gang affiliation. It is 
 
 You do not have to take the [administration](https://www.whitehouse.gov/administration/)’s excuses at face value. What we do know is that [Donald Trump](https://www.msnbc.com/donald-trump) is escalating his repression of the American people — and he’s doing it right out in the open. He wants you to grow numb to the terror they are inflicting on our streets. But Americans cannot give up the fight.
 
-Chris Hayes hosts [“All In with Chris Hayes”](http://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a Bernard Schwartz Fellow at the [New America Foundation](http://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
+Chris Hayes hosts [“All In with Chris Hayes”](https://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a Bernard Schwartz Fellow at the [New America Foundation](https://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
 
 Allison Detzel contributed.
 
 - media
-- [MSNBC News - Breaking News and News Today / Latest News](http://www.msnbc.com/)
+- [MSNBC News - Breaking News and News Today / Latest News](https://www.msnbc.com/)
     - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
         - Chris Hayes 
             - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)

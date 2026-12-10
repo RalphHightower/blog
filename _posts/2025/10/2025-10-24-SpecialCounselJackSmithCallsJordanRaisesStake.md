@@ -30,7 +30,7 @@ As for developments on Capitol Hill, [GOP](https://www.gop.com/) lawmakers remai
 
 To date, no [Republican](https://www.gop.com/) official has produced any evidence of [Smith](https://www.justice.gov/archives/sco-smith/) doing anything wrong. The party’s hysterics continue anyway.
 
-Most recently, [House Judiciary Committee](http://judiciary.house.gov/) [Chairman](http://judiciary.house.gov/the-committee/the-chairman) [Jim Jordan (T-OH4)](https://jordan.house.gov/) [sent a letter](https://www.politico.com/live-updates/2025/10/14/congress/jordan-wants-jack-smith-testimony-00607878) to the former special counsel last week to demand his closed-door testimony. This week, [Smith](https://www.justice.gov/archives/sco-smith/) said he’s ready to respond to [GOP](https://www.gop.com/) questions — but he wants the public to see his answers. [The New York Times reported](https://www.nytimes.com/live/2025/10/23/us/trump-news/07e9c340-87d9-5a84-95b7-327684ced27e?smid=url-share):
+Most recently, [House Judiciary Committee](https://judiciary.house.gov/) [Chairman](https://judiciary.house.gov/the-committee/the-chairman) [Jim Jordan (T-OH4)](https://jordan.house.gov/) [sent a letter](https://www.politico.com/live-updates/2025/10/14/congress/jordan-wants-jack-smith-testimony-00607878) to the former special counsel last week to demand his closed-door testimony. This week, [Smith](https://www.justice.gov/archives/sco-smith/) said he’s ready to respond to [GOP](https://www.gop.com/) questions — but he wants the public to see his answers. [The New York Times reported](https://www.nytimes.com/live/2025/10/23/us/trump-news/07e9c340-87d9-5a84-95b7-327684ced27e?smid=url-share):
 
 > *[Jack Smith](https://www.justice.gov/archives/sco-smith/), the former special counsel who twice indicted [Trump](https://www.donaldjtrump.com/), is asking for a public hearing following a summons from House [Republican](https://www.gop.com/)s to testify about his investigations. [Smith](https://www.justice.gov/archives/sco-smith/)’s lawyers — citing ‘many mischaracterizations’ made about his work — want to avoid a closed-door interview.*
 
@@ -123,9 +123,9 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
             - [Marsha Blackburn (T-TN)](https://www.blackburn.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [Jim Jordan (T-OH4)](https://jordan.house.gov/)
-                - [House Judiciary Committee Republicans /](http://judiciary.house.gov/)
-                - [House Judiciary Committee](http://judiciary.house.gov/)
-                - [The Chairman / House Judiciary Committee Republicans](http://judiciary.house.gov/the-committee/the-chairman)
+                - [House Judiciary Committee Republicans /](https://judiciary.house.gov/)
+                - [House Judiciary Committee](https://judiciary.house.gov/)
+                - [The Chairman / House Judiciary Committee Republicans](https://judiciary.house.gov/the-committee/the-chairman)
             - [Michael Rulli (T-OH6](https://rulli.house.gov/)
     - [2024 Presidential Election Results – Federal Election Commission (FEC)](https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)

@@ -48,20 +48,20 @@ If there is any silver lining here, it is that the targets of [Trump](https://ww
 
 But it’s been less than three weeks since [Trump](https://www.donaldjtrump.com/) made that post calling for [Comey](https://www.fbi.gov/history/directors/james-b-comey/), [James](https://ag.ny.gov/about/meet-letitia-james/) and [Sen. Adam Schiff](https://www.msnbc.com/opinion/msnbc-opinion/james-comey-plea-letitia-james-adam-schiff-rcna236392) of [California](https://www.ca.gov/) to be indicted. So far, he’s already gotten his way in two out of the three cases.
 
-Chris Hayes hosts [“All In with Chris Hayes”](http://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a Bernard Schwartz Fellow at the [New America Foundation](http://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
+Chris Hayes hosts [“All In with Chris Hayes”](https://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a Bernard Schwartz Fellow at the [New America Foundation](https://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
 
 Allison Detzel contributed.
 
 ----
 - media
-- [MSNBC News - Breaking News and News Today / Latest News](http://www.msnbc.com/)
+- [MSNBC News - Breaking News and News Today / Latest News](https://www.msnbc.com/)
     - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
         - Chris Hayes 
             - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
                 - [Penguin Press - Penguin Books](https://www.penguin.com/penguin-press-overview/)
         - Allison Detzel
 - [CNN / Breaking News, Latest News and Videos](https://www.cnn.com/)
-- [MSNBC News - Breaking News and News Today / Latest News](http://www.msnbc.com/)
+- [MSNBC News - Breaking News and News Today / Latest News](https://www.msnbc.com/)
 - [The Wall Street Journal (WSJ) - Breaking News, Business, Financial & Economic News, World News and Video](https://www.wsj.com/)
 - organizations
 - political parties

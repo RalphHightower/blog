@@ -44,7 +44,7 @@ Look, recognizing the absurdity of that doesn’t minimize the danger of [Trump]
 
 So now, a number of [Trump](https://www.donaldjtrump.com/)’s opponents are showing that it isn’t so hard to stand up to an insecure bully. Ever since he retook office, the [president](https://www.whitehouse.gov/) and his allies in [Congress](https://www.congress.gov/) have been targeting special counsel [Jack Smith](https://www.msnbc.com/rachel-maddow-show/maddowblog/jack-smith-ready-respond-gop-questions-wants-public-see-answers-rcna239538), investigating him and trying to paint him as some kind of devious criminal.
 
-On Thursday, [Smith](https://www.justice.gov/archives/sco-smith) [punched back:](https://www.msnbc.com/deadline-white-house/watch/-game-on-jack-smith-offers-to-testify-in-public-hearing-over-his-investigation-into-donald-trump-250496069628) His attorneys sent a letter to [Congress](https://www.congress.gov/) proclaiming that “[Mr. Smith](https://www.justice.gov/archives/sco-smith) respectfully requests the opportunity to testify in open hearings before the House and [Senate Judiciary Committees](http://www.judiciary.senate.gov/).”
+On Thursday, [Smith](https://www.justice.gov/archives/sco-smith) [punched back:](https://www.msnbc.com/deadline-white-house/watch/-game-on-jack-smith-offers-to-testify-in-public-hearing-over-his-investigation-into-donald-trump-250496069628) His attorneys sent a letter to [Congress](https://www.congress.gov/) proclaiming that “[Mr. Smith](https://www.justice.gov/archives/sco-smith) respectfully requests the opportunity to testify in open hearings before the House and [Senate Judiciary Committees](https://www.judiciary.senate.gov/).”
 
 In other words, [Smith](https://www.justice.gov/archives/sco-smith) is telling [Trump](https://www.donaldjtrump.com/) and his cronies that he wants to have this fight, and to have it in public. [Smith](https://www.justice.gov/archives/sco-smith) is calling their bluff because he knows that what he can expose about [Trump](https://www.donaldjtrump.com/) is far worse than anything they can do to him.
 
@@ -141,9 +141,9 @@ Allison Detzel contributed.
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)
@@ -156,7 +156,7 @@ Allison Detzel contributed.
             - [U.S. Space Command](https://www.spacecom.mil/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary](http://www.judiciary.senate.gov/)
+            - [Judiciary](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
