@@ -84,6 +84,7 @@ jobs:
             admin
             biz
             bk
+            blog
             broker
             build
             ci
