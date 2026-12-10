@@ -19,7 +19,7 @@ WASHINGTON – [President Donald Trump](https://www.whitehouse.gov/administratio
 
 On Wednesday, the [House](https://www.house.gov/) will vote [on a bill](https://issa.house.gov/sites/evo-subsites/issa.house.gov/files/evo-media-document/hr1526-updated-norra.pdf) from [Rep.](https://www.house.gov/) [Darrell Issa (T-CA48)](https://issa.house.gov/), that would restrict [federal judges](https://www.uscourts.gov/) from issuing nationwide injunctions – like the one issued by [U.S. District Judge James Boasberg](https://www.usatoday.com/story/news/politics/2025/03/24/judge-keeps-block-trump-alien-enemies-act/82635507007/) to temporarily halt the [administration](https://www.whitehouse.gov/administration/)'s efforts to deport migrants under the [Alien Enemies Act](https://www.archives.gov/milestone-documents/alien-and-sedition-acts).
 
-And in the [Senate](https://www.senate.gov/), [Judiciary Committee](http://www.judiciary.senate.gov/) Chair [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/), [introduced a bill on Monday](https://www.grassley.senate.gov/news/news-releases/grassley-introduces-legislation-to-clarify-the-scope-of-judicial-relief) that would limit judicial rulings only to the parties involved, rather than other parties that are in the same situation, "ending the practice of universal injunctions."
+And in the [Senate](https://www.senate.gov/), [Judiciary Committee](https://www.judiciary.senate.gov/) Chair [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/), [introduced a bill on Monday](https://www.grassley.senate.gov/news/news-releases/grassley-introduces-legislation-to-clarify-the-scope-of-judicial-relief) that would limit judicial rulings only to the parties involved, rather than other parties that are in the same situation, "ending the practice of universal injunctions."
 
 [House](https://www.house.gov/) [Trumpians](https://www.gop.com/) in the [Judiciary Committee](https://judiciary.house.gov/) are also [holding a hearing](https://www.youtube.com/watch?v=mFcwRdrNLeY) Tuesday to examine "judicial overreach and [Constitutional](https://constitution.congress.gov/constitution/) limits on the [federal courts](https://www.uscourts.gov/)," while their [Senate](https://www.senate.gov/) counterparts will hold a hearing Wednesday to explore legislative solutions to "the bipartisan problem of universal injunctions."
 
@@ -52,7 +52,7 @@ Acknowledging that there are not enough votes to impeach [Boasberg](https://www.
 - [House Judiciary Committee](https://judiciary.house.gov/)
 - [Darrell Issa (T-CA48)](https://issa.house.gov/)
 - [Senate](https://www.senate.gov/)
-- [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+- [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)
 - [President Donald Trump (47)](https://www.whitehouse.gov/administration/donald-j-trump/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)

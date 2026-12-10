@@ -123,7 +123,7 @@ It is still unclear if the [January 6 rioters](https://oig.justice.gov/reports/r
 |---|---|
 | [Department of Justice (DOJ)](https://www.justice.gov/) | The Department of Justice (DOJ) enforces federal laws, seeks just punishment for the guilty, and ensures the fair and impartial administration of justice. |
 | [U.S. Capitol Police](https://www.uscp.gov/) | [U.S. Capitol Police](https://www.uscp.gov/) Officers work to protect life and property, investigate criminal acts, and enforce traffic regulations on U.S. Capitol Grounds. Officers are also responsible for protecting members, officers of Congress, and their families. |
-| [U.S. Capitol Visitor Center](http://www.visitthecapitol.gov/) | Take a tour of the historic Capitol, where you can see the Crypt of the Capitol, the Rotunda, and National Statuary Hall. |
+| [U.S. Capitol Visitor Center](https://www.visitthecapitol.gov/) | Take a tour of the historic Capitol, where you can see the Crypt of the Capitol, the Rotunda, and National Statuary Hall. |
 
 - [MSNBC](https://www.msnbc.com/)
 - [CBS News](https://www.cbsnews.com/)

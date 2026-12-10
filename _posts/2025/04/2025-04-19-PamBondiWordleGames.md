@@ -21,7 +21,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
 
 [U.S. District](https://www.mdd.uscourts.gov/) [Judge Paula Xinis](https://www.mdd.uscourts.gov/paula-xinis-district-judge) gave two reasons for her conclusion in an [order](https://storage.courtlistener.com/recap/gov.uscourts.mdd.578815/gov.uscourts.mdd.578815.79.0.pdf) following Tuesday’s hearing over the [government](https://www.whitehouse.gov/)’s efforts (or lack thereof) to remedy its [illegal](https://www.supremecourt.gov/opinions/24pdf/24a949_lkhn.pdf) deportation of Abrego Garcia to [El Salvador](https://www.gob.sv/), a country to which a different judge [previously ruled](https://storage.courtlistener.com/recap/gov.uscourts.mdd.578815/gov.uscourts.mdd.578815.1.1_3.pdf) he couldn’t be sent. The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) not only sent him and others to that country without due process but specifically to a [notorious prison](https://www.usnews.com/photos/2025/04/15/photos-inside-el-salvadors-mega-prison) there.
 
-First, [Xinis](https://www.mdd.uscourts.gov/paula-xinis-district-judge) wrote, the federal [government](https://www.whitehouse.gov/) has taken more expansive facilitation efforts in the past. In a lengthy footnote (on Page 5 of her [order](https://storage.courtlistener.com/recap/gov.uscourts.mdd.578815/gov.uscourts.mdd.578815.79.0.pdf)), the [Obama](https://obamawhitehouse.archives.gov/) appointee cited several examples of the [government](https://www.whitehouse.gov/) taking international action, including bringing someone back from Haiti “with assistance from the [United States Marshal Service](http://www.usdoj.gov/marshals/), which manned the Government airplane that flew to [Haiti](https://www.primature.gouv.ht/) to retrieve” them.
+First, [Xinis](https://www.mdd.uscourts.gov/paula-xinis-district-judge) wrote, the federal [government](https://www.whitehouse.gov/) has taken more expansive facilitation efforts in the past. In a lengthy footnote (on Page 5 of her [order](https://storage.courtlistener.com/recap/gov.uscourts.mdd.578815/gov.uscourts.mdd.578815.79.0.pdf)), the [Obama](https://obamawhitehouse.archives.gov/) appointee cited several examples of the [government](https://www.whitehouse.gov/) taking international action, including bringing someone back from Haiti “with assistance from the [United States Marshal Service](https://www.usdoj.gov/marshals/), which manned the Government airplane that flew to [Haiti](https://www.primature.gouv.ht/) to retrieve” them.
 
 [Xinis](https://www.mdd.uscourts.gov/paula-xinis-district-judge)’ second and more fundamental point was that officials apparently have done “nothing” to aid in Abrego Garcia’s release as ordered by the [Supreme Court](https://www.supremecourt.gov/) last week, [which said](https://www.supremecourt.gov/opinions/24pdf/24a949_lkhn.pdf) the [government](https://www.whitehouse.gov/) had to “ensure that his case is handled as it would have been had he not been improperly sent to [El Salvador](https://www.gob.sv/).” The judge said the [administration](https://www.whitehouse.gov/administration/)’s “attempt to skirt this issue by redefining ‘facilitate’ runs contrary to law and logic.”
 
@@ -43,7 +43,7 @@ The [government](https://www.whitehouse.gov/) has [admitted](https://www.supreme
 
 | Federal Agency | Functions |
 |---|---|
-| [U.S. Marshals Service (USMS)](http://www.usdoj.gov/marshals/) | The [U.S. Marshals Service (USMS)](http://www.usdoj.gov/marshals/) provides security to the federal judiciary and manages the witness security program. It manages and sells seized or forfeited assets of criminals, is responsible for the confinement and transportation of federal prisoners who have not been turned over to the Bureau of Prisons and is the primary federal agency responsible for fugitive investigations. |
+| [U.S. Marshals Service (USMS)](https://www.usdoj.gov/marshals/) | The [U.S. Marshals Service (USMS)](https://www.usdoj.gov/marshals/) provides security to the federal judiciary and manages the witness security program. It manages and sells seized or forfeited assets of criminals, is responsible for the confinement and transportation of federal prisoners who have not been turned over to the Bureau of Prisons and is the primary federal agency responsible for fugitive investigations. |
 
 - [MSNBC](https://www.msnbc.com/)
 - [República de El Salvador](https://www.gob.sv/)
@@ -54,7 +54,7 @@ The [government](https://www.whitehouse.gov/) has [admitted](https://www.supreme
 - [Maryland](https://www.maryland.gov/)
 - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
 - [US Courts](https://www.uscourts.gov/)
-- [U.S. Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+- [U.S. Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
 - [Fourth Circuit- Maryland District Court](https://www.mdd.uscourts.gov/)
 - [Paula Xinis, District Judge / District of Maryland / United States District Court](https://www.mdd.uscourts.gov/paula-xinis-district-judge)
 - [Department of Justice (DOJ)](https://www.justice.gov/)

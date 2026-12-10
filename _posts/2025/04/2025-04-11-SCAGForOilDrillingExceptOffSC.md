@@ -44,7 +44,7 @@ According to the motion, “Although a number of coastal municipalities are part
 
 The federal government is planning to use seismic airguns to explore and evaluate thousands of square miles off our coast looking for potential oil and gas reserves beneath the ocean floor. If reserves are found, offshore oil or gas drilling would follow.
 
-Seismic testing could have a huge effect on [South Carolina](https://www.sc.gov/)’s tourism economy. The four coastal counties of [Horry](https://www.horrycountysc.gov/), [Georgetown](http://www.georgetowncountysc.org/), [Charleston](http://www.charlestoncounty.org/), and [Beaufort](https://www.beaufortcountysc.gov/) generate more than \$13.5 Billion in tourism spending every year. From 2007 to 2014, the economic value of businesses making use of ocean and coastal waters in the state grew from \$37 billion to \$44 billion, according to the most recent National Ocean Economic Program report using employment and wage data to track trends. In the same time period, jobs grew from 433,183 to 445,398. Total wages also grew from \$14.6 billion to \$17.2 billion. This economic growth results from and is reliant on, in large part, a vibrant and healthy marine ecosystem.
+Seismic testing could have a huge effect on [South Carolina](https://www.sc.gov/)’s tourism economy. The four coastal counties of [Horry](https://www.horrycountysc.gov/), [Georgetown](https://www.georgetowncountysc.org/), [Charleston](https://www.charlestoncounty.org/), and [Beaufort](https://www.beaufortcountysc.gov/) generate more than \$13.5 Billion in tourism spending every year. From 2007 to 2014, the economic value of businesses making use of ocean and coastal waters in the state grew from \$37 billion to \$44 billion, according to the most recent National Ocean Economic Program report using employment and wage data to track trends. In the same time period, jobs grew from 433,183 to 445,398. Total wages also grew from \$14.6 billion to \$17.2 billion. This economic growth results from and is reliant on, in large part, a vibrant and healthy marine ecosystem.
 
 The geophysical surveys involve blasting these acoustic pulses at the ocean floor approximately every ten seconds, twenty-four hours a day, for months at a time, producing extreme loud noises which can be audible for hundreds of kilometers and, under certain circumstances, thousands of kilometers from the source.
 
@@ -97,8 +97,8 @@ You can read the complaint [here](https://www.scag.gov/wp-content/uploads/2019/0
 - [Alan Wilson](https://www.scag.gov/about-the-office/meet-the-attorney-general/)
 - [Horry County](https://www.horrycountysc.gov/)
 - [Beaufort County](https://www.beaufortcountysc.gov/)
-- [Charleston County](http://www.charlestoncounty.org/)
-- [Georgetown County](http://www.georgetowncountysc.org/)
+- [Charleston County](https://www.charlestoncounty.org/)
+- [Georgetown County](https://www.georgetowncountysc.org/)
 - hyper-partisan Attorney General 
 - Alan Wilson
 - energy 

@@ -19,7 +19,7 @@ Story by James Titcomb • March 31, 2025
 
 The [rocket company](https://www.spacex.com/) has asked the [US government](https://www.usa.gov/) for exemptions on two pieces of [Chinese](https://www.gov.cn/)-made manufacturing equipment used to produce broadband terminals for its [Starlink satellite internet business](https://www.telegraph.co.uk/business/2024/12/08/elon-musks-satellites-to-tackle-mobile-not-spots/).
 
-In filings with the [US Trade Representative](http://www.ustr.gov/), it said it was currently unable to procure the equipment in the US and that they helped support American manufacturing.
+In filings with the [US Trade Representative](https://www.ustr.gov/), it said it was currently unable to procure the equipment in the US and that they helped support American manufacturing.
 
 [Trump](https://www.whitehouse.gov/administration/donald-j-trump/)’s fondness for tariffs has emerged as a potential wedge between the [US president](https://www.whitehouse.gov/administration/donald-j-trump/) and [Musk](https://x.com/elonmusk/).
 
@@ -36,7 +36,7 @@ One is an industrial soldering system made by [Illinois Tool Works (ITW)](https:
 The equipment have [25pc import tariffs](https://www.telegraph.co.uk/business/0/impact-of-trump-trade-tariffs-on-uk-world/) under rules introduced during Trump’s first administration.
 
 [Space X](https://www.spacex.com/) to move production to US in 2026
-[SpaceX](https://www.spacex.com/) told the [USTR](http://www.ustr.gov/) that [ITW](https://www.itw.com/) was planning to move production of the soldering system to the US in 2026 but that in the meantime there was not an alternative that was validated for company usage.
+[SpaceX](https://www.spacex.com/) told the [USTR](https://www.ustr.gov/) that [ITW](https://www.itw.com/) was planning to move production of the soldering system to the US in 2026 but that in the meantime there was not an alternative that was validated for company usage.
 
 “Once production is moved to the US, [SpaceX](https://www.spacex.com/) will procure domestically to support US production,” its application said.
 
@@ -56,22 +56,22 @@ The exemption can take 30 days to be approved, and would only apply until the en
 
 [SpaceX](https://www.spacex.com/), meanwhile, railed at taxes in other countries, and pointed out that foreign companies do not face similar barriers in the US.
 
-The company’s [Starlink](https://www.starlink.com/) system, which is [widely used in Ukraine’s defence](https://www.telegraph.co.uk/business/2025/03/04/britain-france-plot-replace-musk-starlink-ukraine/) against [Russia](http://government.ru/), has become swept up in politics in recent months. [Italy](https://www.governo.it/) has halted negotiations with [SpaceX](https://www.spacex.com/) amid doubts over US support for [Ukraine](https://www.gov.ua/), while the [Canadian](https://www.canada.ca/) province of [Ontario](http://www.ontario.ca/page/) ripped up a contract with the company.
+The company’s [Starlink](https://www.starlink.com/) system, which is [widely used in Ukraine’s defence](https://www.telegraph.co.uk/business/2025/03/04/britain-france-plot-replace-musk-starlink-ukraine/) against [Russia](http://government.ru/), has become swept up in politics in recent months. [Italy](https://www.governo.it/) has halted negotiations with [SpaceX](https://www.spacex.com/) amid doubts over US support for [Ukraine](https://www.kmu.gov.ua/), while the [Canadian](https://www.canada.ca/) province of [Ontario](https://www.ontario.ca/page/) ripped up a contract with the company.
 
 [SpaceX](https://www.spacex.com/) was contacted for comment.
 
 | Federal Agency | Functions |
 |---|---|
-| [U.S. Trade Representative (USTR)](http://www.ustr.gov/) | The [U.S. Trade Representative (USTR)](http://www.ustr.gov/) negotiates with foreign governments to craft trade agreements and resolve disputes. |
+| [U.S. Trade Representative (USTR)](https://www.ustr.gov/) | The [U.S. Trade Representative (USTR)](https://www.ustr.gov/) negotiates with foreign governments to craft trade agreements and resolve disputes. |
 
 - [ITW Our Entrepreneurial Culture is Our Competitive Advantage / ITW](https://www.itw.com/)
 - [www.governo.it / Governo Italiano Presidenza del Consiglio dei Ministri](https://www.governo.it/en)
-- [Government of Ontario / ontario.ca](http://www.ontario.ca/page/government-ontario)
+- [Government of Ontario / ontario.ca](https://www.ontario.ca/page/government-ontario)
 - [中国政府网_中央人民政府门户网站](https://www.gov.cn/)
 - [The State Council of the People's Republic of China](https://english.www.gov.cn/)
 - [Fiji Government - Home](https://www.fiji.gov.fj/)
 - [Volodymyr Zelenskyy](https://www.president.gov.ua/)
-- [Ukraine](https://www.gov.ua/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
 - [Vladimir Putin](http://kremlin.ru/)
 - [Russia](http://government.ru/)
 - [Elon Musk](https://ir.tesla.com/corporate/elon-musk)

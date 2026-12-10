@@ -34,7 +34,7 @@ He did not appear to be kidding.
 
 [Johnson](https://www.ronjohnson.senate.gov/) claimed he’s been in touch with former [Rep.](https://www.house.gov/) [Curt Weldon](https://www.congress.gov/member/curt-weldon/W000268) about this (the [Pennsylvania](https://www.pa.gov/) [Trumpian](https://www.gop.com/) [talked to Tucker Carlson](https://www.facebook.com/tuckercarlsonTCN/videos/rep-curt-weldon-its-time-to-finally-tell-the-truth-about-9-11/1198521518290271/) last week about his theories), and when the host asked whether the public might see hearings on the subject, [Johnson](https://www.ronjohnson.senate.gov/) replied, “I think so,” adding, “Hopefully, now with this [administration](https://www.whitehouse.gov/admi:nistration/), we can find out what is being covered up.”
 
-At this point, it’s probably worth reminding readers that, in the recent past, [Senate](https://www.senate.gov/) [Trumpians](https://www.gop.com/) thought it’d be a good idea to put Johnson in charge of the [Senate](https://www.senate.gov/) [Homeland Security Committee](http://www.hsgac.senate.gov/) for six years.
+At this point, it’s probably worth reminding readers that, in the recent past, [Senate](https://www.senate.gov/) [Trumpians](https://www.gop.com/) thought it’d be a good idea to put Johnson in charge of the [Senate](https://www.senate.gov/) [Homeland Security Committee](https://www.hsgac.senate.gov/) for six years.
 
 [Larry Glickman](https://history.cornell.edu/lawrence-b-glickman), a historian at [Cornell University](https://www.cornell.edu/), [noted](https://bsky.app/profile/larryglickman.bsky.social/post/3lndqtzvdhs2k) that it's "incredible" that a sitting senator "can say something like this with every expectation that such comments will not be grounds for bipartisan calls for his immediate resignation or removal from office."
 
@@ -48,7 +48,7 @@ Four years later, he’s vastly worse. There was a time in the recent past when 
 - [Cornell University](https://www.cornell.edu/)
 - [Larry Glickman](https://history.cornell.edu/lawrence-b-glickman)
 - [Senate](https://www.senate.gov/)
-- [Homeland Security Committee](http://www.hsgac.senate.gov/)
+- [Homeland Security Committee](https://www.hsgac.senate.gov/)
 - Joe McCarthy 
 - [Ron Johnson (T-WI)](https://www.ronjohnson.senate.gov/)
 - conspiracies 
