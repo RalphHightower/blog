@@ -35,7 +35,7 @@ Feb 26, 2025 #marytrump [#trumpcabinet](https://www.whitehouse.gov/administratio
 - [Rand Paul (T-KY)](https://www.paul.senate.gov/)
 - [National Center for Complementary and Integrative Health (NC IH)](https://www.nccih.nih.gov/)
 - [National Heart, Lung and Blood Institute (NHLBI)](https://www.nhlbi.nih.gov/)
-- [National Institute of Allergy and Infectious Diseases (NIAID)](http://www.niaid.nih.gov/)
+- [National Institute of Allergy and Infectious Diseases (NIAID)](https://www.niaid.nih.gov/)
 - [National Institute of Arthritis, Musculoskeletal and Skin Diseases (NIAMS)](https://www.niams.nih.gov/)
 - [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/)
 - [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/)

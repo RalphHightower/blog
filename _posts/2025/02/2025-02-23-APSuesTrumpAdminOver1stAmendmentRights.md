@@ -76,7 +76,7 @@ The [WHCA](https://whca.press/) stands with The [Associated Press](https://apnew
 
 February 13, 2025
 
-“The White House’s decision to bar [Associated Press](https://apnews.com/) reporters from today’s press conference with [President Trump](https://www.whitehouse.gov/) and [Prime Minister Modi](http://www.pmindia.gov.in/en/pms-profile/) is outrageous and a deeply disappointing escalation of an already unacceptable situation. Let me be clear: the [White House](https://www.whitehouse.gov/)  is seeking to curtail the press freedoms enshrined in our [Constitution](https://constitution.congress.gov/constitution/), and has admitted publicly they are restricting access to events to punish a news outlet for not advancing the government’s preferred language.
+“The White House’s decision to bar [Associated Press](https://apnews.com/) reporters from today’s press conference with [President Trump](https://www.whitehouse.gov/) and [Prime Minister Modi](https://www.pmindia.gov.in/en/pms-profile/) is outrageous and a deeply disappointing escalation of an already unacceptable situation. Let me be clear: the [White House](https://www.whitehouse.gov/)  is seeking to curtail the press freedoms enshrined in our [Constitution](https://constitution.congress.gov/constitution/), and has admitted publicly they are restricting access to events to punish a news outlet for not advancing the government’s preferred language.
 
 “Free speech and a free press are among the defining values of American democracy and must be preserved and protected. Our pool system is critical to ensure all of our members can cover the presidency, and prohibiting journalists from access because of their editorial decisions is viewpoint discrimination.
 
@@ -253,7 +253,7 @@ accommodate every journalist who covers the [President](https://www.whitehouse.g
 as the eyes and ears of the full press corps, and of the public.
 22. In all of its permutations the press pool consists of, at minimum, three wire
 reporters (one each from the [AP](https://apnews.com/), [Reuters](https://www.reuters.com/), and [Bloomberg](https://www.bloomberg.com/), four photographers (one each from
-the [AP](https://apnews.com/), [Reuters](https://www.reuters.com/), [AFP](http://www.afp.com/), and [The New York Times](https://www.nytimes.com/), three network television journalists, a radio
+the [AP](https://apnews.com/), [Reuters](https://www.reuters.com/), [AFP](https://www.afp.com/), and [The New York Times](https://www.nytimes.com/), three network television journalists, a radio
 correspondent, and at least one print reporter. Membership in the pool is determined at the sole
 discretion of the [White House Correspondents Association (WHCA)](https://whca.press/) and the press corps itself.
 See, e.g., https://whca.press/covering-the-white-house/resources/guide-to-the-white-house-beat/.
@@ -319,7 +319,7 @@ nor did she object to any particular conduct by Miller or any other [AP](https:/
 33. Leavitt’s proclamation followed an executive order [President Trump](https://www.whitehouse.gov/) had issued
 on January 20, 2025, renaming the Gulf of Mexico as the Gulf of America. Exec. Order No.
 14172. By its own terms, the [Executive Order](https://www.whitehouse.gov/presidential-actions/2025/01/restoring-names-that-honor-american-greatness/) applied only to those portions of the Gulf within
-the [United States](https://www.usa.gov/). The body of water also borders [Mexico](https://www.gob.mx) and [Cuba](https://www.gob.cu/). It has been known as the
+the [United States](https://www.usa.gov/). The body of water also borders [Mexico](https://www.gob.mx/) and [Cuba](https://www.gob.cu/). It has been known as the
 Gulf of Mexico for over 400 years and remains known internationally as the Gulf of Mexico.
 34. On January 23, the [AP](https://apnews.com/) announced that the organization would refer to the Gulf of
 Mexico “by its original name while acknowledging the new name [Trump](https://www.whitehouse.gov/) has chosen.”3
@@ -332,7 +332,7 @@ updates as needed.”
 35. In the same guidance, the [AP](https://apnews.com/) noted that [President Trump’s](https://www.whitehouse.gov/) January 20, 2025
 [Executive Order](https://www.whitehouse.gov/presidential-actions/2025/01/restoring-names-that-honor-american-greatness/) had also renamed North America’s tallest mountain to Mount McKinley from
 Denali, undoing a 2015 name change issued by [Secretary of the Interior](https://www.doi.gov/) Sally Jewell during the
-[Obama Administration](https://obamawhitehouse.archives.gov/). See [Dep’t of the Interior Order No. 3337](http://www.doi.gov//document-library/secretary-order/3337-changing-name-mount-mckinley-denali) (Aug. 28, 2015). The [AP](https://apnews.com/)
+[Obama Administration](https://obamawhitehouse.archives.gov/). See [Dep’t of the Interior Order No. 3337](https://www.doi.gov//document-library/secretary-order/3337-changing-name-mount-mckinley-denali) (Aug. 28, 2015). The [AP](https://apnews.com/)
 announced that it would follow this name change because the mountain is entirely within the
 [United States](https://www.usa.gov/) and therefore under the [federal government’s](https://www.whitehouse.gov/) renaming authority.
 
@@ -374,7 +374,7 @@ p. 11
 afternoon, the [AP](https://apnews.com/) was barred from an [Oval Office](https://www.whitehouse.gov/) press conference during the swearing-in of
 [Director of National Intelligence](https://www.dni.gov/) [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence).
 42. On February 13, 2025, the [AP](https://apnews.com/) was barred from a [White House](https://www.whitehouse.gov/)  [East Room](https://www.whitehouse.gov/) press
-conference held by [President Trump](https://www.whitehouse.gov/) and [Indian](https://www.india.gov.in/) [Prime Minister Narendra Modi](http://www.pmindia.gov.in/en/pms-profile/), which was open
+conference held by [President Trump](https://www.whitehouse.gov/) and [Indian](https://www.india.gov.in/) [Prime Minister Narendra Modi](https://www.pmindia.gov.in/en/pms-profile/), which was open
 to other members of the press pool and other journalists with [White House](https://www.whitehouse.gov/)  press credentials.
 [AP](https://apnews.com/) reporter Miller had submitted an RSVP for the event but was barred from attending. At least
 one journalist from another news organization who did not RSVP was provided access. The [East
@@ -411,7 +411,7 @@ Wiles objecting to the continued denial of access for the AP.
 46. On the morning of February 18, five days after receiving the [AP’s](https://apnews.com/) letter protesting
 the [White House’s](https://www.whitehouse.gov/) actions, Wiles responded. Wiles wrote that “[t]here is no event that the
 [Associated Press](https://apnews.com/) is being barred from covering,” a statement that is plainly false given the [AP’s](https://apnews.com/)
-exclusion from [President Trump’s](https://www.whitehouse.gov/) press conference with [Prime Minister Modi](http://www.pmindia.gov.in/en/pms-profile/). Wiles also wrote
+exclusion from [President Trump’s](https://www.whitehouse.gov/) press conference with [Prime Minister Modi](https://www.pmindia.gov.in/en/pms-profile/). Wiles also wrote
 that the [White House’s](https://www.whitehouse.gov/) “view as to why we arrived in this point” is that “the influence” the [AP’s](https://apnews.com/)
 “[Stylebook](https://www.apstylebook.com/) has acquired has been misused, and at times weaponized, to push a divisive and
 partisan agenda.” Wiles further stated that, as to the Gulf of Mexico specifically, [White House](https://www.whitehouse.gov/)
@@ -636,7 +636,7 @@ Counsel for Plaintiff [The Associated Press](https://apnews.com/)
 - [Gulf of America Day, 2025](https://www.whitehouse.gov/presidential-actions/2025/02/gulf-of-america-day-2025/)
 - [Ending The Weaponization Of The Federal Government](https://www.whitehouse.gov/presidential-actions/2025/01/ending-the-weaponization-of-the-federal-government/)
 - [India (IN)](https://www.gov.in/)
-- [Prime Minister Narendra Modi](http://www.pmindia.gov.in/en/pms-profile/)
+- [Prime Minister Narendra Modi](https://www.pmindia.gov.in/en/)
 - [C-SPAN](https://www.c-span.org/)
 - [Conservative Political Action Conference (CPAC)](https://www.cpac.org/)
 - [Pulitzer Prize](https://www.pulitzer.org/)

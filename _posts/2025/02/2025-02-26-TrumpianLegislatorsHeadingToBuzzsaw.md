@@ -28,7 +28,7 @@ Speaking with host Joe Scarborough, Puck's John Heilemann said the combination o
 <iframe width="560" height="315" src="https://www.youtube.com/embed/URWRfcGBAE8?si=klzNDJ1pbesDJA7R" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Feb 21, 2025  [#elonmusk](https://ir.tesla.com/corporate/elon-musk) [#washingtonexaminer](https://www.washingtonexaminer.com/) [#doge](https://doge.gov/)
-[#washingtonexaminer](https://www.washingtonexaminer.com/) [#georgia](https://www.georgia.gov/) [#richmccormick](https://mccormick.house.gov/) #townhall [#mccormick](https://mccormick.house.gov/) [#doge](https://doge.gov/) [#elonmusk](https://ir.tesla.com/corporate/elon-musk) [#congress](https://www.congress.gov=)
+[#washingtonexaminer](https://www.washingtonexaminer.com/) [#georgia](https://www.georgia.gov/) [#richmccormick](https://mccormick.house.gov/) #townhall [#mccormick](https://mccormick.house.gov/) [#doge](https://doge.gov/) [#elonmusk](https://ir.tesla.com/corporate/elon-musk) [#congress](https://www.congress.gov/)
 
 A town hall full of [Georgia](https://www.georgia.gov/) residents expressed outrage against [Rep. Rich McCormick (T-GA7](https://mccormick.house.gov/) for supporting [President Donald Trump](https://www.whitehouse.gov/administration/donald-j-trump/) and [Elon Musk’s](https://ir.tesla.com/corporate/elon-musk) [Department of Government Efficiency](https://doge.gov/). 
 
@@ -42,7 +42,7 @@ Raised by a single mother, [Rich](https://mccormick.house.gov/) was a paperboy i
 
 During his two decades of service, [Rich](https://mccormick.house.gov/) deployed to combat zones in [Africa](https://au.int/), the Persian Gulf, and [Afghanistan](https://moi.gov.af/). As a [Marine](https://www.marines.mil/), he flew helicopters, was Airborne and attached to [Army](https://www.army.mil/) and foreign forces, and taught at [Georgia Tech](https://gatech.edu/node/1) and [Morehouse College](https://morehouse.edu/) as the [Marine Officer Instructor](https://www.marines.mil/). In the [Navy](https://www.navy.mil/), [Rich](https://mccormick.house.gov/), earned the rank of Commander and served as Department Head for the Emergency Medicine Department in Kandahar, [Afghanistan](https://moi.gov.af/).
 
-Between deployments, [Rich](https://mccormick.house.gov/) earned his Master of Business Administration from [National University](https://www.nu.edu/) and medical degree from [Morehouse School of Medicine](https://www.msm.edu/) in Atlanta, where he was honored to serve as student body president. He completed residency in Emergency Medicine through [Emory](https://www.emory.edu/home/index.html) while training at [Grady Hospital](https://www.gradyhealth.org/) in Atlanta. Most recently, [Dr. McCormick](https://mccormick.house.gov/) served as an Emergency Room physician at [Northside Hospital](http://www.northside.com/).
+Between deployments, [Rich](https://mccormick.house.gov/) earned his Master of Business Administration from [National University](https://www.nu.edu/) and medical degree from [Morehouse School of Medicine](https://www.msm.edu/) in Atlanta, where he was honored to serve as student body president. He completed residency in Emergency Medicine through [Emory](https://www.emory.edu/home/index.html) while training at [Grady Hospital](https://www.gradyhealth.org/) in Atlanta. Most recently, [Dr. McCormick](https://mccormick.house.gov/) served as an Emergency Room physician at [Northside Hospital](https://www.northside.com/).
 
 In [Congress](https://www.congress.gov/), [Rich](https://mccormick.house.gov/) serves on the [House](https://www.house.gov/) [Armed Services](https://armedservices.house.gov/),  [Science, Space, and Technology](https://science.house.gov/) Committees.
 
@@ -65,7 +65,7 @@ In [Congress](https://www.congress.gov/), [Rich](https://mccormick.house.gov/) s
 - [Morehouse School of Medicine](https://www.msm.edu/)
 - [National University](https://www.nu.edu/)
 - [Grady Hospital](https://www.gradyhealth.org/)
-- [Northside Hospital](http://www.northside.com/)
+- [Northside Hospital](https://www.northside.com/)
 - [Afghanistan](https://moi.gov.af/)
 - [Africa](https://au.int/)
 - Atlanta Georgia 
