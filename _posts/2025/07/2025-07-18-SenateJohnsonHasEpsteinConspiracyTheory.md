@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live, Rachel Maddow Blog / The Rachel Maddow Show - MSNBC, Steve Benen, Ministry of Truth – HarperCollins, Wall Street Journal (WSJ), NBC News, CBS News, ABC News, The Des Moines Register - Des Moines Iowa News and Sports, Breaking News Latest News and Videos / CNN, Jake Tapper - Anchor and Chief Washington Correspondent / CNN, organizations, companies, Dow Jones – Trusted News & Data, News Corp, foreign countries, state local governments, political parties, Trumpian Party, Democrat Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Southern District of Florida / United States District Court, Department of Justice (DOJ), Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Ron Johnson (T-WI), House of Representatives, Marjorie Taylor Greene (T-GA14), President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, criminal associates, crime partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-18 5:50 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -38,7 +38,7 @@ The senator went on to express concern about the “chain of custody” with the
 
 This didn’t stand out for me because the [GOP](https://www.gop.com/) lawmaker is looking at the Epstein story through a conspiratorial lens — for all intents and purposes, [Johnson](https://www.ronjohnson.senate.gov/) looks at every story through a conspiratorial lens — but rather because his take has come up quite a bit in recent days, especially among [Republicans](https://www.gop.com/) aligned with the [White House](https://www.whitehouse.gov/).
 
-Indeed, the morning after the [senator](https://www.senate.gov/)’s on-air comments, the [president](https://www.whitehouse.gov/) himself [emphasized](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/114874138131177867) the fact that [Democrats](https://www.democrats.org/) “controlled the ‘files’ for four years.”
+Indeed, the morning after the [senator](https://www.senate.gov/)’s on-air comments, the [president](https://www.whitehouse.gov/) himself [emphasized](https://truthsocial.com/@realDonaldTrump/114874138131177867) the fact that [Democrats](https://www.democrats.org/) “controlled the ‘files’ for four years.”
 
 As best as I can tell, the argument is that the Epstein files should be seen as inherently suspect because of possible mischief and political manipulation. It was the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) that investigated, arrested and charged Epstein, who [died while in custody](https://www.nbcnews.com/news/us-news/jeffrey-epstein-died-suicide-manhattan-jail-cell-medical-examiner-says-n1041571) in 2019, but the [Republican](https://www.gop.com/) [president](https://www.whitehouse.gov/) left office after his 2020 defeat, at which point rascally [Democrats](https://www.democrats.org/) could have, as [Johnson](https://www.ronjohnson.senate.gov/) put it, “added or deleted things.”
 
@@ -71,7 +71,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
 - organizations 
 - companies
 - [Dow Jones – Trusted News & Data](https://www.dowjones.com/)
-- [News Corp](http://newscorp.com/)
+- [News Corp](https://newscorp.com/)
 - foreign countries 
 - state, local governments
 - political parties 
@@ -85,7 +85,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
     - [Department of Justice (DOJ)](https://www.justice.gov/)
    - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Ron Johnson (T-WI)](https://www.ronjohnson.senate.gov/)

@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Michael Steele, The Weeknight - MSNBC, White House Correspondents Association, New York –  34 Guilty Verdicts. Porn Star Stormy Daniels, organizations, The official website of the Nobel Prize - NobelPrize.org, universities, political parties, foreign countries, state local governments, Louisiana.gov - The official website of Louisiana, Hurricane Katrina, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Supreme Court Justices, US Courts, Department of Justice (DOJ), Office of the Pardon Attorney, Department of State (DOS), Department of Housing and Urban Development (HUD), HUD’s Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Markwayne Mullin (T-OK), Ted Cruz (T-TX), Hillary Clinton (D-NY) January 3 2001 – January 21 2009, House of Representatives, President of the United States (POTUS), White House (WH), Jimmy Carter Presidential Library and Museum / Jimmy Carter Library, President George W. Bush, President Bill Clinton, Clinton Library, President Barack Obama, President Joe Biden, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, criminal, cryptocurrency, criminal associates, criminal businesses, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-29 7:22 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -122,10 +122,10 @@ Michael Steele is a co-host of [“The Weeknight”](https://www.msnbc.com/the-w
     - [Department of Justice (DOJ)](https://www.justice.gov/)
         - [Office of the Pardon Attorney](https://www.justice.gov/pardon)
    - [Department of State (DOS)](https://www.state.gov/)
-   - [Department of Housing and Urban Development (HUD)](http://www.hud.gov/)
-       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
+   - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
+       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Markwayne Mullin (T-OK)](https://www.mullin.senate.gov/)

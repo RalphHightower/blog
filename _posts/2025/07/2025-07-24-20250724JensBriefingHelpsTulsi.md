@@ -15,8 +15,8 @@ title: "Jen's Press Briefing 2025-07-24: Jen Helps Tulsi Gabbard Answer Question
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/AIiFMGzBfS8?si=zWabobc4cNKBCJDA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Jul 24, 2025  [#WhiteHouse](https://www.whitehouse.gov/) [#TulsiGabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) [#Russia](http://kremlin.ru/)
-Jen Psaki offers her version of answers to questions at the [White House](https://www.whitehouse.gov/) press briefing at which [DNI](https://www.odni.gov/) [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) struggled to make her case for her new report on [Russian](http://kremlin.ru/) interference in the 2016 election, her apparent contribution to the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)'s effort to distract from [Trump](https://www.donaldjtrump.com/)'s Jeffrey Epstein scandal. 
+Jul 24, 2025  [#WhiteHouse](https://www.whitehouse.gov/) [#TulsiGabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) [#Russia](https://kremlin.ru/)
+Jen Psaki offers her version of answers to questions at the [White House](https://www.whitehouse.gov/) press briefing at which [DNI](https://www.dni.gov/) [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) struggled to make her case for her new report on [Russian](https://kremlin.ru/) interference in the 2016 election, her apparent contribution to the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)'s effort to distract from [Trump](https://www.donaldjtrump.com/)'s Jeffrey Epstein scandal. 
 
 For more context and news coverage of the most important stories of our day click here: https://www.msnbc.com/
 
@@ -34,11 +34,11 @@ Connect with MSNBC Online
 Visit msnbc.com: https://www.msnbc.com/ 
 Subscribe to the MSNBC Daily Newsletter: https://link.msnbc.com/join/5ck/msnbc...
 
-[#WhiteHouse](https://www.whitehouse.gov/) [#TulsiGabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) [#Russia](http://kremlin.ru/)
+[#WhiteHouse](https://www.whitehouse.gov/) [#TulsiGabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) [#Russia](https://kremlin.ru/)
 
 ----
 - media
-    - [MSNBC](https://www.msnbc.com=)
+    - [MSNBC](https://www.msnbc.com/)
         - [The Briefing With Jen Psaki](https://www.msnbc.com/jen-psaki)
             - Jen Psaki
 - political parties
@@ -66,7 +66,7 @@ Subscribe to the MSNBC Daily Newsletter: https://link.msnbc.com/join/5ck/msnbc..
             - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
                 - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
             - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-            - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+            - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
             - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
             - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
             - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

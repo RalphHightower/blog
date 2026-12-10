@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live, Rachel Maddow Blog / The Rachel Maddow Show - MSNBC, Steve Benen, Ministry of Truth – HarperCollins, NBC News, Meet The Press with Kristen Welker / Full Episodes / NBC News, NBC News Author Kristen Welker, CBS News, organizations, universities, political parties, foreign governments, Saudi Arabia (SA), Afghanistan (AF), Iraq (IQ), Ukraine (UA), Volodymyr Zelenskyy, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), BOP –  Federal Bureau of Prisons Web Site, Department of State (DOS), Department of Treasury, Scott Bessent, Federal Bureau of Investigation (FBI), James Comey, Congress, President of the United States (POTUS), Senate, House of Representatives, House Rules Committee, Mike Johnson (T-LA4), House Speaker, Thomas Massie (T-KY4), White House (WH), President Donald Trump (45), Michael R. Pence – The White House, President Donald Trump (47), Donald J Trump, President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, criminal associates, crime partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-18 2:39 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -28,13 +28,13 @@ And while it’s probably fair to say that the [former vice president](https://t
 
 In May, for example, the [former vice president](https://trumpwhitehouse.archives.gov/people/mike-pence/) [criticized Trump’s trade tariffs](https://www.nbcnews.com/politics/trump-[administration](https://www.whitehouse.gov/administration/)/mike-pence-criticizes-trump-tariffs-key-foreign-policy-issues-watches-rcna206755) during an appearance on [NBC](https://www.nbcnews.com/)’s [“Meet the Press.”](https://www.nbcnews.com/meet-the-press-full-episodes)
 
-In the same interview, [Pence](https://trumpwhitehouse.archives.gov/people/mike-pence/) took issue with [Trump](https://www.donaldjtrump.com/)’s criticisms of U.S. foreign policy during the [president](https://www.whitehouse.gov/)’s recent trip to [Saudi Arabia](https://my.gov.sa/). “I’ve never been a fan of American [presidents](https://www.whitehouse.gov/) criticizing America on foreign soil,” [Pence said](https://www.politico.com/news/2025/05/18/pence-trump-foreign-policy-00356074). “And to have the [president](https://www.whitehouse.gov/) in [Saudi Arabia](https://my.gov.sa/) questioning America’s global war on terror, and describing it as nation-building and interventionist, I thought was a disservice to generations of Americans who wore the uniform and who took the fight to our enemy, you know, in [Afghanistan](https://moi.gov.af/) and in [Iraq](http://mop.gov.iq/).”
+In the same interview, [Pence](https://trumpwhitehouse.archives.gov/people/mike-pence/) took issue with [Trump](https://www.donaldjtrump.com/)’s criticisms of U.S. foreign policy during the [president](https://www.whitehouse.gov/)’s recent trip to [Saudi Arabia](https://my.gov.sa/). “I’ve never been a fan of American [presidents](https://www.whitehouse.gov/) criticizing America on foreign soil,” [Pence said](https://www.politico.com/news/2025/05/18/pence-trump-foreign-policy-00356074). “And to have the [president](https://www.whitehouse.gov/) in [Saudi Arabia](https://my.gov.sa/) questioning America’s global war on terror, and describing it as nation-building and interventionist, I thought was a disservice to generations of Americans who wore the uniform and who took the fight to our enemy, you know, in [Afghanistan](https://moi.gov.af/) and in [Iraq](https://mop.gov.iq/).”
 
 “And particularly giving that speech in [Saudi Arabia](https://my.gov.sa/), where 15 of the 19 9/11 hijackers hailed from, not including Osama bin Laden, I thought was unfortunate,” he continued.
 
 Two months earlier, after [Treasury](https://home.treasury.gov/) [Secretary Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) publicly chided Americans’ interest in affordable consumer goods, [Pence criticized him](https://thehill.com/homenews/5183177-pence-bessent-american-dream-cheap-goods-tariffs/), too.
 
-The month before that, the [former vice president](https://trumpwhitehouse.archives.gov/people/mike-pence/) [took issue with](https://www.msnbc.com/rachel-maddow-show/maddowblog/pence-positions-one-trumps-last-remaining-republican-critics-rcna192961) [Trump](https://www.donaldjtrump.com/)’s bizarre effort to blame [Ukraine](https://www.gov.ua/) for [Russia](http://government.ru/)’s 2022 invasion, which came on the heels of separate Pence comments in which he [raised concerns](https://www.msnbc.com/rachel-maddow-show/maddowblog/pence-positions-one-trumps-last-remaining-republican-critics-rcna192961) about the [administration](https://www.whitehouse.gov/administration/) abandoning our [Ukrainian](https://www.gov.ua/) allies.
+The month before that, the [former vice president](https://trumpwhitehouse.archives.gov/people/mike-pence/) [took issue with](https://www.msnbc.com/rachel-maddow-show/maddowblog/pence-positions-one-trumps-last-remaining-republican-critics-rcna192961) [Trump](https://www.donaldjtrump.com/)’s bizarre effort to blame [Ukraine](https://www.kmu.gov.ua/) for [Russia](https://government.ru/)’s 2022 invasion, which came on the heels of separate Pence comments in which he [raised concerns](https://www.msnbc.com/rachel-maddow-show/maddowblog/pence-positions-one-trumps-last-remaining-republican-critics-rcna192961) about the [administration](https://www.whitehouse.gov/administration/) abandoning our [Ukrainian](https://www.kmu.gov.ua/) allies.
 
 
 All of this, of course, came on the heels of a 2024 campaign season in which [Pence](https://trumpwhitehouse.archives.gov/people/mike-pence/) — whose life [Trump](https://www.donaldjtrump.com/) put in danger on Jan. 6, 2021 — [refused to back](https://www.msnbc.com/rachel-maddow-show/maddowblog/finish-line-trumps-former-president-still-isnt-backing-rcna178459) his party’s presidential ticket, [urged](https://www.semafor.com/article/09/26/2024/mike-pence-quietly-lays-the-groundwork-for-a-post-trump-future) [Republicans](https://www.gop.com/) to reject the “protectionist tariffs” that [Trump](https://www.donaldjtrump.com/) is so fond of, and told a group of voters in [New York](https://www.ny.gov/): “I have real concerns about the direction of the [Republican Party](https://www.gop.com/) today.”
@@ -62,8 +62,8 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
 - foreign governments
 - [Saudi Arabia (SA)](https://my.gov.sa/)
 - [Afghanistan (AF)](https://moi.gov.af/)
-- [Iraq (IQ)](http://mop.gov.iq/)
-- [Ukraine (UA)](https://www.gov.ua/)
+- [Iraq (IQ)](https://mop.gov.iq/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
     - [Volodymyr Zelenskyy](https://www.president.gov.ua/)
 - federal government 
 - [Constitution of the United States](https://constitution.congress.gov/)
@@ -75,7 +75,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
     - [Department of Treasury](https://home.treasury.gov/)
     - [Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
         - [Senate](https://www.senate.gov/)
@@ -90,7 +90,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
     - [President Donald Trump (47)](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/donald-j-trump/)
         - [Donald J Trump](https://www.donaldjtrump.com/)
         - [President Trump (47) Administration](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/)
-        - [President Trump (47) Cabinet](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/the-cabinet/)
+        - [President Trump (47) Cabinet](https://www.whitehouse.gov/administration/the-cabinet/)
             - [JD Vance](https://www.linkedin.com/in/jd-vance-770a9047/)
             - [Vice President JD Vance](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/jd-vance/)
             - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)

@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Steve Benen, The Rachel Maddow Show, MaddowBlog, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, NBC News, people, organizations, companies, foreign countries, state local governments, political parties, Trumpian Party, Democrat Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Department of State (DOS), Federal Bureau of Investigation (FBI), Congress, U.S. Capitol Police, Senate, House of Representatives, President of the United States (POTUS), White House (WH), JFK Library, Trump criminal associates, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con artist, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, Faux News, criminal associates, crime partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-16 8:18 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -28,7 +28,7 @@ In brief comments to reporters late on Tuesday afternoon, [Trump said](https://w
 
 > *[President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) on Wednesday disowned his supporters who have called for the release of files related to Jeffrey Epstein, chiding them as ‘weaklings’ who ‘bought into this bullshit.’ The lengthy post on [Liars Club](https://truthsocial.com/) represents the clearest split from the faction of his MAGA base that has questioned the [Justice Department](https://www.justice.gov/)’s handling of the case.*
 
-As part of [a 243-word online tirade](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/114863203348237352), which included odd but obligatory references to Hunter Biden, Hillary Clinton and [Trump](https://www.donaldjtrump.com/)’s [Russia](http://kremlin.ru/) scandal, the [president](https://www.whitehouse.gov/) condemned the Epstein controversy as a “SCAM” and a “Hoax” created by his [Democratic](https://www.democrats.org/) enemies, while admonishing his “PAST supporters” who take the story seriously.
+As part of [a 243-word online tirade](https://truthsocial.com/@realDonaldTrump/114863203348237352), which included odd but obligatory references to Hunter Biden, Hillary Clinton and [Trump](https://www.donaldjtrump.com/)’s [Russia](https://kremlin.ru/) scandal, the [president](https://www.whitehouse.gov/) condemned the Epstein controversy as a “SCAM” and a “Hoax” created by his [Democratic](https://www.democrats.org/) enemies, while admonishing his “PAST supporters” who take the story seriously.
 
 [Trump](https://www.donaldjtrump.com/) proceeded to talk about how impressed he is with himself, before condemning those concerned with the Epstein matter as “weaklings,” concluding: “I don’t want their support anymore!”
 

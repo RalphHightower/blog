@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Deadline –  Legal Blog, Jordan Rubin, Wall Street Journal (WSJ), organizations, companies, Dow Jones – Trusted News & Data, News Corp, foreign countries, state local governments, political parties, Trumpian Party, Democrat Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, President of the United States (POTUS), Senate, House of Representatives, White House (WH), President Donald Trump (45), President Donald Trump (47), Donald J Trump, President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, criminal associates, crime partners, Jeffrey Epstein, human trafficking, sex trafficking, pedophile]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-21 3:28 PM
 #excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -32,7 +32,7 @@ The article said pages from the leather-bound album gifted to Epstein “are amo
 
 Epstein died in 2019 while being held on sex trafficking [charges](https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors), in what the medical examiner [called a suicide](https://www.pbs.org/newshour/nation/medical-examiner-dismisses-doubts-about-epstein-autopsy).
 
-The [president](https://www.whitehouse.gov/)’s civil complaint was filed in Florida federal court against [Dow Jones & Company Inc.](https://www.dowjones.com/), which publishes the [Journal](https://www.wsj.com/); [News Corp.](http://newscorp.com/), which owns [Dow Jones](https://www.dowjones.com/); Murdoch, director and majority owner of [News Corp.](http://newscorp.com/); [News Corp.](http://newscorp.com/) CEO Robert Thomson; and the [Journal](https://www.wsj.com/) reporters on the story, Khadeeja Safdar and Joseph Palazzolo.
+The [president](https://www.whitehouse.gov/)’s civil complaint was filed in Florida federal court against [Dow Jones & Company Inc.](https://www.dowjones.com/), which publishes the [Journal](https://www.wsj.com/); [News Corp.](https://newscorp.com/), which owns [Dow Jones](https://www.dowjones.com/); Murdoch, director and majority owner of [News Corp.](https://newscorp.com/); [News Corp.](https://newscorp.com/) CEO Robert Thomson; and the [Journal](https://www.wsj.com/) reporters on the story, Khadeeja Safdar and Joseph Palazzolo.
 
 One reason why [Trump](https://www.donaldjtrump.com/)’s suit faces an uphill battle: He would have to clear the high legal bar for plaintiffs who are public figures. Known as the [“actual malice”](https://www.msnbc.com/deadline-white-house/deadline-legal-blog/clarence-thomas-fox-news-actual-malice-rcna74243) standard, it requires plaintiffs to show that defendants knew the information they published was false or recklessly disregarded the truth.
 
@@ -50,7 +50,7 @@ True, the [president](https://www.whitehouse.gov/) [has secured](https://www.msn
 
 Subscribe to the [Deadline: Legal Newsletter](https://link.msnbc.com/join/5ck/msnbc-deadlinelegal-signup-inline) for expert analysis on the top legal stories of the week, including updates from the [Supreme Court](https://www.supremecourt.gov/) and developments in the [Trump](https://www.donaldjtrump.com/) administration’s legal cases.
 
-Jordan Rubin is the [Deadline: Legal Blog](https://www.msnbc.com/deadline-white-house) writer. He was a prosecutor for the [New York County District Attorney’s Office](https://manhattanda.org/) in [Manhattan](https://manhattanda.org/) and is the author of “Bizarro," a book about the secret war on synthetic drugs. Before he joined [MSNBC](https://www.msnbc.com/), he was a legal reporter for [Bloomberg Law](https://pro.bloomberglaw.com/).
+[Jordan Rubin](https://www.msnbc.com/author/jordan-rubin-ncpn1301611) is the [Deadline: Legal Blog](https://www.msnbc.com/deadline-white-house) writer. He was a prosecutor for the [New York County District Attorney’s Office](https://manhattanda.org/) in [Manhattan](https://manhattanda.org/) and is the author of “Bizarro," a book about the secret war on synthetic drugs. Before he joined [MSNBC](https://www.msnbc.com/), he was a legal reporter for [Bloomberg Law](https://pro.bloomberglaw.com/).
 
 ----
 - media
@@ -61,7 +61,7 @@ Jordan Rubin is the [Deadline: Legal Blog](https://www.msnbc.com/deadline-white-
 - organizations 
 - companies
 - [Dow Jones – Trusted News & Data](https://www.dowjones.com/)
-- [News Corp](http://newscorp.com/)
+- [News Corp](https://newscorp.com/)
 - foreign countries 
 - state, local governments
 - political parties 
@@ -74,7 +74,7 @@ Jordan Rubin is the [Deadline: Legal Blog](https://www.msnbc.com/deadline-white-
     - [Department of Justice (DOJ)](https://www.justice.gov/)
    - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
         - [Senate](https://www.senate.gov/)
