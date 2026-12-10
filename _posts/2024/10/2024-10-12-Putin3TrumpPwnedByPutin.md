@@ -26,6 +26,6 @@ Trump may have had up to seven phone calls with Putin since leaving office in 20
 
 [^11]: @RalphHightower: **What the fuck was Trump doing, calling Putin while he was a private citizen?** Trump did remove classified and top-secret documents from the [White House](https://whitehouse.gov/) at [Mar-a-Lago](https://www.maralagoclub.com/) in various places like supply closets, and his bathroom.
 [^12]: A black hat hacker is a computer criminal who gains unauthorized access to computer systems and networks for malicious purposes. Black hat hackers are also known as crackers.
-[^13]: [pwned • Merriam-Webster](http://www.merriam-webster.com/dictionary/pwned): *slang* : to dominate and defeat (someone or something)
+[^13]: [pwned • Merriam-Webster](https://www.merriam-webster.com/dictionary/pwned): *slang* : to dominate and defeat (someone or something)
 
 
