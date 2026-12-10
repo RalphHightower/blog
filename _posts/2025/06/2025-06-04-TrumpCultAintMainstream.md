@@ -34,7 +34,7 @@ Last month, for example, [Loomer](https://loomered.com/) [reportedly had a hand]
 
 But perhaps the most important example came to the fore in early April.
 
-It was striking enough to see [the president oust](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-purges-national-security-officials-destabilizing-team-rcna199673) several members of the [National Security Council](https://www.whitehouse.gov/nsc/) and the two top leaders at the [National Security Agency](http://www.nsa.gov/), but the story became even more dramatic when the public learned that the firings came on the heels of a meeting with [Loomer](https://loomered.com/), who promptly took credit for the developments. The [New York Times](https://www.nytimes.com/) published [a striking behind-the-scenes look](https://www.nytimes.com/2025/04/04/us/politics/trump-nsc-firings-laura-loomer.html) look at what transpired at the [White House](https://www.whitehouse.gov/).
+It was striking enough to see [the president oust](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-purges-national-security-officials-destabilizing-team-rcna199673) several members of the [National Security Council](https://www.whitehouse.gov/nsc/) and the two top leaders at the [National Security Agency](https://www.nsa.gov/), but the story became even more dramatic when the public learned that the firings came on the heels of a meeting with [Loomer](https://loomered.com/), who promptly took credit for the developments. The [New York Times](https://www.nytimes.com/) published [a striking behind-the-scenes look](https://www.nytimes.com/2025/04/04/us/politics/trump-nsc-firings-laura-loomer.html) look at what transpired at the [White House](https://www.whitehouse.gov/).
 
 > *Sitting directly across from the [president](https://www.whitehouse.gov/) in the [Oval Office](https://www.whitehouse.gov/), [Ms. Loomer](https://loomered.com/), the far-right agitator and conspiracy theorist, held a stack of papers that detailed a litany of accusations about ‘disloyal’ members of the [National Security Council](https://www.whitehouse.gov/nsc/). The national security adviser, Michael Waltz, had arrived late and could only watch as [Ms. Loomer](https://loomered.com/) ripped into his staff. Fire them, [Mr. Trump](https://www.donaldjtrump.com/) instructed Mr. Waltz, according to people with knowledge of the meeting on Wednesday. The [president](https://www.whitehouse.gov/) was furious and demanded to know why these people had been hired in the first place.*
 
@@ -62,7 +62,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
 - [US Courts](https://www.uscourts.gov/)
 - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council)
-- [National Security Agency (NSA)](http://www.nsa.gov/)
+- [National Security Agency (NSA)](https://www.nsa.gov/)
 - [National Security Council (NSC)](https://www.whitehouse.gov/nsc/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - [Department of Defense (DOD)](https://www.defense.gov/)
@@ -79,9 +79,9 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
 - [Department of Justice (DOJ)](https://www.justice.gov/)
 - [Senate](https://www.senate.gov/)

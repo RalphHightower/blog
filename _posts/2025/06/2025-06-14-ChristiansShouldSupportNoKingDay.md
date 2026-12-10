@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [MSNBC, Indivisible, Ezra Levin / Indivisible, Ezra Levin / LinkedIn, No Kings, Love thy neighbor. No exceptions / Faithful America, Interfaith Alliance / Join the pro-democracy faith movement, Guthrie Graves-Fitzsimmons · Vice President of Programs & Strategy, City of Philadelphia, Philadelphia Museum of Art, Maria J. Stephan - Protect Democracy, Chris Crawford - Protect Democracy, Church / Downey Memorial Christian Church / Downey, Staff / Downey Memorial Christian Church / Downey, Time Magazine, United Kingdom Government, Governor of California, Gavin Newsom / Governor of California, City of Los Angeles, mayor.lacity.gov, Mayor Karen Bass / Mayor Karen Bass, Office of the Chief of Police - LAPD Online, COUNTY OF LOS ANGELES, Federal Government, Constitution of the United States, First Amendment, Supreme Court of the United States (SCOTUS), US Courts, National Oceanic and Atmospheric Administration (NOAA), National Weather Service (NWS), WFO Sterling VA Weather Story, Department of Defense (DOD), Joint Chiefs of Staff (JCS), U.S. Army’s 250th Birthday Celebration, U.S. Military Academy West Point, U.S. Air Force, U.S. Army, U.S. Army’s 250th Birthday Celebration, U.S. Coast Guard (USCG), U.S. Marine Corps, National Guard, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Office of the Director of National Intelligence (ODNI), Department of Homeland Security (DHS), Congress, Senate, House of Representatives, House Budget Committee, President of the United States (POTUS), White House (WH), Donald J Trump, Mar-a-Lago, President Donald Trump (45), President Donald Trump (47), President Trump Administration (47), politics, vanity, no kings rally, June 14 2025]
-categories: [Donald Trump]
+categories: [Donald Trump, authoritarian, 50501, No Kings, fight tyranny, defend liberty, Ezra Levin, Leah Greenberg]
 date: 2025-06-14 3:02 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -99,11 +99,11 @@ Christians believe Christ’s kingdom will reign forever. As American Christians
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

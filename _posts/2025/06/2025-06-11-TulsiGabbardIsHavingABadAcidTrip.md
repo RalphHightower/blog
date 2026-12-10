@@ -19,32 +19,32 @@ I recently visited Hiroshima, and stood at the epicenter of a city scarred by th
 
 ## [Even Republicans aren’t sure what to make of Tulsi Gabbard’s weird new video](https://www.msnbc.com/rachel-maddow-show/maddowblog/tulsi-gabbard-video-nuclear-war-bomb-shelters-rcna212317)
 
-*The [DNI](https://www.odni.gov/)’s video about nuclear threats was so odd that one [GOP](https://www.gop.com/) [senator](https://www.senate.gov/) suggested that “she obviously needs to change her meds.”*
+*The [DNI](https://www.dni.gov/)’s video about nuclear threats was so odd that one [GOP](https://www.gop.com/) [senator](https://www.senate.gov/) suggested that “she obviously needs to change her meds.”*
 
 June 11, 2025, 10:59 AM EDT
 By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
-Four months into her tenure as the [director of national intelligence](https://www.odni.gov/), [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) has proven her many critics right with one misjudgment after another. The [DNI](https://www.odni.gov/), for example, [fired the National Intelligence Council’s leadership](https://www.msnbc.com/rachel-maddow-show/maddowblog/gabbard-fires-wrong-intelligence-officials-wrong-time-wrong-reason-rcna206867) for presenting facts that the [White House](https://www.whitehouse.gov/) didn’t like. When pressed on the Signal chat scandal, she testified under oath about details [that appeared to contradict reality](https://www.msnbc.com/rachel-maddow-show/maddowblog/atlantic-posts-full-signal-chat-intensifying-white-house-scandal-rcna198175).
+Four months into her tenure as the [director of national intelligence](https://www.dni.gov/), [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) has proven her many critics right with one misjudgment after another. The [DNI](https://www.dni.gov/), for example, [fired the National Intelligence Council’s leadership](https://www.msnbc.com/rachel-maddow-show/maddowblog/gabbard-fires-wrong-intelligence-officials-wrong-time-wrong-reason-rcna206867) for presenting facts that the [White House](https://www.whitehouse.gov/) didn’t like. When pressed on the Signal chat scandal, she testified under oath about details [that appeared to contradict reality](https://www.msnbc.com/rachel-maddow-show/maddowblog/atlantic-posts-full-signal-chat-intensifying-white-house-scandal-rcna198175).
 
-In recent days, [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) has reportedly taken steps to politicize her agency’s inspector general’s office, while exploring ways to turn the [president](https://www.whitehouse.gov/)’s daily briefing into [Faux News](https://www.foxnews.com/)-style segments.
+In recent days, [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) has reportedly taken steps to politicize her agency’s inspector general’s office, while exploring ways to turn the [president](https://www.whitehouse.gov/)’s daily briefing into [Faux News](https://www.foxnews.com/)-style segments.
 
 But her latest move is arguably the strangest. [Politico reported](https://www.politico.com/news/2025/06/10/tulsi-gabbard-nuclear-weapons-00396586):
 
-> *[Director of National Intelligence](https://www.odni.gov/) [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) warned of a ‘nuclear holocaust’ and chastised ‘warmongers’ for bringing the world ‘closer to the brink of nuclear annihilation than ever before’ in a foreboding video posted to social media on Tuesday. In the three-minute video, [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) details a recent visit to [Hiroshima](https://www.japan.travel/en/uk/inspiration/hiroshima-complete-guide/), [Japan](https://www.japan.go.jp/) to learn more about the aftermath of the U.S. nuclear attack on the city in 1945 during [World War II](https://en.wikipedia.org/wiki/World_War_II). The video features footage of [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)’s trip and archival footage showing victims, interspersed with [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) speaking directly to camera about the consequences of a nuclear attack.*
+> *[Director of National Intelligence](https://www.dni.gov/) [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) warned of a ‘nuclear holocaust’ and chastised ‘warmongers’ for bringing the world ‘closer to the brink of nuclear annihilation than ever before’ in a foreboding video posted to social media on Tuesday. In the three-minute video, [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) details a recent visit to [Hiroshima](https://www.japan.travel/en/uk/inspiration/hiroshima-complete-guide/), [Japan](https://www.japan.go.jp/) to learn more about the aftermath of the U.S. nuclear attack on the city in 1945 during [World War II](https://en.wikipedia.org/wiki/World_War_II). The video features footage of [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)’s trip and archival footage showing victims, interspersed with [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) speaking directly to camera about the consequences of a nuclear attack.*
 
-Much of the [the three-minute video](https://x.com/TulsiGabbard/status/1932368919039459348) is unremarkable. [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) reflected on a recent visit to [Hiroshima](https://www.japan.travel/en/uk/inspiration/hiroshima-complete-guide/) and talked about the significance of a nuclear threat in ways that are largely uncontroversial.
+Much of the [the three-minute video](https://x.com/TulsiGabbard/status/1932368919039459348) is unremarkable. [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) reflected on a recent visit to [Hiroshima](https://www.japan.travel/en/uk/inspiration/hiroshima-complete-guide/) and talked about the significance of a nuclear threat in ways that are largely uncontroversial.
 
-But one part of [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)’s message stood out as ... odd.
+But one part of [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)’s message stood out as ... odd.
 
 “As we stand here, closer to the brink of nuclear annihilation than ever before, political elite and warmongers are carelessly fomenting fear and tensions between nuclear powers,” she said toward the end of the video. “And perhaps it’s because they are confident that they will have access to nuclear shelters for themselves and for their families that regular people won’t have access to.”
 
 So, a few things.
 
-First, the suggestion that we’re currently “closer to the brink of nuclear annihilation than ever before” is difficult to take seriously. I’d encourage [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) to read, for example, any good book about the [Cold War](https://en.wikipedia.org/wiki/Cold_War).
+First, the suggestion that we’re currently “closer to the brink of nuclear annihilation than ever before” is difficult to take seriously. I’d encourage [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) to read, for example, any good book about the [Cold War](https://en.wikipedia.org/wiki/Cold_War).
 
 Second, I noticed the DNI didn’t name which “warmongers” are trying to “foment” tensions between nuclear powers — the specifics matter. Who are these nefarious figures allegedly putting the world at great risk?
 
-Third, the idea that the unnamed elite “warmongers” have secret nuclear bunkers seems quite bizarre, even by [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) standards.
+Third, the idea that the unnamed elite “warmongers” have secret nuclear bunkers seems quite bizarre, even by [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) standards.
 
 In fact, the message was so strange that some of the [Republican](https://www.gop.com/) [senators](https://www.senate.gov/) who voted to confirm her to her current position — despite her [lack of qualifications](https://www.msnbc.com/rachel-maddow-show/maddowblog/consequences-tulsi-gabbards-confirmation-come-focus-rcna192099) and habit of [echoing Russian propaganda —](https://www.nbcnews.com/politics/national-security/democrats-republicans-congress-worried-gabbard-might-leak-information-rcna181316) made no effort to defend her.
 
@@ -127,11 +127,11 @@ Some people may inhale LSD through the nose (snort) or inject it into a vein (sh
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Congressional Budget Office (CBO)](https://www.cbo.gov/)
@@ -147,6 +147,6 @@ Some people may inhale LSD through the nose (snort) or inject it into a vein (sh
 - [President Donald Trump (45)](https://trumpwhitehouse.archives.gov/)
 - [President Donald Trump (47)](https://www.whitehouse.gov/administration/donald-j-trump/)
 - [President Trump Administration (47)](https://www.whitehouse.gov/administration/)
-- [Tulsi Gabbard – Director of National Intelligence (ODNI)](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+- [Tulsi Gabbard – Director of National Intelligence (ODNI)](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
 - [Tulsi Gabbard / LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
 - politics 

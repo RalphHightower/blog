@@ -33,7 +33,7 @@ At this point, the pattern is so predictable — stocks drop when [Trump](https:
 
 Voters were the next to warn [Trump](https://www.donaldjtrump.com/) he was headed the wrong direction. [The president’s polling decline accelerated](https://www.nytimes.com/interactive/polls/donald-trump-approval-rating-polls.html) after the “Liberation Day” announcement and stabilized only after he paused those tariffs.
 
-[Court of International Trade’s decision](https://storage.courtlistener.com/recap/gov.uscourts.cit.17080/gov.uscourts.cit.17080.55.0.pdf) — and a similar ruling from a federal district court judge Thursday — provided [Trump](https://www.donaldjtrump.com/) with the perfect excuse to make the tariff “pause” permanent. The [trade court](http://www.cit.uscourts.gov/)’s three-judge panel (one [Democratic](https://www.democrats.org/) and two [Republican](https://www.gop.com/) appointees) ruled unanimously, and the reasoning was straightforward: A decades-old emergency powers law didn’t “delegate an unbounded tariff authority” to the [president](https://www.whitehouse.gov/), and both the reciprocal tariffs of “Liberation Day” and the levies on [Canada](https://www.canada.ca/) and [Mexico](https://www.gob.mx/) exceeded the president’s authorities under that law.
+[Court of International Trade’s decision](https://storage.courtlistener.com/recap/gov.uscourts.cit.17080/gov.uscourts.cit.17080.55.0.pdf) — and a similar ruling from a federal district court judge Thursday — provided [Trump](https://www.donaldjtrump.com/) with the perfect excuse to make the tariff “pause” permanent. The [trade court](https://www.cit.uscourts.gov/)’s three-judge panel (one [Democratic](https://www.democrats.org/) and two [Republican](https://www.gop.com/) appointees) ruled unanimously, and the reasoning was straightforward: A decades-old emergency powers law didn’t “delegate an unbounded tariff authority” to the [president](https://www.whitehouse.gov/), and both the reciprocal tariffs of “Liberation Day” and the levies on [Canada](https://www.canada.ca/) and [Mexico](https://www.gob.mx/) exceeded the president’s authorities under that law.
 
 A sane administration, facing voters, markets and courts throwing up their hands and shouting “stop!” would heed those calls. But even as [Trump](https://www.donaldjtrump.com/) delays and delays most of the blanket tariffs, he hasn’t abandoned them (and his 25% tariffs on [steel, cars and aluminum remain in place](https://bsky.app/profile/josephpolitano.bsky.social/post/3lqbm25ss2k27)). There is no reason to think court rulings will change his mind.
 
@@ -97,9 +97,9 @@ James Downie is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). H
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

@@ -58,7 +58,7 @@ This isn’t to say that all [Trump](https://www.donaldjtrump.com/) voters worsh
 
 But lines are already being drawn. On one side you have the old-school MAGAs: the pizzagaters, QAnoners, Jan. 6ers and [Trump 1.0](https://trumpwhitehouse.archives.gov/) all-stars like [Laura Loomer](https://loomered.com/) and Steve Bannon. Included among [Elon’s team](https://x.com/lexfridman/status/1930713652929114399) are the Silicon Valley tech utopians, various [fascist-adjacent](https://x.com/stillgray/status/1741998197093142613) [online influencers](https://x.com/stillgray/status/1930751377850196266), [heterodox pick-me podcasters](https://x.com/KonstantinKisin/status/1930683641132200196) whose work he has promoted ... and the antisemitic white nationalist [Nick Fuentes](https://x.com/NickJFuentes/status/1930706104163451230) (who infamously dined with [Trump](https://www.donaldjtrump.com/) in 2022 at [Mar-a-Lago](https://www.maralagoclub.com/)).
 
-[Dinesh D’Souza wishcasted](https://x.com/DineshDSouza/status/1930741798101508560) that the whole spat could just be a brilliant psyop by [Trump](https://www.donaldjtrump.com/) and [Musk](https://ir.tesla.com/corporate/elon-musk), “a perverse scheme to force the release of the Epstein files,” as he put it. And then there’s disgraced Nazi rapper [Kanye West](http://yeezy.com/), who wishes everybody [could just get along](https://x.com/kanyewest/status/1930709557879439628). (I’m willing to bet Musk gets Joe Rogan in the divorce, while Trump keeps the Proud Boys.)
+[Dinesh D’Souza wishcasted](https://x.com/DineshDSouza/status/1930741798101508560) that the whole spat could just be a brilliant psyop by [Trump](https://www.donaldjtrump.com/) and [Musk](https://ir.tesla.com/corporate/elon-musk), “a perverse scheme to force the release of the Epstein files,” as he put it. And then there’s disgraced Nazi rapper [Kanye West](https://yeezy.com/), who wishes everybody [could just get along](https://x.com/kanyewest/status/1930709557879439628). (I’m willing to bet Musk gets Joe Rogan in the divorce, while Trump keeps the Proud Boys.)
 
 [Musk, in November 2023,](https://x.com/elonmusk/status/1726989224073896365), posted on [X](https://x.com/): “There is a large graveyard filled with my enemies. I do not wish to add to it, but will if given no choice. Those who pick fights with me do so at their own peril, but maybe this is their lucky day …”
 
@@ -84,7 +84,7 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
 - [Washington Post](https://www.washingtonpost.com/)
 - people
 - [Laura Loomer](https://loomered.com/)
-- [Kanye West](http://yeezy.com/)
+- [Kanye West](https://yeezy.com/)
 - [Nick Fuentes](https://x.com/NickJFuentes/)
 - [Dinesh D’Souza](https://x.com/DineshDSouza/)
 - companies
@@ -98,11 +98,9 @@ Anthony L. Fisher is a senior editor and writer for [MSNBC Daily](https://www.ms
 - [Twitter](https://twitter.com/)
 - [ X ](https://x.com/)
 - [xAI](https://x.ai/) 
-- universities 
 - political parties
 - [Democrat Party](https://www.democrats.org/)
 - [Trump Party](https://www.gop.com/)
-- foreign governments 
 - state governments 
 - [Wisconsin.Gov](https://www.wisconsin.gov/)
 - Federal Government 

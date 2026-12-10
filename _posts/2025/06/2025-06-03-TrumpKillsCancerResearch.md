@@ -21,7 +21,7 @@ By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
 While much of the focus on [Capitol Hill](https://www.congress.gov/) lately has been on the [Republicans](https://www.gop.com/)’ [megabill](https://www.congress.gov/bill/119th-congress/house-bill/1/text), the [White House](https://www.whitehouse.gov/) quietly unveiled some details of its budget plan for the next fiscal year late on Friday afternoon. If you didn’t hear about it, that’s because you probably weren’t intended to.
 
-As [Democratic](https://www.democrats.org/) [Sen.](https://www.whitehouse.gov/) [Patty Murray of Washington](https://www.murray.senate.gov/), the vice chair of the [Senate Appropriations Committee](http://www.appropriations.senate.gov/), said in a written statement, “It’s telling that [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) has chosen to release his budget on a Friday night with no fanfare whatsoever.”
+As [Democratic](https://www.democrats.org/) [Sen.](https://www.whitehouse.gov/) [Patty Murray of Washington](https://www.murray.senate.gov/), the vice chair of the [Senate Appropriations Committee](https://www.appropriations.senate.gov/), said in a written statement, “It’s telling that [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) has chosen to release his budget on a Friday night with no fanfare whatsoever.”
 
 [The New York Times reported](https://www.nytimes.com/2025/05/30/us/politics/white-house-budget-trump.html), the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)’s plan would impose steep spending cuts across a “vast array of education, health, housing and labor programs,” though there was one element of this that stood out for me. From the [Times](https://www.nytimes.com/)’ article:
 
@@ -100,11 +100,11 @@ Steve Benen is a producer for "The Rachel Maddow Show," the editor of MaddowBlog
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

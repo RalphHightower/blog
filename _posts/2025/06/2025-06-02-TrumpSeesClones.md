@@ -1,13 +1,13 @@
 ---
 layout: post
 tags: [MSNBC, NBC News, New York Times (NYT), CNN, Jake Tapper, Alex Thompson, Democrat Party, Trumpian Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Central Intelligence Agency (CIA), Department of Defense (DOD), Joint Chiefs of Staff (JCS), U.S. Military Academy West Point, U.S. Air Force, U.S. Army, U.S. Coast Guard (USCG), U.S. Marine Corps, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Congress, Senate, House of Representatives, President of the United States (POTUS), White House (WH), Donald J Trump, President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (47), President Trump (47) Cabinet, President Trump Administration (47), dementia, conspiracy theories, crackpot, cognitive decline, politics]
-categories: [Donald Trump]
+categories: [Trump Crime Family]
 date: 2025-06-02 8:00 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
 #description:
 #permalink:
-title: "Trump Sees Human Clones"
+title: "Trump Crime Family" Trump Sees Human Clones"
 ---
 
 There’s some crazy shit happening in Washington, DC. First, [Elon Musk](https://ir.tesla.com/corporate/elon-musk/) sees zombies. Next, [Jacky Rosen (D-NV)](https://www.rosen.senate.gov/) questions [Marco Rubio](https://www.state.gov/biographies/marco-rubio/) if his body has been snatched.
@@ -24,7 +24,7 @@ By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
 [Donald Trump](https://www.donaldjtrump.com/)’s [preoccupation with Joe Biden](https://www.msnbc.com/rachel-maddow-show/maddowblog/even-easter-message-trump-cant-shake-unhealthy-fixation-biden-rcna202159) has [appeared unhealthy](https://www.nbcnews.com/politics/donald-trump/first-100-days-trump-still-leans-old-foe-joe-biden-rcna201229) for quite some time. On Memorial Day, for example, the [Republican](https://www.gop.com/) [president](https://www.whitehouse.gov/) promoted an online item that described his [Democratic](https://www.democrats.org/) [predecessor](https://bidenwhitehouse.archives.gov/), who had recently been diagnosed with an aggressive form of prostate cancer, as “[a decrepit corpse](https://www.usatoday.com/story/opinion/columnist/2025/05/31/joe-biden-cancer-donald-trump/83952173007/?tbref=hp).”
 
-On Friday, the [incumbent](https://www.donaldjtrump.com/) went further, [urging people not to feel sympathy for Biden](https://bsky.app/profile/atrupar.com/post/3lqfvfsmo3w2t) as he combats cancer — “because he’s vicious.” His claim was rooted in the absurd [Republican conspiracy](https://bidenwhitehouse.archives.gov/) theory that [Biden](https://bidenwhitehouse.archives.gov/) personally executed a secret plot that culminated in [Trump’s 2023 criminal indictments]().
+On Friday, the [incumbent](https://www.donaldjtrump.com/) went further, [urging people not to feel sympathy for Biden](https://bsky.app/profile/atrupar.com/post/3lqfvfsmo3w2t) as he combats cancer — “because he’s vicious.” His claim was rooted in the absurd [Republican conspiracy](https://bidenwhitehouse.archives.gov/) theory that [Biden](https://bidenwhitehouse.archives.gov/) personally executed a secret plot that culminated in [Trump’s 2023 criminal indictments]({% link NewYork34GuiltyVerdicts.md %}).
 
 But as it turns out, the day after the [Republican](https://www.gop.com/) [president](https://www.whitehouse.gov/) made these public comments at an [Oval Office](https://www.whitehouse.gov/) event, [Trump](https://www.donaldjtrump.com/) apparently took an interest in an even more unhinged conspiracy theory. [NBC News reported](https://www.nbcnews.com/politics/donald-trump/trump-shares-unfounded-conspiracy-theory-claiming-biden-was-executed-2-rcna210244):
 
@@ -86,9 +86,9 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

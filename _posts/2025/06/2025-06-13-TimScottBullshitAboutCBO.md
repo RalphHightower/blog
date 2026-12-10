@@ -43,7 +43,7 @@ The Laffer Curve is a creation of Art Laffer, arguably the nation’s preeminent
 
 [Republicans](https://www.gop.com/) have repeatedly tried to govern with this idea in mind, [and they’ve always failed](https://www.msnbc.com/rachel-maddow-show/trump-pretends-failed-economic-theory-has-been-proven-true-msna1244651). Critics of the Laffer Curve have [consistently been proven wrong](https://www.msnbc.com/rachel-maddow-show/trump-pretends-failed-economic-theory-has-been-proven-true-msna1244651), and proponents of the discredited idea have consistently been proven wrong.
 
-[Scott](https://www.scott.senate.gov/) really ought to know all of this. He is, after all, the chairman of the [Senate Banking Committee](http://www.banking.senate.gov/public) and a member of the [Senate Finance Committee](http://www.finance.senate.gov/). But despite these many glaring, factual errors, the [Republican](https://www.gop.com/) [senator](https://www.scott.senate.gov/) not only put this video online, he left it online even after its errors were exposed.
+[Scott](https://www.scott.senate.gov/) really ought to know all of this. He is, after all, the chairman of the [Senate Banking Committee](https://www.banking.senate.gov/public) and a member of the [Senate Finance Committee](https://www.finance.senate.gov/). But despite these many glaring, factual errors, the [Republican](https://www.gop.com/) [senator](https://www.scott.senate.gov/) not only put this video online, he left it online even after its errors were exposed.
 
 It reflects an indifference toward reality that has become a staple of the [GOP](https://www.gop.com/)’s offensive against the [Congressional Budget Office](https://www.cbo.gov/).
 
@@ -67,8 +67,8 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Congress](https://www.congress.gov/)
 - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
 - [Senate](https://www.senate.gov/)
-- [Senate – Banking, Housing, and Urban Affairs](http://www.banking.senate.gov/public)
-- [Senate – Finance](http://www.finance.senate.gov/)
+- [Senate – Banking, Housing, and Urban Affairs](https://www.banking.senate.gov/public)
+- [Senate – Finance](https://www.finance.senate.gov/)
 - [Tim Scott (T-SC)](https://www.scott.senate.gov/)
 - [House of Representatives](https://www.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
