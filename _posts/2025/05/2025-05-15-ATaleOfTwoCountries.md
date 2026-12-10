@@ -83,7 +83,7 @@ As I write this article, I realize how angry I am:. Our Palestinian brothers and
 
 The [U.S. government](https://www.usa.gov/)’s sudden concern with the possibility of land confiscation without compensation leads me to ask: Where was this outrage in the 1970s, ’80s and ’90s when Black communities were forcibly evicted from their ancestral home and their land given to whites? There are Black communities who had their land taken by the apartheid government on the eve of our first democratic election in 1994 and are now expected to pay market rates for the land that was stolen from them. And yet the U.S. is granting refugee status to those who benefited from apartheid? Where is the logic?
 
-The [Episcopal Church](https://www.episcopalchurch.org/) has taken a moral stand. The [Boers](https://www.gov.za/) who arrived on [U.S. soil](https://www.usa.gov/) this week are not refugees. They are white people using their privilege to leap over legitimate refugees who have been waiting to escape political repression and life-threatening situations. In welcoming them and expediting access to the [U.S.](https://www.usa.gov/), the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/) has proved its racist bona fides. It has stopped the asylum of [Afghans](https://moi.gov.af/) and [Iraqis](http://mop.gov.iq/) who fought alongside [American troops](https://www.centcom.mil/) only to resettle a group that views the loss of absolute domination of [South Africa](https://www.gov.za/)’s Black majority as oppression.
+The [Episcopal Church](https://www.episcopalchurch.org/) has taken a moral stand. The [Boers](https://www.gov.za/) who arrived on [U.S. soil](https://www.usa.gov/) this week are not refugees. They are white people using their privilege to leap over legitimate refugees who have been waiting to escape political repression and life-threatening situations. In welcoming them and expediting access to the [U.S.](https://www.usa.gov/), the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/) has proved its racist bona fides. It has stopped the asylum of [Afghans](https://moi.gov.af/) and [Iraqis](https://mop.gov.iq/) who fought alongside [American troops](https://www.centcom.mil/) only to resettle a group that views the loss of absolute domination of [South Africa](https://www.gov.za/)’s Black majority as oppression.
 
 Earlier this year, I said to some friends that the deafening silence of [Americans](https://www.usa.gov/) after masked men abducted a young woman off the streets of [Cambridge](https://www.cambridgema.gov/), [Massachusetts](https://www.mass.gov/), was proof to me that people in this country do not recognize a police state when they see it. The insufficient outrage to the resettlement of [49 Afrikaners](https://www.gov.za/), who landed with huge amounts of luggage, tells me that we as a country are not willing to face up to the reality that white supremacy is now the order of the day. The [Episcopal Church](https://www.episcopalchurch.org/) has spoken. When will the rest of the country step up and say enough is enough?
 
@@ -241,7 +241,7 @@ The [Trump administration claims Afghans in the U.S. under TPS no longer meet th
 
 This isn’t just about [Afghans](https://moi.gov.af/) — it’s about every partner we’ll need tomorrow.
 
-This isn’t just about [Afghans](https://moi.gov.af/) — it’s about every partner we’ll need tomorrow. If we abandon them today, future allies in [Ukraine](https://www.gov.ua/), [Taiwan](https://www.taiwan.gov.tw/) or anywhere else in the world will think twice about cooperating with the U.S.
+This isn’t just about [Afghans](https://moi.gov.af/) — it’s about every partner we’ll need tomorrow. If we abandon them today, future allies in [Ukraine](https://www.kmu.gov.ua/), [Taiwan](https://www.taiwan.gov.tw/) or anywhere else in the world will think twice about cooperating with the U.S.
 
 “This is cruel and chaotic,” [Shawn VanDiver](https://afghanevac.org/bio-vandiver), president of [#AfghanEvac](https://afghanevac.org/), a nonprofit supporting the resettlement of [Afghan](https://moi.gov.af/) allies in the U.S., [told NPR](https://www.npr.org/2025/04/11/g-s1-59939/trump-afghanistan-tps-kristi-noem-dhs). [VanDiver](https://afghanevac.org/bio-vandiver), a military veteran, said, “It shatters everything [America](https://www.usa.gov/) claimed to stand for when we promised not to abandon our allies.”
 
@@ -328,12 +328,12 @@ Because if we fail them now, we’re not just abandoning Ahmad, Murtaza and thou
 - Kabul Afghanistan
 - [Bagram Airfield](https://factcheck.afp.com/doc.afp.com.39VY2ZP)
 - [Accueil - Gouvernement (CG)](https://gouvernement.cg/)
-- [Iraq (IQ)](http://mop.gov.iq/)
+- [Iraq (IQ)](https://mop.gov.iq/)
 - [Government of Pakistan (PK)](https://www.pakistan.gov.pk/)
-- [e-Devlet Kapısı Devletin Kısayolu / www.türkiye.gov.tr (TR)](https://www.turkiye.gov.tr/non-citizens)
+- [e-Devlet Kapısı Devletin Kısayolu / www.türkiye.gov.tr (TR)](https://www.turkiye.gov.tr/)
 - [Turkey (TR)](https://www.turkiye.gov.tr/)
 - [Taiwan.gov.tw - Government Portal of the Republic of China (TW)](https://www.taiwan.gov.tw/)
-- [Ukraine (UA)](https://www.gov.ua/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
 - [South African Government (ZA)](https://www.gov.za/)
 - [Afrikaners (ZA)](https://www.gov.za/)
 - political parties
@@ -351,7 +351,7 @@ Because if we fail them now, we’re not just abandoning Ahmad, Murtaza and thou
 - [Department of State (DOS)](https://www.state.gov/)
 - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
-- [U.S. Citizenship and Immigration Services](http://www.uscis.gov/)
+- [U.S. Citizenship and Immigration Services](https://www.uscis.gov/)
 - [Citizenship Resource Center / USCIS](https://www.uscis.gov/citizenship)
 - [Special Immigrants Visas (SIV) / USCIS](https://www.uscis.gov/working-in-the-united-states/special-immigrants)
 - [Temporary Protected Status / USCIS](https://www.uscis.gov/humanitarian/temporary-protected-status)

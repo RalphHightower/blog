@@ -22,7 +22,7 @@ The plan, by all appearances, was for trade representatives from the [United Sta
 
 > *[President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) threatened on Thursday to impose a 35 percent tariff on [Canadian](https://www.canada.ca/) imports, upending negotiations between the countries that had [Canada](https://www.canada.ca/)’s representatives hopeful that a trade deal could be reached in a matter of weeks. Mr. [Trump](https://www.donaldjtrump.com/) posted a letter to [Prime Minister](https://www.pm.gc.ca/) [Mark Carney](https://www.pm.gc.ca/en/about) of [Canada](https://www.canada.ca/) on social media outlining his latest threat. He said the new, higher tariff rate for [Canada](https://www.canada.ca/) would go into effect on Aug. 1.*
 
-As is often the case with announcements from the American [president](https://www.whitehouse.gov/), plenty of questions do not yet have answers. Will [Trump](https://www.donaldjtrump.com/) abandon [this new threat](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/posts/114831716625825473), as he’s done repeatedly in recent months? Would the tariffs apply to all [Canadian](https://www.canada.ca/) goods? Would these new tariffs violate existing trade treaties and our obligations under the [World Trade Organization](https://www.wto.org/)? For now, it’s not entirely clear, though there's been [some reporting](https://www.cnbc.com/2025/07/11/trump-announces-35percent-tariffs-on-canada-starting-aug-1.html) that the policy wouldn't apply to the existing North American trade agreement.
+As is often the case with announcements from the American [president](https://www.whitehouse.gov/), plenty of questions do not yet have answers. Will [Trump](https://www.donaldjtrump.com/) abandon [this new threat](https://truthsocial.com/@realDonaldTrump/posts/114831716625825473), as he’s done repeatedly in recent months? Would the tariffs apply to all [Canadian](https://www.canada.ca/) goods? Would these new tariffs violate existing trade treaties and our obligations under the [World Trade Organization](https://www.wto.org/)? For now, it’s not entirely clear, though there's been [some reporting](https://www.cnbc.com/2025/07/11/trump-announces-35percent-tariffs-on-canada-starting-aug-1.html) that the policy wouldn't apply to the existing North American trade agreement.
 
 We do know, however, how the [Republican](https://www.gop.com/) tried to justify his latest move.
 
@@ -121,7 +121,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [U.S. Agency for Global Media (USAGM)](https://www.usagm.gov/)
         - [Voice of America (VOA)](https://www.insidevoa.com/)
-        - [Radio Free Europe/Radio Liberty (RFE/RL)](http://www.rferl.org/)
+        - [Radio Free Europe/Radio Liberty (RFE/RL)](https://www.rferl.org/)
         - [VOA - Voice of America English News](https://www.voanews.com/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
@@ -141,24 +141,24 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
         - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
-        - [National Science Foundation (NSF)](http://www.nsf.gov/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
+        - [National Science Foundation (NSF)](https://www.nsf.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [General Services Administration (GSA)](https://www.gsa.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
         - John Brennan
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [James Comer (T-KY1)](https://comer.house.gov/)
         - [Madeleine Dean (D-PA4)](https://dean.house.gov/)
@@ -240,7 +240,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

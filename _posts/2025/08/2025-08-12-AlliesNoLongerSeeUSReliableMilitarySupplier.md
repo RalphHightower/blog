@@ -142,7 +142,7 @@ Five months later, the problem appears to have gotten worse, not better.
                 - [Deputy Director Dan Bongino — FBI](https://www.fbi.gov/about/leadership-and-structure/deputy-director-dan-bongino)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
             - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-            - [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/)
+            - [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/)
 - executive orders
 - [Modernizing Defense Acquisitions and Spurring Innovation in the Defense Industrial Base](https://www.whitehouse.gov/presidential-actions/2025/04/modernizing-defense-acquisitions-and-spurring-innovation-in-the-defense-industrial-base/). Presidential Actions, Executive Orders. April 9, 2025
 - bribery 

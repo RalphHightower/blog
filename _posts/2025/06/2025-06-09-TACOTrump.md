@@ -21,7 +21,7 @@ By Zeeshan Aleem, MSNBC Opinion Writer/Editor
 
 [Democrats](https://www.democrats.org/) are [trying to make “TACO”](https://www.msnbc.com/all-in/watch/-taco-tuesday-democrats-hand-out-free-tacos-to-troll-trump-over-tariff-jab-240831045937) — or “[Trump always chickens out](https://www.donaldjtrump.com/)”— a new political slogan to get under the [president](https://www.donaldjtrump.com/)’s skin. But it is not as clever a quip as they think it is, and it creates a perverse incentive for [Trump](https://www.donaldjtrump.com/) to push the red buttons they don’t want him to push.
 
-[Financial Times](https://www.ft.com=) columnist Robert Armstrong [coined](https://www.ft.com/content/e81ae481-fbb6-47e7-bd6b-c7d76ca5ab69) the term ["TACO"](https://www.donaldjtrump.com/) trade last month to describe how the [president](https://www.donaldjtrump.com/), in the face of market pressure, constantly backs off the biggest tariffs he slaps on other countries. But the term really took off last week after [Trump](https://www.donaldjtrump.com/) [responded angrily to a question from a reporter](https://www.nbcnews.com/business/economy/trump-says-not-chickening-trade-called-negotiation-rcna209534) about what he thought of the term. “Don’t ever say what you said,” he warned the reporter, after a rambling explanation of why he believes he does not, in fact, chicken out. “That’s a nasty question. To me, that’s the nastiest question.”
+[Financial Times](https://www.ft.com/) columnist Robert Armstrong [coined](https://www.ft.com/content/e81ae481-fbb6-47e7-bd6b-c7d76ca5ab69) the term ["TACO"](https://www.donaldjtrump.com/) trade last month to describe how the [president](https://www.donaldjtrump.com/), in the face of market pressure, constantly backs off the biggest tariffs he slaps on other countries. But the term really took off last week after [Trump](https://www.donaldjtrump.com/) [responded angrily to a question from a reporter](https://www.nbcnews.com/business/economy/trump-says-not-chickening-trade-called-negotiation-rcna209534) about what he thought of the term. “Don’t ever say what you said,” he warned the reporter, after a rambling explanation of why he believes he does not, in fact, chicken out. “That’s a nasty question. To me, that’s the nastiest question.”
 
 > *It is straightforwardly wrongheaded as a political slogan.*
 
@@ -82,11 +82,11 @@ Zeeshan Aleem is a writer and editor for MSNBC Daily. Previously, he worked at V
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Congressional Budget Office (CBO)](https://www.cbo.gov/)

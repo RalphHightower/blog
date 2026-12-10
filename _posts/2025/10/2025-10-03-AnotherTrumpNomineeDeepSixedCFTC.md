@@ -33,9 +33,9 @@ But [Quintenz](https://www.linkedin.com/in/brian-quintenz-3692865/) appears to b
 
 The developments, [Politico](https://www.politico.com/) noted, were “an illustration of the new balance of power in [Trump](https://www.donaldjtrump.com/)’s Washington.”
 
-Indeed, the demise of [Quintenz](https://www.linkedin.com/in/brian-quintenz-3692865/)’s nomination came about a month after [Sen.](https://www.senate.gov/) [Tim Scott (T-SC)](https://www.scott.senate.gov/), the chair of the [Senate](https://www.senate.gov/) [Banking Committee](http://www.banking.senate.gov/public) who’s currently leading the [National Republican Senatorial Committee](https://www.nrsc.org/), appeared at a crypto conference in [Jackson Hole](https://www.jacksonwy.gov/), [where he thanked the industry](https://punchbowl.news/article/senate/scott-brown/) for “getting rid of” former [Democratic](https://www.democrats.org/) [Sen.](https://www.senate.gov/) [Sherrod Brown](https://www.sherrodbrown.com/). As [Scott](https://www.scott.senate.gov/) characterized it, crypto advocates created a super PAC that spent roughly \$40 million to tear down the [Ohio](https://www.ohio.gov/) senator, and that made the difference between winning and losing.
+Indeed, the demise of [Quintenz](https://www.linkedin.com/in/brian-quintenz-3692865/)’s nomination came about a month after [Sen.](https://www.senate.gov/) [Tim Scott (T-SC)](https://www.scott.senate.gov/), the chair of the [Senate](https://www.senate.gov/) [Banking Committee](https://www.banking.senate.gov/public) who’s currently leading the [National Republican Senatorial Committee](https://www.nrsc.org/), appeared at a crypto conference in [Jackson Hole](https://www.jacksonwy.gov/), [where he thanked the industry](https://punchbowl.news/article/senate/scott-brown/) for “getting rid of” former [Democratic](https://www.democrats.org/) [Sen.](https://www.senate.gov/) [Sherrod Brown](https://www.sherrodbrown.com/). As [Scott](https://www.scott.senate.gov/) characterized it, crypto advocates created a super PAC that spent roughly \$40 million to tear down the [Ohio](https://www.ohio.gov/) senator, and that made the difference between winning and losing.
 
-“Literally, the [crypto] industry put [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/) in the [Senate](https://www.senate.gov/), and he’s on the [Banking Committee](http://www.banking.senate.gov/public),” the [South Carolina Trumpian](https://www.scott.senate.gov/) said.
+“Literally, the [crypto] industry put [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/) in the [Senate](https://www.senate.gov/), and he’s on the [Banking Committee](https://www.banking.senate.gov/public),” the [South Carolina Trumpian](https://www.scott.senate.gov/) said.
 
 A month later, prominent crypto advocates are being credited with derailing a [Trump](https://www.donaldjtrump.com/) nominee who was otherwise likely to be confirmed.
 
@@ -88,7 +88,7 @@ A month later, prominent crypto advocates are being credited with derailing a [T
         - [Senate](https://www.senate.gov/)
         - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
         - [Tim Scott (T-SC)](https://www.scott.senate.gov/)
-        - [Banking, Housing, and Urban Affairs](http://www.banking.senate.gov/public)
+        - [Banking, Housing, and Urban Affairs](https://www.banking.senate.gov/public)
         - [House of Representatives](https://www.house.gov/)
             - [Elise Stefanik(T-NY21)](https://stefanik.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)

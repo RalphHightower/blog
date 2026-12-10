@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Allison Detzel, Rachel Maddow Show, The Briefing with Jen Psaki, Morning Joe The Beat, Deadline – White House, Nicolle Wallace, The Weeknight All In, The Last Word, The 11th Hour, NBC News, Wall Street Journal (WSJ), organizations, people, Mary McCord, Michele Norris, companies, Democracy Docket, Marc Elias, Democracy Forward, foreign countries, state local governments, political parties, Democrat Party, Trumpian Party, Federal Government, Constitution of the United States, FOIA.gov - Freedom of Information Act, Supreme Court of the United States (SCOTUS), US Courts, District of Columbia / United States District Court, Department of Justice (DOJ), Federal Bureau of Prisons (BOP), Federal Bureau of Prisons (BOP), FCI Tallahassee, FPC Bryan, Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Lindsey Graham (T-SC), House of Representatives, Oversight Committee, Mike Johnson (T-LA4), House Speaker, President of the United States (POTUS), White House (WH), Trump crime family, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Office of the Deputy Attorney General / Office of the Deputy Attorney General, Todd Blanche / LinkedIn, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con artist, crime, cryptocurrency, criminal associates, “Joe Rogan Experience”, criminal businesses, criminal media, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-08-23 4:09 PM
 #excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -47,15 +47,15 @@ Subscribe to the [MSNBC](https://www.msnbc.com/) Daily Newsletter: https://link.
 
 Podcast host [Joe Rogan](https://www.msnbc.com/top-stories/latest/joe-rogan-trump-crazy-foreign-students-ozturk-rcna222064) has continued to hammer [Donald Trump](https://www.msnbc.com/donald-trump) and his [administration](https://www.whitehouse.gov/administration/) over their handling of the [Jeffrey Epstein](https://www.msnbc.com/top-stories/latest/jeffrey-epstein-investigation-timeline-trump-rcna226134) case. On Tuesday, the influential commentator slammed [Trump](https://www.donaldjtrump.com/) over his repeated claims that the scandal is a “hoax” that’s been “perpetrated by the [Democrats](https://www.democrats.org/).”
 
-“It’s certainly not a hoax if Ghislaine Maxwell is in jail, too,” [Rogan](http://www.youtube.com/@joerogan) said. “She’s in jail for sex trafficking, but the question is, to who? You have to be sex trafficking to someone in order to go to jail, right? So how’s that work?”
+“It’s certainly not a hoax if Ghislaine Maxwell is in jail, too,” [Rogan](https://www.youtube.com/@joerogan) said. “She’s in jail for sex trafficking, but the question is, to who? You have to be sex trafficking to someone in order to go to jail, right? So how’s that work?”
 
 The [“Joe Rogan Experience”](https://www.youtube.com/watch?v=VB5V6ciwu2s) host said Americans were “never gonna forget” [Trump](https://www.donaldjtrump.com/)’s response to the growing scandal and warned [Republicans](https://www.gop.com/) that the issue could come back to bite them in future elections.
 
-“The problem is, do we have any power? What do we do? You know, what do you do?” [Rogan](http://www.youtube.com/@joerogan) asked. “You definitely can change the way you vote.”
+“The problem is, do we have any power? What do we do? You know, what do you do?” [Rogan](https://www.youtube.com/@joerogan) asked. “You definitely can change the way you vote.”
 
 On Wednesday’s [“Deadline: White House,”](https://www.msnbc.com/deadline-white-house) Nicolle Wallace underscored the importance of the popular podcaster’s reminder.
 
-“On the scale of momentous and impossible to ignore, [Joe Rogan](http://www.youtube.com/@joerogan) reminding his millions of listeners that they can change the people they vote for is a clear sign that [Joe Rogan](http://www.youtube.com/@joerogan) is not going to become [Lindsey Graham (T-SC)](https://www.lgraham.senate.gov/) in this story,” Wallace said, referring to attempts by the [South Carolina](https://www.sc.gov/) [senator](https://www.senate.gov/) and close [Trump](https://www.donaldjtrump.com/) ally to [downplay the controversy.](https://abcnews4.com/news/local/sen-graham-echoes-trump](https://www.donaldjtrump.com/)-in-downplaying-epstein-case-urges-moving-on-from-controversy-lindsey-graham-news-wciv-abc-news-4-7-17-2025).
+“On the scale of momentous and impossible to ignore, [Joe Rogan](https://www.youtube.com/@joerogan) reminding his millions of listeners that they can change the people they vote for is a clear sign that [Joe Rogan](https://www.youtube.com/@joerogan) is not going to become [Lindsey Graham (T-SC)](https://www.lgraham.senate.gov/) in this story,” Wallace said, referring to attempts by the [South Carolina](https://www.sc.gov/) [senator](https://www.senate.gov/) and close [Trump](https://www.donaldjtrump.com/) ally to [downplay the controversy.](https://abcnews4.com/news/local/sen-graham-echoes-trump](https://www.donaldjtrump.com/)-in-downplaying-epstein-case-urges-moving-on-from-controversy-lindsey-graham-news-wciv-abc-news-4-7-17-2025).
 
 “He’s refusing to buy the BS being peddled by the [Trump](https://www.donaldjtrump.com/) [White House](https://www.whitehouse.gov/) and rescue [Donald Trump](https://www.donaldjtrump.com/) from a crisis of his own making: his botched handling of the Jeffrey Epstein scandal,” she said.
 
@@ -108,7 +108,7 @@ Allison Detzel is an editor/producer for [MSNBC](https://www.msnbc.com/) Digital
         - [FPC Bryan](https://www.bop.gov/locations/institutions/bry/)
     - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Lindsey Graham (T-SC)](https://www.lgraham.senate.gov/)
@@ -141,7 +141,7 @@ Allison Detzel is an editor/producer for [MSNBC](https://www.msnbc.com/) Digital
 - crime
 - cryptocurrency 
 - criminal associates
-- [“Joe Rogan Experience”](http://www.youtube.com/@joerogan)
+- [“Joe Rogan Experience”](https://www.youtube.com/@joerogan)
 - criminal businesses
 - criminal media 
 - criminal partners

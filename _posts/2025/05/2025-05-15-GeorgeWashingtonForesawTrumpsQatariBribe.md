@@ -44,20 +44,20 @@ Thomas Jefferson didn’t fear a tyrant who seized power. He feared one who boug
 
 > *What [Trump](https://www.donaldjtrump.com/) is doing is anti-constitutional — not ‘unconstitutional.’*
 
-And yet here we are. A \$400 million soaring throne room from an authoritarian monarchy to a man who treats the [Constitution](https://constitution.congress.gov/constitution/) like a nuisance. [Trump](https://www.donaldjtrump.com/)’s plane joins a long list of foreign giveaways he — or rather, his friends, family and [future presidential library](http://www.trumplibrary.gov/) — have accepted: [Saudi cash funneled through his hotel lobbies](https://www.washingtonpost.com/politics/saudi-funded-lobbyist-paid-for-500-rooms-at-trumps-hotel-after-2016-election/2018/12/05/29603a64-f417-11e8-bc79-68604ed88993_story.html), [Chinese patents fast-tracked for Ivanka](https://www.forbes.com/sites/tommybeer/2020/09/22/ivankas-trademark-requests-were-fast-tracked-in-china-after-trump-was-elected/), a \$2 billion investment [from the Saudi sovereign wealth fund to Jared Kushner’s firm](https://www.msnbc.com/rachel-maddow-show/maddowblog/jared-kushners-money-saudi-arabia-comes-sharper-focus-rcna70367) shortly after he left the [White House](https://www.whitehouse.gov/), and so many more. 
+And yet here we are. A \$400 million soaring throne room from an authoritarian monarchy to a man who treats the [Constitution](https://constitution.congress.gov/constitution/) like a nuisance. [Trump](https://www.donaldjtrump.com/)’s plane joins a long list of foreign giveaways he — or rather, his friends, family and [future presidential library](https://www.trumplibrary.gov/) — have accepted: [Saudi cash funneled through his hotel lobbies](https://www.washingtonpost.com/politics/saudi-funded-lobbyist-paid-for-500-rooms-at-trumps-hotel-after-2016-election/2018/12/05/29603a64-f417-11e8-bc79-68604ed88993_story.html), [Chinese patents fast-tracked for Ivanka](https://www.forbes.com/sites/tommybeer/2020/09/22/ivankas-trademark-requests-were-fast-tracked-in-china-after-trump-was-elected/), a \$2 billion investment [from the Saudi sovereign wealth fund to Jared Kushner’s firm](https://www.msnbc.com/rachel-maddow-show/maddowblog/jared-kushners-money-saudi-arabia-comes-sharper-focus-rcna70367) shortly after he left the [White House](https://www.whitehouse.gov/), and so many more. 
 
 It’s classical corruption: the decay of the body politic, the collapse of civic virtue, the slow confusion of public service with personal reward.
 
 The founders fought for more than a break from monarchy — 1776 was the beginning of the American Dream. Not golden thrones, but ordinary people having a chance to get ahead. [Trump](https://www.donaldjtrump.com/)’s flying palace doesn’t just violate the [Constitution](https://constitution.congress.gov/constitution/). It mocks the idea entirely.
 
-[Alexis Coe](http://newamerica.org/our-people/alexis-coe/) is a presidential historian, senior fellow at [New America](http://newamerica.org/) and [New York Times](https://www.nytimes.com/) bestselling author of "Young Jack: John F. Kennedy, 1917-1957" (2025), "You Never Forget Your First: A Biography of George Washington" (2020) and "Alice+Freda Forever: A Murder in Memphis" (2014).
+[Alexis Coe](https://newamerica.org/our-people/alexis-coe/) is a presidential historian, senior fellow at [New America](https://newamerica.org/) and [New York Times](https://www.nytimes.com/) bestselling author of "Young Jack: John F. Kennedy, 1917-1957" (2025), "You Never Forget Your First: A Biography of George Washington" (2020) and "Alice+Freda Forever: A Murder in Memphis" (2014).
 
 - media
 - [MSNBC](https://www.msnbc.com/)
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -99,8 +99,8 @@ The founders fought for more than a break from monarchy — 1776 was the beginni
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -187,7 +187,7 @@ The founders fought for more than a break from monarchy — 1776 was the beginni
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -213,8 +213,8 @@ The founders fought for more than a break from monarchy — 1776 was the beginni
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

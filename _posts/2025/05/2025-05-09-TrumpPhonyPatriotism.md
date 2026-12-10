@@ -43,9 +43,9 @@ If you want to be patriotic, how about less focus on maps, flagpoles and parades
 
 Right now, [Democrats](https://www.democrats.org/) have an opportunity to push for a deeper definition of patriotism. Some [Democrats](https://www.democrats.org/) are already seizing on that opportunity, such as [Maryland Gov. Wes Moore](https://www.washingtonpost.com/dc-md-va/2025/05/04/wes-moore-lincoln-university-commencement-patriotism/).
 
-During his commencement address at [Lincoln University](https://www.lincoln.edu/) on Sunday, [Moore](http://governor.maryland.gov/leadership/Pages/governor.aspx) pitched his own vision for how [Democrats](https://www.democrats.org/) can reclaim patriotism from the [Republican Party](https://www.gop.com/): “Our country is just deeply divided right now into two camps, but it’s not left versus right, it’s not red versus blue. It’s a divide between those who use patriotism as a club to beat others and those who feel ashamed to bear the flag, between those who think loving America means hating half the people in it and those who allow cynicism about our nation’s history to obscure their aspirations.”
+During his commencement address at [Lincoln University](https://www.lincoln.edu/) on Sunday, [Moore](https://governor.maryland.gov/leadership/Pages/governor.aspx) pitched his own vision for how [Democrats](https://www.democrats.org/) can reclaim patriotism from the [Republican Party](https://www.gop.com/): “Our country is just deeply divided right now into two camps, but it’s not left versus right, it’s not red versus blue. It’s a divide between those who use patriotism as a club to beat others and those who feel ashamed to bear the flag, between those who think loving America means hating half the people in it and those who allow cynicism about our nation’s history to obscure their aspirations.”
 
-Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through Fridays at 9 p.m. EST. She is the former [White House](https://www.whitehouse.gov=) press secretary for President Joe Biden.
+Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through Fridays at 9 p.m. EST. She is the former [White House](https://www.whitehouse.gov/) press secretary for President Joe Biden.
 
 - media 
 - [MSNBC](https://www.msnbc.com/)
@@ -65,8 +65,8 @@ Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through F
 - [Trumpian Party](https://www.gop.com/)
 - state, local governments
 - [Maryland State Government](https://www.maryland.gov/)
-    - [Office of Governor Wes Moore](http://governor.maryland.gov/Pages/home.aspx)
-        - [Governor Wes Moore - Our Leadership - Office of Governor Wes Moore](http://governor.maryland.gov/leadership/Pages/governor.aspx)
+    - [Office of Governor Wes Moore](https://governor.maryland.gov/Pages/home.aspx)
+        - [Governor Wes Moore - Our Leadership - Office of Governor Wes Moore](https://governor.maryland.gov/leadership/Pages/governor.aspx)
 - federal government 
 - [Declaration of Independence](https://www.archives.gov/founding-docs/declaration)
     - [Constitution of the United States](https://constitution.congress.gov/)
@@ -75,7 +75,7 @@ Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through F
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Bureau of Indian Affairs](https://www.bia.gov/)
     - [National Center for Biotechnology Information](https://www.ncbi.nlm.nih.gov/)
     - [U.S. National Park Service](https://www.nps.gov/)
@@ -98,9 +98,9 @@ Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through F
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
                 - [General Gregory M. Guillot, USAF > U.S. Northern Command > Biography](https://www.northcom.mil/Leadership/Article-View/Article/3666098/general-gregory-m-guillot-usaf/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)
@@ -114,7 +114,7 @@ Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through F
             - [U.S. Space Command](https://www.spacecom.mil/)
     - [Department of Veterans Affairs (VA)](https://www.va.gov/)
         - [Department of Veterans Affairs – Office of Inspector General (VAOIG)](https://www.vaoig.gov/)
-    - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+    - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -197,7 +197,7 @@ Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through F
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)
@@ -210,5 +210,5 @@ Jen Psaki is the host of "The Briefing with Jen Psaki" airing Tuesdays through F
 - cryptocurrency 
 - criminal sbusinesses
 - criminal associates
-- crime partners
+- criminal partners
 

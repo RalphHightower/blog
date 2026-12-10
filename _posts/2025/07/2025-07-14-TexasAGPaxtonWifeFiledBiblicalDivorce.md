@@ -56,7 +56,7 @@ MAGA loyalty to [Paxton](https://www.texasattorneygeneral.gov/about-office) is a
 
 > *Should [Cornyn](https://www.cornyn.senate.gov/) manage to prevent [Trump](https://www.donaldjtrump.com/) from supporting [Paxton](https://www.texasattorneygeneral.gov/about-office), he could have a fighting chance.*
 
-The two have sought to draw sharp distinctions. [Cornyn](https://www.cornyn.senate.gov/) has called [Paxton](https://www.texasattorneygeneral.gov/about-office) a [“con man and a fraud”](https://www.nbcnews.com/politics/2026-election/con-man-vs-anti-trump-years-republican-fighting-fuel-nasty-senate-prim-rcna200479) for his spotted past. [Paxton](https://www.texasattorneygeneral.gov/about-office) has branded [Cornyn](https://www.cornyn.senate.gov/) a RINO — [Republican](https://www.gop.com/) In Name Only — for some of his votes, namely [Cornyn](https://www.cornyn.senate.gov/)’s backing of bipartisan legislation on gun safety following the 2022 [Uvalde](https://www.uvaldetx.gov/) school shooting and his support for U.S. aid to [Ukraine](https://www.gov.ua/).
+The two have sought to draw sharp distinctions. [Cornyn](https://www.cornyn.senate.gov/) has called [Paxton](https://www.texasattorneygeneral.gov/about-office) a [“con man and a fraud”](https://www.nbcnews.com/politics/2026-election/con-man-vs-anti-trump-years-republican-fighting-fuel-nasty-senate-prim-rcna200479) for his spotted past. [Paxton](https://www.texasattorneygeneral.gov/about-office) has branded [Cornyn](https://www.cornyn.senate.gov/) a RINO — [Republican](https://www.gop.com/) In Name Only — for some of his votes, namely [Cornyn](https://www.cornyn.senate.gov/)’s backing of bipartisan legislation on gun safety following the 2022 [Uvalde](https://www.uvaldetx.gov/) school shooting and his support for U.S. aid to [Ukraine](https://www.kmu.gov.ua/).
 
 At this point in the race, [Paxton](https://www.texasattorneygeneral.gov/about-office) and [Cornyn](https://www.cornyn.senate.gov/) are fighting for [Trump](https://www.donaldjtrump.com/)’s support — or at the very least, for [Trump](https://www.donaldjtrump.com/) to not weigh in favor of their opponent. Not surprisingly, [Paxton](https://www.texasattorneygeneral.gov/about-office) has the edge. Not only has he [received praise](https://www.texastribune.org/2024/05/20/donald-trump-ken-paxton-attorney-general/) from [Trump](https://www.donaldjtrump.com/), but [Trump](https://www.donaldjtrump.com/) has also [openly criticized Cornyn](https://thehill.com/homenews/senate/3533561-trump-slams-cornyn-as-rino-for-bipartisan-senate-deal-on-guns/) as a “RINO” in the past, and [Cornyn](https://www.cornyn.senate.gov/) expressed criticism of [Trump](https://www.donaldjtrump.com/) in [2016](https://ballotpedia.org/How_senators_voted_on_Trump](https://www.donaldjtrump.com/)_Cabinet_nominees,_2025) and [2024](https://www.houstonchronicle.com/politics/texas/article/trump-can-t-win-2024-says-texas-sen-john-cornyn-18106709.php). But in recent months, [Cornyn](https://www.cornyn.senate.gov/) has sought to alter this dynamic by [emphasizing his support](https://www.texastribune.org/2025/06/30/john-cornyn-senate-texas-primary-republicans-trump-paxton/) for the [president](https://www.whitehouse.com/) and allegiance to his agenda, [hiring staffers](https://www.texastribune.org/2025/05/07/texas-john-cornyn-senate-2026-campaign-leadership-ken-paxton-trump/) in [Trump](https://www.donaldjtrump.com/)’s orbit, and has [supported all of Trump’s Cabinet appointments](https://ballotpedia.org/How_senators_voted_on_Trump_Cabinet_nominees,_2025).
 
@@ -132,12 +132,12 @@ Steven Monacelli is a columnist for [The Barbed Wire](https://thebarbedwire.com/
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [John Cornyn (T-TX)](https://www.cornyn.senate.gov/)

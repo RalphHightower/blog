@@ -15,7 +15,7 @@ title: "Merriam-Webster WOTD (Word of the Day) Is Pugnacious"
 
 Totally appropriate for Trump’s Apparatchik defiance of a 9-0 [Supreme Court](https://www.supremecourt.gov/) order 
 
-## [Merriam-Webster's Word of the Day for Apr 15 is "pugnacious":](http://www.merriam-webster.com/word-of-the-day/2025/04/15/)
+## [Merriam-Webster's Word of the Day for Apr 15 is "pugnacious":](https://www.merriam-webster.com/word-of-the-day/2025/04/15/)
 
 What It Means
 Someone described as pugnacious shows a readiness or desire to fight or argue.
@@ -44,11 +44,11 @@ Pugnacious individuals are often looking for a fight. While unpleasant, at least
 - [Environmental Protection Agency (EPA)](https://www.epa.gov/)
 - [Lee Zeldin](https://www.epa.gov/aboutepa/epa-administrator)
 - [Lee Zeldin – LinkedIn](https://www.linkedin.com/in/lee-zeldin-a36518114/)
-- [Small Business Administration (SBA)](http://www.sba.gov/)
+- [Small Business Administration (SBA)](https://www.sba.gov/)
 - [Kelly Loeffler](https://www.sba.gov/person/kelly-loeffler)
 - [Kelly Loeffler – LinkedIn](https://www.linkedin.com/in/kelly-loeffler-198341b7/)
 - [Department of Justice (DOJ)](https://www.justice.gov/)
-- [Attorney General](https;//www.justice.gov/)
+- [Attorney General](https://www.justice.gov/)
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - [John Ratcliffe](https://www.cia.gov/about/director-of-cia/)
@@ -62,7 +62,7 @@ Pugnacious individuals are often looking for a fight. While unpleasant, at least
 - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
 - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
 - [Department of Education (ED)](https://www.ed.gov/)
-- [Linda McMahon](http://www.ed.gov/about/ed-organization/meet-secretary-of-education/linda-e-mcmahon)
+- [Linda McMahon](https://www.ed.gov/about/ed-organization/meet-secretary-of-education/linda-e-mcmahon)
 - [Linda McMahon – LinkedIn](https://www.linkedin.com/in/lindamcmahon/)
 - [Department of Energy (DOE)](https://www.energy.gov/)
 - [Chris Wright](https://www.energy.gov/person/chris-wright)
@@ -72,7 +72,7 @@ Pugnacious individuals are often looking for a fight. While unpleasant, at least
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Kristi Noem](https://www.dhs.gov/person/kristi-noem)
 - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-- [Scott Turner](http://www.hud.gov/aboutus/leadership/scott-turner)
+- [Scott Turner](https://www.hud.gov/aboutus/leadership/scott-turner)
 - [Scott Turner – LinkedIn](https://www.linkedin.com/in/scottturnerofficial/)
 - [Department of the Interior (DOI)](https://www.doi.gov/)
 - [Doug Burgum](https://www.doi.gov/secretary-doug-burgum)
@@ -91,7 +91,7 @@ Pugnacious individuals are often looking for a fight. While unpleasant, at least
 - [Sean Duffy – LinkedIn](https://www.linkedin.com/in/seanduffywi/)
 - [Department of the Treasury](https://home.treasury.gov/)
 - [Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent)
-- [U.S. Trade Representative (USTR)](http://www.ustr.gov/)
+- [U.S. Trade Representative (USTR)](https://www.ustr.gov/)
 - [Jamieson Greer](https://ustr.gov/about-us/biographies-key-officials)
 - [Jamieson Greer – LinkedIn](https://www.linkedin.com/in/jamieson-greer-07289830/)
 - pugnacious 

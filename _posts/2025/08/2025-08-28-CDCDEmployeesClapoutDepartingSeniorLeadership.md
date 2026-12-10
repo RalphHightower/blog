@@ -42,7 +42,7 @@ Houry, Daskalakis and Jernigan — who were escorted off the [CDC](https://www.c
 
 Some in [Congress](https://www.congress.gov/) are listening. Sen. [Bill Cassidy, (T-LA)](https://www.cassidy.senate.gov/), a doctor who chairs the Senate’s health committee and whom Monarez [reportedly contacted](https://www.washingtonpost.com/health/2025/08/27/susan-monarez-cdc-director-ousted/) Monday with concerns about [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s demands, [called for “oversight”](https://x.com/SenBillCassidy](https://www.cassidy.senate.gov/)/status/1960895774079799344) Wednesday night. On Thursday, he said an upcoming vaccine advisory meeting should be canceled. “If the meeting proceeds, any recommendations made should be rejected as lacking legitimacy given the seriousness of the allegations and the current turmoil in [CDC](https://www.cdc.gov/) leadership,” [Cassidy](https://www.cassidy.senate.gov/), who was instrumental in approving [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s nomination, said [in a statement](https://www.help.senate.gov/rep/newsroom/press/cassidy-calls-for-vaccine-committee-meeting-to-be-postponed-following-cdc-departures).
 
-[Sen.](https://www.senate.gov/) [Bernie Sanders (I-VT)](https://www.sanders.senate.gov/) the ranking member of the [Senate](https://www.senate.gov/) [health committee](http://www.help.senate.gov/), also [called for a bipartisan investigation](https://www.sanders.senate.gov/press-releases/news-sanders-demands-bipartisan-investigation-into-firing-of-cdc-director/) into Monarez’s firing.
+[Sen.](https://www.senate.gov/) [Bernie Sanders (I-VT)](https://www.sanders.senate.gov/) the ranking member of the [Senate](https://www.senate.gov/) [health committee](https://www.help.senate.gov/), also [called for a bipartisan investigation](https://www.sanders.senate.gov/press-releases/news-sanders-demands-bipartisan-investigation-into-firing-of-cdc-director/) into Monarez’s firing.
 
 Brandy Zadrozny was a former senior enterprise reporter based in New York covering misinformation, extremism and the internet.
 
@@ -97,7 +97,7 @@ Brandy Zadrozny was a former senior enterprise reporter based in New York coveri
         - [Senate](https://www.senate.gov/)
             - [Bill Cassidy (T-LA)](https://www.cassidy.senate.gov/)
             - [Bernie Sanders (I-VT)](https://www.sanders.senate.gov/)
-            - [Health, Education, Labor, and Pensions](http://www.help.senate.gov/)
+            - [Health, Education, Labor, and Pensions](https://www.help.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
@@ -109,9 +109,9 @@ Brandy Zadrozny was a former senior enterprise reporter based in New York coveri
 - Trump crime businesses 
     - [Donald J Trump](https://www.donaldjtrump.com/)
          - [President Donald Trump (45)](https://trumpwhitehouse.archives.gov/)
-        - [President Donald Trump (47)](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/donald-j-trump/)
-        - [President Trump (47) Administration](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/)
-        - [President Trump (47) Cabinet](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/the-cabinet/)
+        - [President Donald Trump (47)](https://www.whitehouse.gov/administration//donald-j-trump/)
+        - [President Trump (47) Administration](https://www.whitehouse.gov/administration//)
+        - [President Trump (47) Cabinet](https://www.whitehouse.gov/administration//the-cabinet/)
             - [Secretary Robert F. Kennedy Jr. (RFKJr)](https://www.hhs.gov/about/leadership/robert-kennedy.html)
 - public health 
 - immunizations

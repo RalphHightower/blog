@@ -18,13 +18,13 @@ title: "Trump Crime Family: Trump Tries to Defend Qatari Bribe of a Luxury Boein
 
 By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
-In [Donald Trump](https://www.donaldjtrump.com/)’s [first term](https://trumpwhitehouse.archives.gov/), the [president](https://www.whitehouse.gov/) cultivated an unexpectedly amusing list of incidents related to airplanes. I actually [maintained a list](https://www.msnbc.com/rachel-maddow-show/trump-takes-aim-the-complexity-modern-airplanes-msna1203801), documenting a curious array of stories in which the [Republican](https://www.gop.com/) [suggested that F-35s are literally invisible](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-genuinely-seems-believe-f-35s-are-literally-invisible-n1131361), whined about [the complexity of piloting](https://www.msnbc.com/rachel-maddow-show/trump-takes-aim-the-complexity-modern-airplanes-msna1203801), referenced F-52s [that didn’t exist](http://www.msnbc.com/rachel-maddow-show/trump-boasts-about-norway-buying-fighter-jets-dont-exist) outside of video games, [complained to members of Congress](http://www.msnbc.com/rachel-maddow-show/trumps-preoccupation-airplanes-seems-little-weird) that the [emir](https://www.da.gov.kw/) of [Kuwait](https://www.cmgs.gov.kw/)’s plane was bigger than his, and ([among other things](https://www.msnbc.com/rachel-maddow-show/trump-takes-aim-the-complexity-modern-airplanes-msna1203801)) got caught [lying about Japan](http://www.msnbc.com/rachel-maddow-show/trump-touts-another-airplane-deal-doesnt-exist) buying U.S. fighter jets and [lying about Finland](http://www.msnbc.com/rachel-maddow-show/trump-says-finland-buying-us-fighter-jets-finland-disagrees) doing the same thing.
+In [Donald Trump](https://www.donaldjtrump.com/)’s [first term](https://trumpwhitehouse.archives.gov/), the [president](https://www.whitehouse.gov/) cultivated an unexpectedly amusing list of incidents related to airplanes. I actually [maintained a list](https://www.msnbc.com/rachel-maddow-show/trump-takes-aim-the-complexity-modern-airplanes-msna1203801), documenting a curious array of stories in which the [Republican](https://www.gop.com/) [suggested that F-35s are literally invisible](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-genuinely-seems-believe-f-35s-are-literally-invisible-n1131361), whined about [the complexity of piloting](https://www.msnbc.com/rachel-maddow-show/trump-takes-aim-the-complexity-modern-airplanes-msna1203801), referenced F-52s [that didn’t exist](https://www.msnbc.com/rachel-maddow-show/trump-boasts-about-norway-buying-fighter-jets-dont-exist) outside of video games, [complained to members of Congress](https://www.msnbc.com/rachel-maddow-show/trumps-preoccupation-airplanes-seems-little-weird) that the [emir](https://www.da.gov.kw/) of [Kuwait](https://www.cmgs.gov.kw/)’s plane was bigger than his, and ([among other things](https://www.msnbc.com/rachel-maddow-show/trump-takes-aim-the-complexity-modern-airplanes-msna1203801)) got caught [lying about Japan](https://www.msnbc.com/rachel-maddow-show/trump-touts-another-airplane-deal-doesnt-exist) buying U.S. fighter jets and [lying about Finland](https://www.msnbc.com/rachel-maddow-show/trump-says-finland-buying-us-fighter-jets-finland-disagrees) doing the same thing.
 
 In his [second term](https://www.whitehouse.gov/), the news at the intersection of [Trump](https://www.donaldjtrump.com/) and planes is far less funny. [NBC News reported](https://www.nbcnews.com/politics/donald-trump/trump-administration-will-accept-luxury-jet-qatar-use-air-force-one-rcna206111):
 
-> *The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) is preparing to accept a superluxury [Boeing](https://www.boeing.com/) [747-8](https://www.boeing.com/commercial/747-8) jumbo jet from the royal family of [Qatar](https://hukoomi.gov.qa/) as a gift to be used by [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) as the new [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) for presidential travel until shortly before [Trump](https://www.donaldjtrump.com/) leaves office, according to four sources familiar with the planning. Two of the sources also confirm that ownership of the plane will be transferred to the [Trump presidential library](http://www.trumplibrary.gov/) foundation once the [president](https://www.whitehouse.gov/) ends his second term.*
+> *The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) is preparing to accept a superluxury [Boeing](https://www.boeing.com/) [747-8](https://www.boeing.com/commercial/747-8) jumbo jet from the royal family of [Qatar](https://hukoomi.gov.qa/) as a gift to be used by [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) as the new [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) for presidential travel until shortly before [Trump](https://www.donaldjtrump.com/) leaves office, according to four sources familiar with the planning. Two of the sources also confirm that ownership of the plane will be transferred to the [Trump presidential library](https://www.trumplibrary.gov/) foundation once the [president](https://www.whitehouse.gov/) ends his second term.*
 
-According to [a report from ABC News](https://abcnews.go.com/Politics/trump-administration-poised-accept-palace-sky-gift-trump/story?id=121680511), which was the first to break this story, [Attorney General](https://www.justice.gov/) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) and other [Justice Department](https://www.justice.gov/) lawyers determined that the acceptance of the plane was legally permissible if the [Qatari](https://hukoomi.gov.qa/) government gifts it to the [Defense Department](https://www.defense.gov) and it is later turned over to the [Trump Library Foundation](http://www.trumplibrary.gov/).
+According to [a report from ABC News](https://abcnews.go.com/Politics/trump-administration-poised-accept-palace-sky-gift-trump/story?id=121680511), which was the first to break this story, [Attorney General](https://www.justice.gov/) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) and other [Justice Department](https://www.justice.gov/) lawyers determined that the acceptance of the plane was legally permissible if the [Qatari](https://hukoomi.gov.qa/) government gifts it to the [Defense Department](https://www.defense.gov) and it is later turned over to the [Trump Library Foundation](https://www.trumplibrary.gov/).
 
 This is notable for a variety of reasons, not the least of which is the [attorney general](https://www.justice.gov/)’s recent professional background: [Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) used to work as a registered lobbyist for foreign clients, [including the government of Qatar](https://www.msnbc.com/rachel-maddow-show/maddowblog/pam-bondi-tapped-trump-ag-still-haunted-controversies-rcna181609) — the same government that’s apparently preparing to reward [Trump](https://www.donaldjtrump.com/) with a jet. (Soon after [Senate](https://www.senate.gov/) [Republicans](https://www.gop.com/) made her the nation’s chief law enforcement official, [Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) [also disbanded the FBI’s Foreign Influence Task Force](https://www.msnbc.com/rachel-maddow-show/maddowblog/ag-pam-bondi-shutters-fbis-foreign-influence-task-force-rcna191221).)
 
@@ -51,7 +51,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -93,8 +93,8 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -181,7 +181,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -207,8 +207,8 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

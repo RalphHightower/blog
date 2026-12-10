@@ -205,7 +205,7 @@ I will stop there, and I look forward to our exchanges.
 - trade
 - trade wars
 - politics
-- [Angola (AO)](http://governo.gov.ao/)
+- [Angola (AO)](https://governo.gov.ao/)
 - [Canada](https://www.canada.ca/)
 - [Mexico](https://www.gob.mx/)
 - [The State Council of the People's Republic of China](https://english.www.gov.cn/)
@@ -217,6 +217,6 @@ I will stop there, and I look forward to our exchanges.
 - [Mexico (MX)](https://www.www.mx/)
 - [Philippines (PH)](https://www.gov.ph/)
 - [South Africa (ZA)](https://www.gov.za/)
-- [Ukraine (UA)](https://www.gov.ua/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
 - [Thailand (TH)](https://www.thaigov.go.th/)
 

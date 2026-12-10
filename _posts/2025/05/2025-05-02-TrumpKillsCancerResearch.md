@@ -60,7 +60,7 @@ The progress of cancer research is rarely linear. While most ideas fail, some wi
 |---|---|
 | [National Institutes of Health (NIH)](https://www.nih.gov/) | The [National Institutes of Health (NIH)](https://www.nih.gov/) is the primary Federal agency for conducting and supporting medical research. |
 | [National Institute for Occupational Safety and Health (NIOSH)](https://www.cdc.gov/niosh/) | The [National Institute for Occupational Safety and Health (NIOSH)](https://www.cdc.gov/niosh/) conducts research and makes recommendations for the prevention of work-related injury and illness. |
-| [National Institute of Allergy and Infectious Diseases (NIAID)](http://www.niaid.nih.gov/) | The [National Institute of Allergy and Infectious Diseases (NIAID)](http://www.niaid.nih.gov/) provides health information on allergic, infectious, and immunologic diseases. Diseases include food allergy, sinusitis, and genital herpes. Consumers can call or write to the institute with questions and can order publications over the phone or on the Web site. |
+| [National Institute of Allergy and Infectious Diseases (NIAID)](https://www.niaid.nih.gov/) | The [National Institute of Allergy and Infectious Diseases (NIAID)](https://www.niaid.nih.gov/) provides health information on allergic, infectious, and immunologic diseases. Diseases include food allergy, sinusitis, and genital herpes. Consumers can call or write to the institute with questions and can order publications over the phone or on the Web site. |
 | [National Institute of Arthritis, Musculoskeletal and Skin Diseases (NIAMS)](https://www.niams.nih.gov/) | The [National Institute of Arthritis, Musculoskeletal and Skin Diseases (NIAMS)](https://www.niams.nih.gov/) supports research into the causes, treatment, and prevention of arthritis, musculoskeletal, and skin diseases. |
 | [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/) | The [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/) supports biomedical and behavioral research on hearing, balance, smell, taste, voice, speech and language. |
 | [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/) | The [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/) supports the research of diabetes, digestive diseases, kidney diseases, and more. |
@@ -109,7 +109,7 @@ The progress of cancer research is rarely linear. While most ideas fail, some wi
 - [National Cancer Act of 1971 - NCI](https://www.cancer.gov/about-nci/overview/history/national-cancer-act-1971)
 - [National Institutes of Health (NIH)](https://www.nih.gov/)
 - [National Institute for Occupational Safety and Health (NIOSH)](https://www.cdc.gov/niosh/)
-- [National Institute of Allergy and Infectious Diseases (NIAID)](http://www.niaid.nih.gov/)
+- [National Institute of Allergy and Infectious Diseases (NIAID)](https://www.niaid.nih.gov/)
 - [National Institute of Arthritis, Musculoskeletal and Skin Diseases (NIAMS)](https://www.niams.nih.gov/)
 - [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/)
 - [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/)

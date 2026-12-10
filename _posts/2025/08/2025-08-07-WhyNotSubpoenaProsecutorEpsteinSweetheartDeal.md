@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Steve Benen, The Rachel Maddow Show, MaddowBlog, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, New York Times (NYT), organizations, universities, political parties, foreign countries, Welcome to GOV.UK (UK), The Rt Hon Sir Keir Starmer KCB KC MP - GOV.UK, state local governments, Florida, Palm Beach County Government, Home - Government of the United States Virgin Islands, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Supreme Court Justices, US Courts, Southern District of Florida / United States District Court, Department of Justice (DOJ), Merrick Garland, Office of the Pardon Attorney, Department of State (DOS), Department of Housing and Urban Development (HUD), HUD’s Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Markwayne Mullin (T-OK), House of Representatives, James Comer (T-KY1), Committee on Oversight and Government Reform, President of the United States (POTUS), White House (WH), President George W Bush, President Bill Clinton, Clinton Library, President Barack Obama, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, criminal, cryptocurrency, criminal associates, criminal businesses, Mar-a-Lago Club, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-08-07 5:28 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -74,10 +74,10 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
         - Merrick Garland 
         - [Office of the Pardon Attorney](https://www.justice.gov/pardon)
    - [Department of State (DOS)](https://www.state.gov/)
-   - [Department of Housing and Urban Development (HUD)](http://www.hud.gov/)
-       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
+   - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
+       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [Markwayne Mullin (T-OK)](https://www.mullin.senate.gov/)

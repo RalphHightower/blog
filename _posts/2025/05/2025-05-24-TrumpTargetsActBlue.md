@@ -28,7 +28,7 @@ It was against this backdrop that [Donald Trump](https://www.donaldjtrump.com/) 
 
 > *The memorandum directs [Attorney General](https://www.justice.gov/) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) to ‘investigate allegations regarding the unlawful use of online fundraising platforms to make “straw” or “dummy” contributions or foreign contributions to political candidates and committees, and to take appropriate action to enforce the law.’ It specifically names [ActBlue](https://secure.actblue.com/) as an online fundraising platform being used ‘to improperly influence American elections.’*
 
-[Democratic](https://www.democrats.org/) [Rep.](https://www.house.gov/) [Jamie Raskin](https://raskin.house.gov/) of [Maryland](https://moss-maryland-cdn.nicusa-gl.com/Pages/default.aspx), the ranking member on the [House Judiciary Committee](http://judiciary.house.gov/), issued a compelling written statement soon after the [president](https://www.whitehouse.gov/)’s move, describing it as “a striking development.”
+[Democratic](https://www.democrats.org/) [Rep.](https://www.house.gov/) [Jamie Raskin](https://raskin.house.gov/) of [Maryland](https://moss-maryland-cdn.nicusa-gl.com/Pages/default.aspx), the ranking member on the [House Judiciary Committee](https://judiciary.house.gov/), issued a compelling written statement soon after the [president](https://www.whitehouse.gov/)’s move, describing it as “a striking development.”
 
 “[Donald Trump](https://www.donaldjtrump.com/) [pocketed millions](https://oversightdemocrats.house.gov/news/press-releases/oversight-democrats-release-report-proving-trump-pocketed-millions-from-at-least) in unlawful payments from foreign governments during his first term, his [Administration](https://www.whitehouse.gov/administration/) shut down a probe into whether his campaign received an illegal and urgent [$10 million bribe](https://oversightdemocrats.house.gov/news/press-releases/oversight-democrats-launch-investigation-allegations-trump-doj-covered-10), and foreign nationals are spending millions on [Trump](https://www.donaldjtrump.com/)-owned cryptocurrencies right now in [apparent hopes of buying their way out](https://www.cnn.com/2025/02/28/business/crypto-mogul-trump-coins-civil-fraud-charges/index.html) of federal criminal investigations through undisclosed payments. The [Trump](https://www.donaldjtrump.com/) [Administration](https://www.whitehouse.gov/administration/) has also systematically dismantled crime-fighting efforts at the [Department of Justice](https://www.justice.gov/) aimed at foreign corruption of our politics and actually announced its indifference to violations of the [Foreign Corrupt Practices Act](https://www.justice.gov/criminal/criminal-fraud/foreign-corrupt-practices-act).
 
@@ -54,7 +54,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [New York Times (NYT)](https://www.nytimes.com/)
 - [CNN](https://www.cnn.com/)
 - [Media Matters for America](https://www.mediamatters.org/)
@@ -79,7 +79,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Office of the Governor / Governor Phil Murphy](https://www.nj.gov/governor/admin/about/)
 - [Home / New York State Attorney General](https://ag.ny.gov/)
 - [Meet Letitia James / New York State Attorney General](https://ag.ny.gov/about/meet-letitia-james)
-- [House Judiciary Committee Republicans /](http://judiciary.house.gov/)
+- [House Judiciary Committee Republicans /](https://judiciary.house.gov/)
 - [Governor Kathy Hochul](https://www.governor.ny.gov/)
 - [Constitution of the United States](https://constitution.congress.gov/)
 - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
@@ -91,7 +91,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [United States Senate Committee on the Judiciary](https://www.judiciary.senate.gov/)
 - [House of Representatives](https://www.house.gov/)
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [President Joe Biden](https://bidenwhitehouse.archives.gov/)
 - [White House (WH)](https://www.whitehouse.gov/)
 - Trump Grift

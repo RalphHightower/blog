@@ -20,11 +20,11 @@ By Chris Hayes
 
 This is an adapted excerpt from the July 30 episode of “All In with Chris Hayes.”
 
-On Wednesday, [Donald Trump](https://www.msnbc.com/donald-trump) issued another all-caps trade declaration on social media. “THE AUGUST FIRST DEADLINE IS THE AUGUST FIRST DEADLINE — IT STANDS STRONG, AND WILL NOT BE EXTENDED. A BIG DAY FOR AMERICA!!!” the [president](https://www.whitehouse.gov/) wrote on [Truth Social](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/posts/114942005076829557).
+On Wednesday, [Donald Trump](https://www.msnbc.com/donald-trump) issued another all-caps trade declaration on social media. “THE AUGUST FIRST DEADLINE IS THE AUGUST FIRST DEADLINE — IT STANDS STRONG, AND WILL NOT BE EXTENDED. A BIG DAY FOR AMERICA!!!” the [president](https://www.whitehouse.gov/) wrote on [Truth Social](https://truthsocial.com/@realDonaldTrump/posts/114942005076829557).
 
 We are already seeing higher prices on goods people buy every day, from ground beef to coffee to bacon to bananas.
 
-Just over 24 hours later, the [president](https://www.whitehouse.gov/) made [another post](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/posts/114948452793702817), announcing that the [U.S.](https://www.usa.gov/) and [Mexico](https://www.gob.mx/) had agreed to delay the deadline for a trade deal between the two countries by another 90 days.
+Just over 24 hours later, the [president](https://www.whitehouse.gov/) made [another post](https://truthsocial.com/@realDonaldTrump/posts/114948452793702817), announcing that the [U.S.](https://www.usa.gov/) and [Mexico](https://www.gob.mx/) had agreed to delay the deadline for a trade deal between the two countries by another 90 days.
 
 Now, I follow and report on the news for a living, but I have to come clean and admit that I have really lost the thread on [Trump’s tariffs](https://www.msnbc.com/morning-joe/watch/-go-to-congress-trump-can-t-impose-tariffs-on-his-own-says-attorney-244127813621). A reason it has been so hard to follow this story is because of the wild, sometimes daily or hourly, back-and-forth we’ve gone through over the past four months.
 
@@ -40,7 +40,7 @@ But actually, beneath that monthslong roller coaster of [Trump](https://www.dona
 
 The No. 1 thing [Trump](https://www.donaldjtrump.com/) said on the campaign trail is that he would [bring prices down](https://www.nbcnews.com/meet-the-press/meet-press-december-8-2024-n1311184). But just a little more than six months into his second term, the [president](https://www.whitehouse.gov/) has accomplished the exact opposite — and he’s bragging about it, boasting that the administration has brought in [\$150 billion in tariffs.](https://x.com/WhiteHouse/status/1950277441982726220). Paid for by American businesses and consumers.
 
-Chris Hayes hosts [“All In with Chris Hayes”](http://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a [Bernard Schwartz Fellow](https://www.bernardlschwartz.com/us-economic-policy) at the [New America Foundation](http://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
+Chris Hayes hosts [“All In with Chris Hayes”](https://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a [Bernard Schwartz Fellow](https://www.bernardlschwartz.com/us-economic-policy) at the [New America Foundation](https://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
 
 Allison Detzel contributed.
 

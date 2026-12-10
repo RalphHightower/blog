@@ -39,7 +39,7 @@ After the leaked draft of the [Supreme Court](https://www.supremecourt.gov/)’s
 
 Fewer clinics means less access to reproductive health care.
 
-But [Murkowski](https://www.murkowski.senate.gov/)’s claim to be pro-choice has always been a farce. She voted to confirm [Neil Gorsuch](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00111.htm) and [Amy Coney Barrett](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00224.htm), despite their anti-abortion views. She [opposed Brett Kavanaugh](https://www.nbcnews.com/politics/congress/senate-take-critical-procedural-vote-kavanaugh-friday-n917036) because of sexual assault allegations against [Kavanaugh](https://www.supremecourt.gov/about/justices.aspx) (which he denied). But she [went out of her way to predict](https://www.murkowski.senate.gov/press/release/senator-murkowski-speaks-on-supreme-court-nomination_) that he would not “be a vote to overturn Roe v. Wade.”
+But [Murkowski](https://www.murkowski.senate.gov/)’s claim to be pro-choice has always been a farce. She voted to confirm [Neil Gorsuch](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00111.htm) and [Amy Coney Barrett](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00224.htm), despite their anti-abortion views. She [opposed Brett Kavanaugh](https://www.nbcnews.com/politics/congress/senate-take-critical-procedural-vote-kavanaugh-friday-n917036) because of sexual assault allegations against [Kavanaugh](https://www.supremecourt.gov/about/justices.aspx) (which he denied). But she [went out of her way to predict](https://www.murkowski.senate.gov/press/release/senator-murkowski-speaks-on-supreme-court-nomination/) that he would not “be a vote to overturn Roe v. Wade.”
 
 All three of those justices voted to overturn Roe. Shortly after the Dobbs ruling leaked, [Murkowsk](https://www.murkowski.senate.gov/) also [refused to support](https://alaskapublic.org/news/2022-05-11/murkowski-helps-block-a-bill-to-protect-abortion-rights-drawing-scorn-from-democrats) a [Democratic](https://www.democrats.org/) bill to codify Roe’s protections in federal law by claiming it went too far, and instead urged lawmakers to support a doomed, [narrower bill](https://19thnews.org/2022/02/collins-murkowski-introduce-alternative-senate-bill-abortion-rights/) she introduced with [Sen.](https://www.senate.gov/) [Susan Collins (T-ME)](https://www.collins.senate.gov/).
 
@@ -82,7 +82,7 @@ While the anti-abortion group Susan B. Anthony Pro-Life America may give [Murkow
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
     - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
@@ -110,11 +110,11 @@ While the anti-abortion group Susan B. Anthony Pro-Life America may give [Murkow
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -195,7 +195,7 @@ While the anti-abortion group Susan B. Anthony Pro-Life America may give [Murkow
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

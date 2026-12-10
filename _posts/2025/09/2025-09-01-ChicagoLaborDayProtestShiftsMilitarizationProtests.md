@@ -28,7 +28,7 @@ The [Chicago Teachers Union](https://www.ctulocal1.org/), which is leading the r
 
 [Davis Gates](https://www.ctulocal1.org/about/) said she mostly fears for the safety of the city’s youth should a federal takeover happen, which she said would be “scary.” She added that the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)’s plans would not serve the community.
 
-“The federal government can do a lot to help [Chicago](https://www.chicago.gov/city/en.html),” [Davis Gates](https://www.ctulocal1.org/about/) said. “We’re not asking for a militarized force. We’re asking for [SNAP benefits](https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program) to be restored. We’re asking for the [Department of Education](http://www.ed.gov/) to be funded and resourced so that special education children have recourse when their school districts fail to educate them appropriately.”
+“The federal government can do a lot to help [Chicago](https://www.chicago.gov/city/en.html),” [Davis Gates](https://www.ctulocal1.org/about/) said. “We’re not asking for a militarized force. We’re asking for [SNAP benefits](https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program) to be restored. We’re asking for the [Department of Education](https://www.ed.gov/) to be funded and resourced so that special education children have recourse when their school districts fail to educate them appropriately.”
 
 The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) has [reportedly already requested](https://www.msnbc.com/top-stories/latest/trump-chicago-naval-base-rcna227800) that a military base near [Chicago](https://www.chicago.gov/city/en.html) be available to provide support for immigration operations in the area.
 
@@ -75,7 +75,7 @@ Erum Salam is a breaking news reporter and producer for [MSNBC](https://www.msnb
     - [U.S. Constitution - Article VII / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [US Department of Agriculture (USDA)](https://www.usda.gov/)
         - [Supplemental Nutrition Assistance Program (SNAP) / Food and Nutrition Service](https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program)
@@ -93,7 +93,7 @@ Erum Salam is a breaking news reporter and producer for [MSNBC](https://www.msnb
         - [United States Secret Service](https://www.secretservice.gov/)
         - [Transportation Security Administration (TSA)](https://www.tsa.gov/)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
-    - [Home / U.S. Department of Education (ED)](http://www.ed.gov/)
+    - [Home / U.S. Department of Education (ED)](https://www.ed.gov/)
     - [Department of Commerce (DOC)](https://www.commerce.gov/)
         - [Bureau of Economic Analysis (BEA)](https://www.bea.gov)
         - [Bureau of Industry and Security (BIS)](https://www.bis.doc.gov)

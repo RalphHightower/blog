@@ -29,9 +29,9 @@ By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
 Those concerned about these individuals committing other crimes were right to worry. [The New York Times reported](https://www.nytimes.com/2025/10/21/us/politics/jan-6-rioter-hakeem-jeffries-threats.html):
 
-> *An upstate [New York](https://www.ny.gov/) man pardoned[^20250120] by [President](https://www.donaldjtrump.com/) [Trump](https://www.donaldjtrump.com/) after taking part in the attack on the Capitol on [Jan. 6, 2021]({% link January6DocumentDocumentLinks.md %}), was charged last week with a new crime: threatening to assassinate [Representative](https://www.house.gov/) [Hakeem Jeffries](https://jeffries.house.gov/), the [House](https://www.house.gov/) [Democratic](https://www.democrats.org/) [leader](http://democraticleader.house.gov/), at an event in [New York City](https://www.nyc.gov/). The man, Christopher P. Moynihan, 34, sent text messages to an unknown associate on Friday threatening [Mr. Jeffries](https://jeffries.house.gov/)s life, according to a criminal complaint issued by local prosecutors in [Dutchess County](https://dutchessny.gov/), [N.Y.](https://www.ny.gov/)*
+> *An upstate [New York](https://www.ny.gov/) man pardoned[^20250120] by [President](https://www.donaldjtrump.com/) [Trump](https://www.donaldjtrump.com/) after taking part in the attack on the Capitol on [Jan. 6, 2021]({% link January6DocumentDocumentLinks.md %}), was charged last week with a new crime: threatening to assassinate [Representative](https://www.house.gov/) [Hakeem Jeffries](https://jeffries.house.gov/), the [House](https://www.house.gov/) [Democratic](https://www.democrats.org/) [leader](https://democraticleader.house.gov/), at an event in [New York City](https://www.nyc.gov/). The man, Christopher P. Moynihan, 34, sent text messages to an unknown associate on Friday threatening [Mr. Jeffries](https://jeffries.house.gov/)s life, according to a criminal complaint issued by local prosecutors in [Dutchess County](https://dutchessny.gov/), [N.Y.](https://www.ny.gov/)*
 
-According to the evidence presented by local prosecutors, the man texted, in reference to the [House](https://www.house.gov/) [minority leader](http://democraticleader.house.gov/), “I cannot allow this terrorist to live. Even if I am hated he must be eliminated. I will kill him for the future.”
+According to the evidence presented by local prosecutors, the man texted, in reference to the [House](https://www.house.gov/) [minority leader](https://democraticleader.house.gov/), “I cannot allow this terrorist to live. Even if I am hated he must be eliminated. I will kill him for the future.”
 
 The man who wrote the text was among the first group of rioters to break into the U.S. Capitol on [Jan. 6]({% link January6DocumentDocumentLinks.md %}) and was later sentenced to 21 months in prison. Moynihan did not, however, serve his full term behind bars — because he was among the rioters the [president](https://www.donaldjtrump.com/) pardoned.
 
@@ -121,7 +121,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [Hakeem Jeffries (D-NY8)](https://jeffries.house.gov/)
-                - [Democratic Leader Hakeem Jeffries / Office of the Democratic Leader](http://democraticleader.house.gov/)
+                - [Democratic Leader Hakeem Jeffries / Office of the Democratic Leader](https://democraticleader.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump autocracy

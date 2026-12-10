@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live, Rachel Maddow Blog / The Rachel Maddow Show - MSNBC, Steve Benen, Ministry of Truth – HarperCollins, The New Republic, NBC News, victims (Epstein), Virginia Giuffre, organizations, universities, political parties, Democrat Party, Trumpian Party, foreign countries, state local governments, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Supreme Court Justices, US Courts, Department of Justice (DOJ), Office of the Pardon Attorney, Department of State (DOS), Department of Housing and Urban Development (HUD), HUD’s Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD), Department of Defense (DOD), Joint Chiefs of Staff (JCS), Air Force, Joint Base Andrews, Air Force One, Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Markwayne Mullin (T-OK), Sen. Chris Murphy (D-CT), Ruben Gallego (D-AZ), House of Representatives, President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, criminal, cryptocurrency, criminal associates, criminal businesses, The Mar-a-Lago Club, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-25 4:23 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -67,15 +67,15 @@ For now, the party has not tried to answer the question, though [Sen.](https://w
     - [Department of Justice (DOJ)](https://www.justice.gov/)
         - [Office of the Pardon Attorney](https://www.justice.gov/pardon)
    - [Department of State (DOS)](https://www.state.gov/)
-   - [Department of Housing and Urban Development (HUD)](http://www.hud.gov/)
-       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
+   - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
+       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
             - [Air Force](https://www.af.mil/)
                 - [Joint Base Andrews](https://www.jba.af.mil/)
                     - [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Markwayne Mullin (T-OK)](https://www.mullin.senate.gov/)

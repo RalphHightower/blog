@@ -32,7 +32,7 @@ Though the [Times](https://www.nytimes.com/)’ reporting hasn’t been independ
 
 The [Coast Guard](https://www.uscg.mil/) originally requested \$50 million to buy a jet to replace the plane [Noem](https://www.dhs.gov/person/kristi-noem) is already using. Now, however, [DHS](https://www.dhs.gov/) is spending \$172 million to purchase two jets.
 
-Two key [House](https://www.house.gov/) [Democrats](https://www.democrats.org/), [Reps.](https://www.house.gov/) [Rosa DeLauro (D-CT3)](https://delauro.house.gov/), the ranking member on the [House Appropriations Committee](https://appropriations.house.gov/), and [Lauren Underwood (D-IL14)](https://underwood.house.gov/), the ranking member overseeing its [homeland security panel](http://appropriations.house.gov/subcommittees/homeland-security-0), apparently want to know where the money came from.
+Two key [House](https://www.house.gov/) [Democrats](https://www.democrats.org/), [Reps.](https://www.house.gov/) [Rosa DeLauro (D-CT3)](https://delauro.house.gov/), the ranking member on the [House Appropriations Committee](https://appropriations.house.gov/), and [Lauren Underwood (D-IL14)](https://underwood.house.gov/), the ranking member overseeing its [homeland security panel](https://appropriations.house.gov/subcommittees/homeland-security-0), apparently want to know where the money came from.
 
 “In addition to raising serious questions about your ability to effectively lead an agency whose procurement strategies appear to vary on a whim, the procurement of new luxury jets for your use suggests that the [U.S. Coast Guard](https://www.uscg.mil/) has been directed to prioritize your own comfort above the [U.S. Coast Guard](https://www.uscg.mil/)’s operational needs, even during a government shutdown,” the lawmakers wrote. “We are deeply concerned about your judgment, leadership priorities, and responsibility as a steward of taxpayer dollars.”
 
@@ -120,9 +120,9 @@ As for her tenure as governor, the [Times](https://www.nytimes.com/)’ report n
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)
@@ -138,7 +138,7 @@ As for her tenure as governor, the [Times](https://www.nytimes.com/)’ report n
             - [Rosa DeLauro (D-CT3)](https://delauro.house.gov/)
             - [Lauren Underwood (D-IL14)](https://underwood.house.gov/)
             - [House Appropriations Committee](https://appropriations.house.gov/)
-                - [Homeland Security / House Committee on Appropriations - Republicans](http://appropriations.house.gov/subcommittees/homeland-security-0)
+                - [Homeland Security / House Committee on Appropriations - Republicans](https://appropriations.house.gov/subcommittees/homeland-security-0)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump autocracy

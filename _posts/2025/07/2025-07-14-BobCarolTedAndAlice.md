@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, The Rachel Maddow Show, MaddowBlog, Steve Benen, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, companies, Elon Musk, Elon Musk, The Boring Company, Neuralink, SpaceX, Starlink, Tesla, Twitter, X, xAI, Federal Government, Constitution of the United States, U.S. Constitution - Article II / Resources / Constitution Annotated / Congress.gov / Library of Congress, U.S. Constitution - Article III / Resources / Constitution Annotated / Congress.gov / Library of Congress, First Amendment, U.S. Constitution - Fourteenth Amendment / Resources / Constitution Annotated / Congress.gov / Library of Congress, Federal Judiciary Act (1789) / National Archives, 2024 Presidential Election Results – Federal Election Commission (FEC), Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Marshals Service (USMS), Department of Homeland Security (DHS), U.S. Immigration and Customs Enforcement (ICE), Federal Emergency Management Agency (FEMA), Federal Bureau of Investigation (FBI), Immigration and Customs Enforcement (ICE), Secret Service, US Department of Agriculture (USDA), Supplemental Nutrition Assistance Program (SNAP) / Food and Nutrition Service, National Oceanic and Atmospheric Administration (NOAA), National Weather Service (NWS), Department of Transportation (DOT), Department of Defense (DOD), Joint Chiefs of Staff (JCS), Defense Intelligence Agency (DIA), U.S. Military Academy West Point, U.S. Air Force, Joint Base Andrews, U.S. Army, U.S. Coast Guard (USCG), U.S. Marine Corps, National Guard, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Office of the Director of National Intelligence (ODNI), Department of Homeland Security (DHS), Congress, Text - H.R.1 - 119th Congress (2025-2026) –  One Big Beautiful Bill Act / Congress.gov / Library of Congress, U.S. Capitol Police, Senate, Lisa Murkowski (T-AK), Susan M. Collins (T-ME), John Thune (T-SD), House of Representatives, House Budget Committee, President of the United States (POTUS), White House (WH), President Barack Obama, President Joe Biden, Trump crime businesses, DT Marks DEFI LLC, The Executive Branch Club, Chris Buskirk, Adam Foroughi / LinkedIn, Omeed Malik / LinkedIn, Jeff Miller, Chamath Palihapitiya / LinkedIn, David Sacks, Donald Trump Jr., Cameron Winklevoss / LinkedIn, Tyler Winklevoss / LinkedIn, Alex Witkoff, Steve Witkoff, Zachary Witkoff / LinkedIn, World Liberty Financial, Corey Kaplan / LinkedIn, Corey Caplan, Thomas DiFiore FRM·CAIA / LinkedIn, Alex Dulub / LinkedIn, Ryan Fang / LinkedIn, Zak Folkman / LinkedIn, Alex Golubitsky / LinkedIn, Chase Herro, Octavian Lojnita / LinkedIn, Matt Morgan, Sandy Peng, Luke Pearson, Bogdan Purnavel / LinkedIn, Brandi Reynolds CAMS-Audit CCAS / LinkedIn, Rich Teo / LinkedIn, Barron Trump, Rafael Yakobi / LinkedIn, $TRUMP, $MELANIA, Trump Media and Technology Group, Trump Organization, The Mar-a-Lago Club, Trump International Golf Club, Trump National Doral Golf Club, Trump National Jupiter Golf Club, Trump National Golf Club Washington D.C., Trump National Golf Club Bedminster, Trump National Golf Club Colts Neck, Trump National Golf Club Philadelphia, Trump National Golf Club Hudson Valley, Trump National Golf Club Westchester, Trump National Golf Club Los Angeles, Trump International Golf Club Dubai, Trump International Golf Links & Hotel Ireland Doonbeg, Trump MacLeod House & Lodge Scotland, Trump Turnberry, Trump crime family, Donald J Trump, Eric F. Trump / LinkedIn, Lara Trump, Lara Trump / LinkedIn, Donald Trump Jr. / LinkedIn, Ivanka Trump, Jared Kushner, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, Howard Lutnick, Howard W. Lutnick, Scott Bessent, Marco Rubio, Marco Rubio – LinkedIn, Pete Hegseth, Pete Hegseth – LinkedIn, Tulsi Gabbard – Director of National Intelligence, Tulsi Gabbard – LinkedIn, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, Peter Navarro, Richard Grenell / LinkedIn, U.S. Transportation Secretary Sean Duffy / US Department of Transportation, Sean Duffy / LinkedIn, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal sbusinesses, criminal associates, crime partners]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-14 5:49 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -46,9 +46,9 @@ In addition to the “heated confrontation” between [Bondi](https://www.justic
 
 This schism comes on the heels of [Elon Musk](https://ir.tesla.com/corporate/elon-musk) and [Treasury](https://home.treasury.gov/) [Secretary Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) [getting into a heated shouting match](https://www.msnbc.com/rachel-maddow-show/maddowblog/musk-bessent-shouting-match-white-house-rcna202830) at the [White House](https://www.whitehouse.gov/). Meanwhile, [Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) and [Commerce](https://www.commerce.gov/) [Secretary Howard Lutnick](https://www.commerce.gov/about/leadership/howard-lutnick) have been [at odds](https://www.wsj.com/politics/policy/trump-tariff-pause-navarro-bessent-lutnick-b9e864fb) with [White House](https://www.whitehouse.gov/) trade adviser [Peter Navarro](https://www.linkedin.com/in/peter-navarro-93167122/); and [Musk](https://ir.tesla.com/corporate/elon-musk), during his tenure, [also clashed](https://www.msnbc.com/rachel-maddow-show/maddowblog/elon-musk-calls-peter-navarro-moron-white-house-divisions-burst-public-rcna200272) with [Navarro](https://www.linkedin.com/in/peter-navarro-93167122/), [Duffy](https://www.nytimes.com/2025/03/07/us/politics/trump-musk-doge-power.html) and [Rubio](https://www.msnbc.com/rachel-maddow-show/maddowblog/rubios-tenure-secretary-state-reaches-new-lows-reported-white-house-te-rcna195656).
 
-It led [The Associated Press](https://www.apnews.com/) to recently report, “The infighting and backstabbing that plagued [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donald.com/)’s first term have returned as a threat to his second, with deepening fissures over trade, national security and questions of personal loyalty.”
+It led [The Associated Press](https://apnews.com/) to recently report, “The infighting and backstabbing that plagued [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donald.com/)’s first term have returned as a threat to his second, with deepening fissures over trade, national security and questions of personal loyalty.”
 
-That [AP](https://www.apnews.com/) article was published in April. There’s reason to believe things are worse now.
+That [AP](https://apnews.com/) article was published in April. There’s reason to believe things are worse now.
 
 As we’ve [discussed](https://www.msnbc.com/rachel-maddow-show/maddowblog/three-months-trumps-white-house-appears-increasingly-divided-rcna202096), throughout American history, there have been administrations with rival factions, but those divisions usually take time. On [Team Trump](https://www.donald.com/), the cracks are bursting into view just six months after Inauguration Day.
 
@@ -89,7 +89,7 @@ This report updates our [related earlier coverage](https://www.msnbc.com/rachel-
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
     - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
@@ -118,13 +118,13 @@ This report updates our [related earlier coverage](https://www.msnbc.com/rachel-
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
-    - [Congress](https;//www.congress.gov/)
+    - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
@@ -203,7 +203,7 @@ This report updates our [related earlier coverage](https://www.msnbc.com/rachel-
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

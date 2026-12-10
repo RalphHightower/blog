@@ -26,21 +26,21 @@ As aggressive tactics from [Immigration and Customs Enforcement agents](https://
 
 When a reporter asked [White House](https://www.whitehouse.gov/) press secretary Karoline Leavitt who, exactly, the president believes is paying the protesters, instead of answering the question, she claimed that [Trump](https://www.donaldjtrump.com/) has “a lot of common sense” — despite the fact that his conspiracy theory is neither common nor sensible.
 
-But even more interesting were the comments from [Director of National Intelligence](https://www.odni.gov/) [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) during her recent [Faux News](https://www.foxnews.com/) appearance.
+But even more interesting were the comments from [Director of National Intelligence](https://www.dni.gov/) [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) during her recent [Faux News](https://www.foxnews.com/) appearance.
 
-“This is something that the [Department of Justice](https://www.justice.gov/) and the [FBI](https://www.fbi.gov/) are looking into. Who is funding these protestors?” the [DNI](https://www.odni.gov/) asked rhetorically. [Gabbard added](https://x.com/Acyn/status/1932955717788631265) that she believes that protesters are “obviously” being “orchestrated.”
+“This is something that the [Department of Justice](https://www.justice.gov/) and the [FBI](https://www.fbi.gov/) are looking into. Who is funding these protestors?” the [DNI](https://www.dni.gov/) asked rhetorically. [Gabbard added](https://x.com/Acyn/status/1932955717788631265) that she believes that protesters are “obviously” being “orchestrated.”
 
 For now, let’s not dwell on the fact that it’s not at all “obvious” that a secret rascal is putting up enormous amounts of money to pay people to protest against the president and his agenda. Given the scope of the public outrage, the idea that the protesters — in [L.A.](https://lacity.gov/) and in cities across the country — are being paid is plainly silly.
 
-But I’m wondering if [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) is correct about what federal law enforcement is “looking into.”
+But I’m wondering if [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) is correct about what federal law enforcement is “looking into.”
 
-Just because the [DNI](https://www.odni.gov/) claimed that Trump’s conspiracy theory is generating [Justice Department](https://www.justice.gov/) and [FBI](https://www.fbi.gov/) scrutiny doesn’t mean that it’s actually happening. [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) says all sorts of things that have little bearing on reality, so it’s best not to make any assumptions.
+Just because the [DNI](https://www.dni.gov/) claimed that Trump’s conspiracy theory is generating [Justice Department](https://www.justice.gov/) and [FBI](https://www.fbi.gov/) scrutiny doesn’t mean that it’s actually happening. [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) says all sorts of things that have little bearing on reality, so it’s best not to make any assumptions.
 
 But if she’s correct, it’s unsettling to think federal law enforcement resources have been diverted in such a ridiculous way.
 
 What’s more, there’s a larger pattern to consider. The [New York Times](https://www.nytimes.com/) reported this week that top officials at the [DOJ](https://www.justice.gov/) and the [FBI](https://www.fbi.gov/) are scrambling to keep up with [Trump](https://www.donaldjtrump.com/) priorities that are “rooted in misinformation and conspiracy theories.” The article added that [Attorney General](https://www.justice.gov/) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general), [FBI](https://www.fbi.gov/) [Director Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) and [FBI](https://www.fbi.gov/) [Deputy Director Dan Bongino](https://www.fbi.gov/about/leadership-and-structure/deputy-director-dan-bongino) are now “running what amounts to a conspiracy theory fulfillment center with unstocked shelves, critics say.”
 
-With this in mind, [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)’s claims might’ve sounded outlandish, but they might very well have been right.
+With this in mind, [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)’s claims might’ve sounded outlandish, but they might very well have been right.
 
 Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/rachel-maddow-show)," the editor of [MaddowBlog](https://www.msnbc.com/rachel-maddow-show) and an [MSNBC](https://www.msnbc.com/) political contributor. He's also the bestselling author of ["Ministry of Truth: Democracy, Reality, and the Republicans' War on the Recent Past."](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
 
@@ -87,11 +87,11 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
@@ -164,7 +164,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
     - [President Donald Trump (47)](https://www.whitehouse.gov/administration/donald-j-trump/)
     - [President Trump (47) Administration](https://www.whitehouse.gov/administration/)
     - [President Trump (47) Cabinet](https://www.whitehouse.gov/administration/the-cabinet/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

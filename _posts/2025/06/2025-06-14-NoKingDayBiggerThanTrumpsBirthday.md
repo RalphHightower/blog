@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [MSNBC, Indivisible, Ezra Levin / Indivisible, Ezra Levin / LinkedIn, Drum Major Institute / Home, Martin Luther King III - Drum Major Institute, Arndrea Waters King - Drum Major Institute, Martin Luther King Jr. - Wikipedia, California (CA), Florida (FL), Washington (WA), Maine.gov, Federal Government, Constitution of the United States, First Amendment, Supreme Court of the United States (SCOTUS), US Courts, Central Intelligence Agency (CIA), Department of Defense (DOD), Joint Chiefs of Staff (JCS), U.S. Army’s 250th Birthday Celebration, U.S. Military Academy West Point, U.S. Air Force, U.S. Army, U.S. Army’s 250th Birthday Celebration, U.S. Coast Guard (USCG), U.S. Marine Corps, National Guard, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Office of the Director of National Intelligence (ODNI), Department of Homeland Security (DHS), Congress, Senate, House of Representatives, Lloyd Doggett (D-TX37), House Budget Committee, President of the United States (POTUS), White House (WH), Donald J Trump, Mar-a-Lago, President Donald Trump (45), President Donald Trump (47), President Trump Administration (47), politics, vanity, no kings rally, June 14 2025]
-categories: [Donald Trump]
+categories: [Donald Trump, authoritarian, 50501, No Kings, fight tyranny, defend liberty, Ezra Levin, Leah Greenberg]
 date: 2025-06-14 1:55 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -55,7 +55,7 @@ Authoritarian moments can feel permanent. But they never are. They crack when pe
 - [Martin Luther King III - Drum Major Institute](https://drummajorinst.org/board/martin-luther-king-iii/)
 - [Arndrea Waters King - Drum Major Institute](https://drummajorinst.org/board/arndrea-waters-king/)
 - [Martin Luther King Jr. - Wikipedia](https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.)
-- [California (CA)](https://www.ca.gov=)
+- [California (CA)](https://www.ca.gov/)
 - [Florida (FL)](https://www.myflorida.gov/)
 - [Washington (WA)](https://wa.gov/)
 - [Maine.gov](https://www.maine.gov/portal/index.html)
@@ -82,11 +82,11 @@ Authoritarian moments can feel permanent. But they never are. They crack when pe
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

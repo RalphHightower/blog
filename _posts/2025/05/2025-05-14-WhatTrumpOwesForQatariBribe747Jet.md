@@ -61,7 +61,7 @@ He’s not even the first foreign leader to be gifted a [747-8](https://www.boei
 
 But this is the thing: The Gulf states have been doing this forever. They don’t have huge armies, but they have a lot of oil and a lot of money, and they use it to extend their geopolitical dominance. That only goes so far with a traditional, law-abiding [American](https://www.usa.gov/) [administration](https://www.whitehouse.gov/administration/). However, with [Trump](https://www.donaldjtrump.com/), a man not just willing but thirsty to trade on the trappings of the office that [American voters](https://www.fec.gov/) bestowed on him, the sky is the limit.
 
-Chris Hayes hosts [“All In with Chris Hayes”](http://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a [Bernard Schwartz Fellow](https://www.bernardlschwartz.com/us-economic-policy) at the [New America Foundation](http://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
+Chris Hayes hosts [“All In with Chris Hayes”](https://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a [Bernard Schwartz Fellow](https://www.bernardlschwartz.com/us-economic-policy) at the [New America Foundation](https://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
 Allison Detzel contributed.
 
 - media
@@ -69,7 +69,7 @@ Allison Detzel contributed.
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -111,8 +111,8 @@ Allison Detzel contributed.
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -199,7 +199,7 @@ Allison Detzel contributed.
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -225,8 +225,8 @@ Allison Detzel contributed.
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

@@ -37,7 +37,7 @@ But Grijalva says her constituents need her now.
 
 “Every day that I am not sworn in is another day that my constituents are blocked from critical constituent services and excluded from debates happening right now that affect their lives,” Grijalva said at a news conference Wednesday.
 
-Moments after it wrapped, Grijalva, flanked by members of the [Congressional Hispanic Caucus](http://chc.house.gov/), said she was reminded while re-entering the [Capitol](https://www.congress.gov/) that she is “essentially a tourist.” She has not yet gotten a “pin” that identifies her as a lawmaker, so she can’t use special entrances to access the [Capitol](https://www.congress.gov/).
+Moments after it wrapped, Grijalva, flanked by members of the [Congressional Hispanic Caucus](https://chc.house.gov/), said she was reminded while re-entering the [Capitol](https://www.congress.gov/) that she is “essentially a tourist.” She has not yet gotten a “pin” that identifies her as a lawmaker, so she can’t use special entrances to access the [Capitol](https://www.congress.gov/).
 
 “I’m a member-elect, which means that you don’t get the benefits. So when I don’t have a pin, I can’t go in through, like, the quick line where members of [Congress](https://www.congress.gov/) and staff are allowed to go through an expedited line because we have meetings and other things,” Grijalva said.
 
@@ -163,7 +163,7 @@ Nnamdi Egwuonwu is a reporter for [MSNBC](https://www.msnbc.com/).
             - [Mike Johnson (T-LA4)](https://mikejohnson.house.gov/)
                 - [Speaker](https://speaker.house.gov/)
             - [Office of the Clerk, U.S. House of Representatives](https://clerk.house.gov/)
-            - [Congressional Hispanic Caucus](http://chc.house.gov/)
+            - [Congressional Hispanic Caucus](https://chc.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump autocracy

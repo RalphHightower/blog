@@ -27,7 +27,7 @@ But this news also serves as a reminder to make sure we look at not just what th
 
 Those losses could be linked to [Trump](https://www.donaldjtrump.com/) opening a new front in his trade war. Seemingly out of nowhere, on Sunday [Trump](https://www.donaldjtrump.com/) announced on social media that he wants to put tariffs on movies not made in the [United States](https://www.usa.gov/).
 
-“The Movie Industry in America is DYING a very fast death,” [Trump wrote on Truth Social.](https://truthsocial.com/@realDonaldTrump/posts/114452117143235155). “Other Countries are offering all sorts of incentives to draw our filmmakers and studios away from the United States. Hollywood, and many other areas within the [U.S.A.](https://www.usa.gov/), are being devastated. … Therefore, I am authorizing the [Department of Commerce](https://www.commerce.gov/), and the [United States Trade Representative](http://www.ustr.gov/), to immediately begin the process of instituting a 100% Tariff on any and all Movies coming into our Country that are produced in Foreign Lands. WE WANT MOVIES MADE IN AMERICA, AGAIN!”
+“The Movie Industry in America is DYING a very fast death,” [Trump wrote on Truth Social.](https://truthsocial.com/@realDonaldTrump/posts/114452117143235155). “Other Countries are offering all sorts of incentives to draw our filmmakers and studios away from the United States. Hollywood, and many other areas within the [U.S.A.](https://www.usa.gov/), are being devastated. … Therefore, I am authorizing the [Department of Commerce](https://www.commerce.gov/), and the [United States Trade Representative](https://www.ustr.gov/), to immediately begin the process of instituting a 100% Tariff on any and all Movies coming into our Country that are produced in Foreign Lands. WE WANT MOVIES MADE IN AMERICA, AGAIN!”
 
 Still no word from the [White House](https://www.whitehouse.gov/) on how placing tariffs on foreign-made movies would even work. However, we have learned that actor and Trump ally [actor and Trump ally Jon Voight](https://www.nbcnews.com/pop-culture/pop-culture-news/jon-voight-hollywood-plan-donald-trump-tariffs-rcna204968) is directly involved in the [president](https://www.whitehouse.gov/)’s push to “make Hollywood great again.”
 
@@ -66,7 +66,7 @@ Allison Detzel contributed.
 - [Zachary Witkoff / LinkedIn](https://www.linkedin.com/in/zachary-witkoff-038a4143/)
 - [Donald Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/)
 - [Eric F. Trump](https://www.linkedin.com/in/erictrump/)
-- [The Official Portal of the UAE Government](https://u.ae/)- [Russia](http://government.ru/)
+- [The Official Portal of the UAE Government](https://u.ae/)- [Russia](https://government.ru/)
 - [Democrat Party](https://www.democrats.org/)
 - [Trump Party](https://www.gop.com/)
 - [Constitution of the United States](https://constitution.congress.gov/)
@@ -90,7 +90,7 @@ Allison Detzel contributed.
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)
 - [House of Representatives](https://www.house.gov/)
-- [U.S. Trade Representative](http://www.ustr.gov/)
+- [U.S. Trade Representative](https://www.ustr.gov/)
 - [Department of Justice (DOJ)](https://www.justice.gov/)
 - [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/)
 - [Internal Revenue Service (IRS)](https://www.irs.gov/)

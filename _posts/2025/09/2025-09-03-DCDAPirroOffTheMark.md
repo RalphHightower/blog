@@ -44,7 +44,7 @@ By no stretch am I a tough-on-crime, lock-’em-all-up kind of person, but it is
 
 > *It is clear that [Pirro](https://www.justice.gov/usao-dc/staff-profile/meet-us-attorney)’s office is not prosecuting gun cases to the “fullest extent.”*
 
-[The Post](https://www.washingtonpost.com/), citing a transcript of the Aug. 21 proceeding, reports that prosecutor Rachel Bruce told [Judge Andrea Hertzfeld](http://www.dccourts.gov/node/23051) that “the charge that the defendant was sentenced [for] in this case was carrying a rifle without a license” and that “the government is no longer prosecuting or pursuing those types of charges.” And in a move that stunned even the teen’s defense attorney, the prosecutor asked that the judge “terminate probation.”
+[The Post](https://www.washingtonpost.com/), citing a transcript of the Aug. 21 proceeding, reports that prosecutor Rachel Bruce told [Judge Andrea Hertzfeld](https://www.dccourts.gov/node/23051) that “the charge that the defendant was sentenced [for] in this case was carrying a rifle without a license” and that “the government is no longer prosecuting or pursuing those types of charges.” And in a move that stunned even the teen’s defense attorney, the prosecutor asked that the judge “terminate probation.”
 
 “I see that big smile on your face,” the judge told the teen before saying she was releasing him from probation per the government’s request. The prosecutor also suggested that the teen’s attorney should file whatever he needs to file to have his client’s sentence vacated.
 
@@ -74,7 +74,7 @@ Jarvis DeBerry is an opinion editor for MSNBC Daily. He was previously editor-in
 - state, local governments
 - [Washington DC](https://dc.gov/)
     - [Chapter 45. Weapons and Possession of Weapons. / D.C. Law Library](https://code.dccouncil.gov/us/dc/council/code/titles/22/chapters/45/)
-    - [Hertzfeld, Andrea / District of Columbia Courts](http://www.dccourts.gov/node/23051)
+    - [Hertzfeld, Andrea / District of Columbia Courts](https://www.dccourts.gov/node/23051)
 - political parties
 - [Trumpian Party](https://www.gop.com/)
 - [Democrat Party](https://www.democrats.org/)

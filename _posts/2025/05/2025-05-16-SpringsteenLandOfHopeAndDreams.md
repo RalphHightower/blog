@@ -2,15 +2,15 @@
 layout: post
 tags: [The Trump 2.0 Corruption Tour 2025 –  🇸🇦 🇶🇦 🇦🇪, media, MSNBC, NBC News, HuffPost - Breaking News U.S. and World News / HuffPost, Rolling Stone, The New Yorker, Esquire - Men’s Fashion Cocktails Politics Interviews and Women, artists, Allman Brothers Band – Where Music Plus Friends Equals Family, Bruce Springsteen, Bruce Springsteen – YouTube channel, Land of Hope and Dreams / Bruce Springsteen, The Official Website of Taylor Swift, Eras Tour – Taylor Swift’s Self Titled Official Archive Site, Oprah Winfrey, Beyoncé, Warren Beatty, Shirley MacLaine, Peter Paul and Mary, Simon and Garfunkel, Alan Alda, Julie Christie, Dustin Hoffman, John Lennon, Rita Hayworth, Orson Welles, Judy Garland, Humphrey Bogart, James Cagney, Groucho Marx, Frank Sinatra., Janet Leigh, Tony Curtis, Sammy Davis Jr., Nat King Cole, Judy Garland, Sammy Davis Jr., Al Jolson, Kid Rock, Ted Nugent, companies, American Federation of Musicians - Musicians standing together have the power. - Musicians standing together have the power., Elon Musk, Elon Musk, The Boring Company, Neuralink, SpaceX, Starlink, Tesla, Twitter, X, xAI, universities, University of Saint Mary / University of Saint Mary, Mark Harvey / University of Saint Mary, Amazon.com –  Celebrity Influence –  Politics Persuasion and Issue-Based Advocacy –  9780700624980 –  Mark Harvey –  Books, foreign countries, United Kingdom Government, Manchester City Council Homepage, Russia, Vladimir Putin, Volodymyr Zelenskyy, Ukraine, political parties, Democrat Party, Trump Party, States, South Carolina, Governor of South Carolina, Governor’s Biography / S.C. Governor Henry McMaster, Texas Government, Welcome to the City of Houston eGovernment Center, The Official Web Site for The State of New Jersey, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, U.S. Constitution - Second Amendment / Resources / Constitution Annotated / Congress.gov / Library of Congress, Federal Election Commission, Government Accountability Office (GAO), Department of State (DOS), US Agency for International Development (USAID), Office of Government Ethics (OGE), 2016 campaign, Department of Justice (DOJ), Securities and Exchange (SEC), Department of Treasury (Treasury), Joint Chiefs of Staff, Department of Defense (DOD), Air Force, 379th Air Expeditionary Wing, VC-25 - Air Force One > Air Force > Fact Sheet Display, Congress, Senate, House of Representatives, President of the United States (POTUS), Warren Harding, Franklin Roosevelt, Richard Nixon Presidential Library and Museum / Richard Nixon Museum and Library, Jimmy Carter Presidential Library and Museum / Jimmy Carter Library, Ronald Reagan Presidential Library & Museum / Ronald Reagan, President Barack Obama, President Joe Biden, The Office of Kamala D. Harris, White House (WH), Trump Grift, Donald J Trump, Department of Government Efficiency (DOGE), The Mar-a-Lago Club, $TRUMP, $MELANIA, President Donald Trump (45), President Donald Trump (47), President Trump Administration (47), Addressing Risks from Chris Krebs and Government Censorship – The White House. April 9 2025, Fact Sheet –  President Donald J. Trump Addresses Risks from Chris Krebs and Government Censorship – The White House. April 9 2025, Ending The Weaponization Of The Federal Government. Presidential Actions. January 20 2025, Restoring Freedom Of Speech And Ending Federal Censorship. Presidential Actions. January 20 2025, Additional Measures to Combat Anti-Semitism – The White House. January 29 2025, Fact Sheet –  President Donald J. Trump Takes Forceful and Unprecedented Steps to Combat Anti-Semitism – The White House. January 30 2025, Donald J. Trump Presidential Library, Trump Library Foundation, grift, politics, protest, music]
 categories: [Bruce Springsteen]
-date: 2025-05-21 5:43 PM
 excerpt: "There’s some very weird, strange and dangerous shit going on out there right now. In America, they are persecuting people for using their right to free speech and voicing their dissent. This is happening now. In America, the richest men are taking satisfaction in abandoning the world’s poorest children to sickness and death. This is happening now. In my country, they’re taking sadistic pleasure in the pain they inflict on loyal American workers. They’re rolling back historic civil rights legislation that has led to a more just and plural society. They are abandoning our great allies and siding with dictators against those struggling for their freedom. They are defunding American universities that won’t bow down to their ideological demands. They are removing residents off American streets and, without due process of law, are deporting them to foreign detention centers and prisons. This is all happening now. A majority of our elected representatives have failed to protect the American people from the abuses of an unfit president and a rogue government. They have no concern or idea for what it means to be deeply American. The America l’ve sung to you about for 50 years is real and regardless of its faults is a great country with a great people. So we’ll survive this moment. Now, I have hope, because I believe in the 07 of what the great American writer James Baldwin said. He said, “In this world, there isn’t as much humanity as one would like, but there’s enough.” Let’s pray."
 #image: 'BASEURL/assets/blog/img/.png'
 #description:
 #permalink:
+date: 2025-05-21 5:43 PM
 title: "Bruce Springsteen: “Raise Your Voices Against Authoritarianism and Let Freedom Ring!”"
 ---
 
-[Trump](https://www.donaldjtrump.com/) still has washed-up [Kid Rock](http://kidrock.com/) and [Ted Nugent](https://www.tednugent.com/). 
+[Trump](https://www.donaldjtrump.com/) still has washed-up [Kid Rock](https://kidrock.com/) and [Ted Nugent](https://www.tednugent.com/). 
 
 ## [Bruce Land of Hope and Dreams - YouTube](https://www.youtube.com/watch?v=6ZHWIYHlXOs)
 
@@ -89,7 +89,7 @@ I don't this so. Celebrities typically do not get paid for making endorsements. 
 
 “Usually I am reluctant to respond to rumors in general, but these days I realize that if you don’t stop a lie, it gets bigger. I was not paid a dime,” [Winfrey said in video response](https://deadline.com/2024/11/oprah-winfrey-kamala-harris-endorsement-1236177219/) to the [Trump](https://www.donaldjtrump.com/) post. “My time and energy was my way of supporting the campaign. For the livestreaming event in September, my production company Harpo was asked to bring in set design, lights, cameras, crew, producers and every other item necessary (including the benches and the chairs we sat on) to put on a live production. I did not take any personal fee. However, the people who worked on that production needed to be paid. And were. End of story.”
 
-Tina Knowles [issued a similar denial](http://usatoday.com/story/entertainment/music/2025/05/19/beyonce-endorsement-kamala-harris-donald-trump/83726282007/) last year when the same rumors circulated about her daughter: “The lie is that [Beyoncé](https://beyonce.com/) was paid 10 million dollars to speak at a rally in [Houston](https://www.houstontx.gov/) for [Vice President](https://www.whitehouse.gov/) [Kamala Harris](https://kamalaharris.com/). When In Fact: [Beyoncé](https://beyonce.com/) did not receive a penny for speaking at a [Presidential candidate](https://www.whitehouse.gov/) [Vice President](https://bidenwhitehouse.archives.gov/) [Kamala Harrris](https://kamalaharris.com/)’ Rally in [Houston](https://www.houstontx.gov/)."
+Tina Knowles [issued a similar denial](https://usatoday.com/story/entertainment/music/2025/05/19/beyonce-endorsement-kamala-harris-donald-trump/83726282007/) last year when the same rumors circulated about her daughter: “The lie is that [Beyoncé](https://beyonce.com/) was paid 10 million dollars to speak at a rally in [Houston](https://www.houstontx.gov/) for [Vice President](https://www.whitehouse.gov/) [Kamala Harris](https://kamalaharris.com/). When In Fact: [Beyoncé](https://beyonce.com/) did not receive a penny for speaking at a [Presidential candidate](https://www.whitehouse.gov/) [Vice President](https://bidenwhitehouse.archives.gov/) [Kamala Harrris](https://kamalaharris.com/)’ Rally in [Houston](https://www.houstontx.gov/)."
 
 It all looks aboveboard and normal. Then there’s the obvious flaw in [Trump](https://www.donaldjtrump.com/)’s argument: Billionaire [Winfrey is so rich she flies in English Muffins from Napa.](https://www.businessinsider.com/oprah-biggest-luxury-is-english-muffins-from-napa-valley-2017-8). Why would she be persuaded to do anything for a paltry million dollars?
 
@@ -132,7 +132,7 @@ By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
 As [Donald Trump](https://www.donaldjtrump.com/) prepared for [an important meeting with Russia’s Vladimir Putin](https://www.nbcnews.com/world/russia/trump-set-implore-putin-end-bloodbath-ukraine-high-stakes-phone-call-rcna207612), it stood to reason that the [American](https://www.usa.gov/) [president](https://www.whitehouse.gov/) might spend the morning meeting with aides, reviewing his notes and strategy, and making sure he was fully prepared for a round of delicate diplomacy.
 
-But shortly before the [Trumpian](https://www.gop.com/)’s sensitive discussion with his counterpart in [Moscow](http://kremlin.ru/) got underway, he decided to let the world know what else was on his mind. [HuffPost reported](https://www.huffpost.com/entry/trump-celebrities-investigation_n_682ada2fe4b02ef0f55d3baf):
+But shortly before the [Trumpian](https://www.gop.com/)’s sensitive discussion with his counterpart in [Moscow](https://kremlin.ru/) got underway, he decided to let the world know what else was on his mind. [HuffPost reported](https://www.huffpost.com/entry/trump-celebrities-investigation_n_682ada2fe4b02ef0f55d3baf):
 
 [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) on Monday launched a new attack on rock legend [Bruce Springsteen](https://brucespringsteen.net/) along with several other major celebrities during a middle-of-the-night rant on his [Liars Club](https://truthsocial.com/) website. ... He also attacked [Beyoncé](https://beyonce.com/), [Oprah Winfrey](https://www.oprah.com/) and [Bono](https://www.u2.com/), claiming without evidence they were all paid to endorse Harris during last year’s presidential election.
 
@@ -144,7 +144,7 @@ Evidently, however, these were not his final words on the subject.
 
 As part of the same weird rant, the president — again, ahead of his Putin meeting — went on to write, “I am going to call for a major investigation into this matter. Candidates aren’t allowed to pay for ENDORSEMENTS, which is what Kamala did, under the guise of paying for entertainment. In addition, this was a very expensive and desperate effort to artificially build up her sparse crowds. IT’S NOT LEGAL! For these unpatriotic ‘entertainers,’ this was just a CORRUPT & UNLAWFUL way to capitalize on a broken system.”
 
-Nearly eight hours later, when he probably should’ve been preparing for his meeting related to the war in [Ukraine](https://www.gov.ua/), the [American](https://www.usa.gov/) [president](https://www.whitehouse.gov/) returned to the subject. “According to news reports, Beyoncé was paid $11,000,000 to walk onto a stage, quickly ENDORSE KAMALA, and walk off to loud booing for never having performed, NOT EVEN ONE SONG!” [he wrote](https://truthsocial.com/@realDonaldTrump/114534665591178846).
+Nearly eight hours later, when he probably should’ve been preparing for his meeting related to the war in [Ukraine](https://www.kmu.gov.ua/), the [American](https://www.usa.gov/) [president](https://www.whitehouse.gov/) returned to the subject. “According to news reports, Beyoncé was paid $11,000,000 to walk onto a stage, quickly ENDORSE KAMALA, and walk off to loud booing for never having performed, NOT EVEN ONE SONG!” [he wrote](https://truthsocial.com/@realDonaldTrump/114534665591178846).
 
 “Remember, the Democrats and Kamala illegally paid her millions of Dollars for doing nothing other than giving Kamala a full throated ENDORSEMENT. THIS IS AN ILLEGAL ELECTION SCAM AT THE HIGHEST LEVEL! IT IS AN ILLEGAL CAMPAIGN CONTRIBUTION! BRUCE SPRINGSTEEN, OPRAH, BONO AND, PERHAPS, MANY OTHERS, HAVE A LOT OF EXPLAINING TO DO!!!”
 
@@ -191,7 +191,7 @@ Still, he said, “The [America](https://www.usa.gov/) that I’ve sung to you a
 
 The [White House almost immediately responded](https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-springsteen-opens-uk-tour-calling-trump-unfit-office-rcna207194), dismissing [Springsteen](https://brucespringsteen.net/) as “an elite and out-of-touch” celebrity: “Bruce is welcome to stay overseas while hardworking Americans enjoy a secure border and cooling inflation thanks to President [Trump](https://www.donaldjtrump.com/).”
 
-Then, Friday morning, apparently from [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) on the way back from his Middle East trip, [Trump](https://www.donaldjtrump.com/) shot back via [social media](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/posts/114517896576879203).
+Then, Friday morning, apparently from [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) on the way back from his Middle East trip, [Trump](https://www.donaldjtrump.com/) shot back via [social media](https://truthsocial.com/@realDonaldTrump/posts/114517896576879203).
 
 “I see that Highly Overrated Bruce [Springsteen](https://brucespringsteen.net/) goes to a Foreign Country to speak badly about the [President of the United States](https://www.whitehouse.gov/administration/donald-j-trump/),” [Trump](https://www.donaldjtrump.com/) wrote on [Liars Club](https://truthsocial.com/). “Never liked him, never liked his music, or his Radical Left Politics and, importantly, he’s not a talented guy — Just a pushy, obnoxious JERK, who fervently supported Crooked Joe Biden.”
 
@@ -297,7 +297,7 @@ He is set to [debut 83 previously unreleased songs](https://www.nbcnews.com/pop-
 
 - [The Trump 2.0 Corruption Tour 2025: 🇸🇦 🇶🇦 🇦🇪]({% link _posts/2025/05/2025-05-18-Trump20CorruptionTour.md %})
 - media
-- [MSNBC](https://www.msnbc.com=)
+- [MSNBC](https://www.msnbc.com/)
 - [NBC News](https://www.nbcnews.com/)
 - [HuffPost - Breaking News, U.S. and World News / HuffPost](https://www.huffpost.com/)
 - [Rolling Stone](https://www.rollingstone.com/)
@@ -334,7 +334,7 @@ He is set to [debut 83 previously unreleased songs](https://www.nbcnews.com/pop-
 - Judy Garland
 - Sammy Davis Jr.
 - Al Jolson
-- [Kid Rock](http://kidrock.com/)
+- [Kid Rock](https://kidrock.com/)
 - [Ted Nugent](https://www.tednugent.com/)
 - companies
 - [American Federation of Musicians - Musicians standing together have the power. - Musicians standing together have the power.](https://www.afm.org/)
@@ -355,10 +355,10 @@ He is set to [debut 83 previously unreleased songs](https://www.nbcnews.com/pop-
 - foreign countries 
 - [United Kingdom Government](https://www.gov.uk/)
 - [Manchester City Council Homepage](https://www.manchester.gov.uk/)
-- [Russia](http://government.ru/)
-- [Vladimir Putin](http://kremlin.ru/)
+- [Russia](https://government.ru/)
+- [Vladimir Putin](https://kremlin.ru/)
 - [Volodymyr Zelenskyy](https://www.president.gov.ua/)
-- [Ukraine](https://www.gov.ua/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
 - political parties
 - [Democrat Party](https://www.democrats.org/)
 - [Trump Party](https://www.gop.com/)
@@ -416,8 +416,8 @@ He is set to [debut 83 previously unreleased songs](https://www.nbcnews.com/pop-
 - [Restoring Freedom Of Speech And Ending Federal Censorship](https://www.whitehouse.gov/presidential-actions/2025/01/restoring-freedom-of-speech-and-ending-federal-censorship/). Presidential Actions. January 20, 2025
 - [Additional Measures to Combat Anti-Semitism – The White House](https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism/). January 29, 2025
 - [Fact Sheet: President Donald J. Trump Takes Forceful and Unprecedented Steps to Combat Anti-Semitism – The White House](https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-president-donald-j-trump-takes-forceful-and-unprecedented-steps-to-combat-anti-semitism/). January 30, 2025
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 - protest

@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Danny Cevallos, Cevallos & Wong, Edelman & Edelman, NBC News, Newsweek, Politico, Federal –  2020 Election Interference January 6 Insurrection, organizations, universities, political parties, foreign countries, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Supreme Court Justices, US Courts, Department of Justice (DOJ), Office of the Pardon Attorney, Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Hillary Clinton (D-NY) January 3 2001 – January 21 2009, House of Representatives, President of the United States (POTUS), White House (WH), Jimmy Carter Presidential Library and Museum / Jimmy Carter Library, President Bill Clinton, Clinton Library, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, Granting Pardons And Commutation Of Sentences For Certain Offenses Relating To The Events At Or Near The United States Capitol On January 6 2021. Presidential Actions January 20 2025, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal associates, criminal businesses, criminal partners, crime partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-28 6:08 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -30,9 +30,9 @@ Perhaps an even bigger question here: What does the government have to offer Max
 
 The most obvious answer is her freedom, which could come in the form of a presidential pardon. When asked about issuing a pardon or clemency to Maxwell, [Trump on Friday told reporters](https://www.nbcnews.com/politics/white-house/trump-says-hasnt-considered-pardoning-ghislaine-maxwell-allowed-rcna221080): “I’m allowed to do it, but it’s something I have not thought about.” For Maxwell’s part, her attorney [said in response to Trump’s comments](https://www.newsweek.com/ghislaine-maxwell-trump-pardon-lawyer-reacts-2104306): “We haven’t spoken to the [president](https://www.whitehouse.gov/) — or anybody — about a pardon,” but added, “we hope he exercises that power in a right and just way.”
 
-The pardon power is arguably the broadest power granted to the [president](https://www.whitehouse.gov/) by the [Constitution](https://constitution.congress.gov/). Indeed, it knows few strictures. And that was before the [Supreme Court’s 2024 presidential immunity decision](https://www.msnbc.com/opinion/msnbc-opinion/obama-trump-immunity-epstein-files-rcna220856). The court’s decision in [Trump](https://www.donaldjtrump.com/) v. United States held that a former [president](https://www.whitehouse.gov/) has absolute immunity from criminal prosecution for core official acts, presumptive immunity for other official acts, and no immunity for private or unofficial conduct. The pardon power unquestionably falls into the first category: It’s a core official act.
+The pardon power is arguably the broadest power granted to the [president](https://www.whitehouse.gov/) by the [Constitution](https://constitution.congress.gov/constitution/). Indeed, it knows few strictures. And that was before the [Supreme Court’s 2024 presidential immunity decision](https://www.msnbc.com/opinion/msnbc-opinion/obama-trump-immunity-epstein-files-rcna220856). The court’s decision in [Trump](https://www.donaldjtrump.com/) v. United States held that a former [president](https://www.whitehouse.gov/) has absolute immunity from criminal prosecution for core official acts, presumptive immunity for other official acts, and no immunity for private or unofficial conduct. The pardon power unquestionably falls into the first category: It’s a core official act.
 
-As law professor Kim Wehle [pointed out some time](https://www.politico.com/news/magazine/2024/05/30/supreme-court-pardon-power-donald-trump-00160486), when the [Supreme Court](https://www.supremecourt.gov/)’s immunity decision was before the court on oral argument, the parties seemed to agree that the pardon power “unlike virtually any other provision of the [Constitution](https://constitution.congress.gov/), cannot be reasonably construed as limited or constrained in any way, for any reason — even if used corruptly or to facilitate the commission of a crime.” [Justice Sonia Sotomayor](https://www.supremecourt.gov/about/justices.aspx) answered the question even more directly in her [dissent](https://urldefense.com/v3/__https:/www.bbc.co.uk/news/articles/c035zqe7lgro__;!!PIZeeW5wscynRQ!oRbUQRDaG8dIf3ycmEqxB0tJ8ht8sSPu1N4TA0c_f5OA3-Rj1Ytvs5RRGsadoCn2ZBHz8csbPknitWM5PVe--H4$): “Takes a bribe in exchange for a pardon? Immune. Immune, immune, immune.”
+As law professor Kim Wehle [pointed out some time](https://www.politico.com/news/magazine/2024/05/30/supreme-court-pardon-power-donald-trump-00160486), when the [Supreme Court](https://www.supremecourt.gov/)’s immunity decision was before the court on oral argument, the parties seemed to agree that the pardon power “unlike virtually any other provision of the [Constitution](https://constitution.congress.gov/constitution/), cannot be reasonably construed as limited or constrained in any way, for any reason — even if used corruptly or to facilitate the commission of a crime.” [Justice Sonia Sotomayor](https://www.supremecourt.gov/about/justices.aspx) answered the question even more directly in her [dissent](https://urldefense.com/v3/__https:/www.bbc.co.uk/news/articles/c035zqe7lgro__;!!PIZeeW5wscynRQ!oRbUQRDaG8dIf3ycmEqxB0tJ8ht8sSPu1N4TA0c_f5OA3-Rj1Ytvs5RRGsadoCn2ZBHz8csbPknitWM5PVe--H4$): “Takes a bribe in exchange for a pardon? Immune. Immune, immune, immune.”
 
 On the one hand, this kind of meeting — with prosecutors seeking information from a criminal in exchange for some leniency — goes on all the time. Government prosecutors routinely enter into cooperation agreements with criminals, including criminals who are liars — often convicted liars. In trials, prosecutors will own this. They will say in their closing arguments to a jury at trial something to the effect of, “We didn’t choose this witness; the defendant chose this witness.” Or, “Liars hang out with other liars; they don’t hang out with honest people.” Cooperating witnesses, or “cooperators,” testify favorably for prosecutors in return for leniency in their own cases.
 
@@ -56,14 +56,14 @@ Self-interested pardons have always been a hallmark of presidential pardons, tho
 
 It’s just that now, after the [Supreme Court](https://www.supremecourt.gov/) immunity decision, the [president](https://www.whitehouse.gov/) can probably openly sell pardons if he wants to. Let’s hope [Trump](https://www.donaldjtrump.com/) doesn’t want to sell one to Maxwell. Even if he is in fact “allowed to do it.”
 
-Danny Cevallos is an [MSNBC](https://www.msnbc.com/) legal analyst who practices in the areas of personal injury, [wrongful conviction](http://www.edelmanpclaw.com/Brand-Landing-Page_ppc_lp.shtml?dcmp=Branded_-_Search&_vsrefdom=p.7257) and criminal defense in [Pennsylvania](https://www.pa.gov/), [New York](https://www.ny.gov/) and the [U.S. Virgin Islands](https://www.vi.gov/) at the law firms of [Cevallos & Wong](http://www.cevalloswong.com/ourattorneys/danny/) in [Pennsylvania](https://www.pa.gov/) and [Edelman & Edelman](http://www.edelmanpclaw.com/) in [New York](https://www.ny.gov/), where he is of counsel.
+Danny Cevallos is an [MSNBC](https://www.msnbc.com/) legal analyst who practices in the areas of personal injury, [wrongful conviction](https://www.edelmanpclaw.com/Brand-Landing-Page_ppc_lp.shtml?dcmp=Branded_-_Search&_vsrefdom=p.7257) and criminal defense in [Pennsylvania](https://www.pa.gov/), [New York](https://www.ny.gov/) and the [U.S. Virgin Islands](https://www.vi.gov/) at the law firms of [Cevallos & Wong](https://www.cevalloswong.com/ourattorneys/danny/) in [Pennsylvania](https://www.pa.gov/) and [Edelman & Edelman](https://www.edelmanpclaw.com/) in [New York](https://www.ny.gov/), where he is of counsel.
 
 ----
 - media
 - [MSNBC](https://www.msnbc.com/)
     - Danny Cevallos
-        - [Cevallos & Wong](http://www.cevalloswong.com/ourattorneys/danny/)
-        - [Edelman & Edelman](http://www.edelmanpclaw.com/)
+        - [Cevallos & Wong](https://www.cevalloswong.com/ourattorneys/danny/)
+        - [Edelman & Edelman](https://www.edelmanpclaw.com/)
 - [NBC News](https://www.nbcbews.com/) 
 - [Newsweek](https://www.newsweek.com/)
 - [Politico](https://www.politico.com/)
@@ -73,7 +73,7 @@ Danny Cevallos is an [MSNBC](https://www.msnbc.com/) legal analyst who practices
 - political parties 
 - foreign countries 
 - federal government 
-- [Constitution of the United States](https://constitution.congress.gov/)
+- [Constitution of the United States](https://constitution.congress.gov/constitution/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
         - [Supreme Court Justices](https://www.supremecourt.gov/about/justices.aspx)
     - [US Courts](https://www.uscourts.gov/)
@@ -81,7 +81,7 @@ Danny Cevallos is an [MSNBC](https://www.msnbc.com/) legal analyst who practices
         - [Office of the Pardon Attorney](https://www.justice.gov/pardon)
    - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Hillary Clinton (D-NY) January 3, 2001 – January 21, 2009](https://bioguide.congress.gov/search/bio/C001041)

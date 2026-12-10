@@ -16,24 +16,24 @@ title: "Patti Smith – People Have The Power"
 <iframe width="560" height="315" src="https://www.youtube.com/embed/pPR-HyGj2d0?si=lmbDcGqVzsqAJvtL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Mar 23, 2011
-[Patti Smith's](https://www.pattismith.net/intro) official music video for 'People Have The Power'. Click to listen to [Patti Smith's](https://www.pattismith.net/intro) on Spotify: http://smarturl.it/PattiSSpot?IQid=PHP
+[Patti Smith's](https://www.pattismith.net/intro) official music video for 'People Have The Power'. Click to listen to [Patti Smith's](https://www.pattismith.net/intro) on Spotify: https://smarturl.it/PattiSSpot?IQid=PHP
 
-As featured on Land (1975-2002). Click to buy the track or album via iTunes: http://smarturl.it/PattiSLiTunes?IQid...
-Google Play: http://smarturl.it/PattiSPPPlay?IQid=PHP
-Amazon: http://smarturl.it/PattiSLAmz?IQid=PHP
+As featured on Land (1975-2002). Click to buy the track or album via iTunes: https://smarturl.it/PattiSLiTunes?IQid...
+Google Play: https://smarturl.it/PattiSPPPlay?IQid=PHP
+Amazon: https://smarturl.it/PattiSLAmz?IQid=PHP
 
 More from [Patti Smith](https://www.pattismith.net/intro)
 Looking For You (Was I):    • Patti Smith - Looking For You (Was I)
 Summer Cannibals:    • [Patti Smith's](https://www.pattismith.net/intro) - Summer Cannibals
 Smells Like Teen Spirit:    • Video
 
-More great classic rock videos here: http://smarturl.it/ClassicRocks?IQid=PHP
+More great classic rock videos here: https://smarturl.it/ClassicRocks?IQid=PHP
 
 Follow [Patti Smith](https://www.pattismith.net/intro)
-Website: http://www.pattismith.net/intro.html
+Website: https://www.pattismith.net/intro.html
 Facebook:   / patti-smith-212587898832647
 
-Subscribe to [Patti Smith's](https://www.pattismith.net/intro) on YouTube: http://smarturl.it/PattiSSub?IQid=PHP
+Subscribe to [Patti Smith's](https://www.pattismith.net/intro) on YouTube: https://smarturl.it/PattiSSub?IQid=PHP
 
 ---------
 

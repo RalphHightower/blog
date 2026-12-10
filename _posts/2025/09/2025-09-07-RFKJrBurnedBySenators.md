@@ -20,7 +20,7 @@ By Brandy Zadrozny
 
 [Robert F. Kennedy Jr.](https://www.hhs.gov/about/leadership/robert-kennedy.html) struggled to defend himself before [Congress](https://www.congress.gov/) on Thursday amid calls for his resignation and accusations that he is a danger to Americans’ health.
 
-During an unusually confrontational three-hour hearing before the [Senate](https://www.senate.gov/) [Finance Committee](http://www.finance.senate.gov/), the [health and human services](https://www.hhs.gov/) [secretary](https://www.hhs.gov/about/leadership/robert-kennedy.html) was accused of lying to [senators](https://www.senate.gov/) during his confirmation hearings and harming public health by restricting access to vaccines. He responded by lashing out, accusing [senators](https://www.senate.gov/) of misleading the public and corruption.
+During an unusually confrontational three-hour hearing before the [Senate](https://www.senate.gov/) [Finance Committee](https://www.finance.senate.gov/), the [health and human services](https://www.hhs.gov/) [secretary](https://www.hhs.gov/about/leadership/robert-kennedy.html) was accused of lying to [senators](https://www.senate.gov/) during his confirmation hearings and harming public health by restricting access to vaccines. He responded by lashing out, accusing [senators](https://www.senate.gov/) of misleading the public and corruption.
 
 The hearing represented the harshest congressional oversight of any [Cabinet](https://www.whitehouse.gov/administration//the-cabinet/) official since the start of [Donald Trump](https://www.donaldjtrump.com/)’s second term in January. One after the other, lawmakers — including [Republicans](https://www.gop.com/) — peppered [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) with questions over his chaotic leadership of the [Department of Health and Human Services](https://www.hhs.gov/), including [his firing of the director of the Centers for Disease Control and Prevention](https://www.msnbc.com/msnbc/news/cdc-rfk-jr-senior-leaders-resignations-susan-monarez-rcna227717), his anti-vaccine record and rhetoric, and his ongoing attacks on disease-fighting treatments.
 
@@ -36,13 +36,13 @@ Changes [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) has 
 
 The hearing, which was supposed to focus on [Trump](https://www.donaldjtrump.com/)’s 2026 [HHS](https://www.hhs.gov/) budget, was punctuated by explosive exchanges between [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) and the [senators](https://www.senate.gov/), many of whom he accused of lying and being corrupted by pharmaceutical money.
 
-“Every single day, there’s been an action that endangers the health and wellness of American families,” said [Sen.](https://www.senate.gov/) [Ron Wyden (D-OR)](https://www.wyden.senate.gov/), the highest ranking [Democrat](https://www.democrats.org/) on the [Senate](https://www.senate.gov/) [Finance Committee](http://www.finance.senate.gov/), where [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) testified. “[Robert Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) has elevated conspiracy theorists, crackpots and grifters to make life-or-death decisions about the health care of the American people.”
+“Every single day, there’s been an action that endangers the health and wellness of American families,” said [Sen.](https://www.senate.gov/) [Ron Wyden (D-OR)](https://www.wyden.senate.gov/), the highest ranking [Democrat](https://www.democrats.org/) on the [Senate](https://www.senate.gov/) [Finance Committee](https://www.finance.senate.gov/), where [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) testified. “[Robert Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) has elevated conspiracy theorists, crackpots and grifters to make life-or-death decisions about the health care of the American people.”
 
 A key [Senate](https://www.senate.gov/) [Republican](https://www.gop.com/), [Bill Cassidy (T-LA)](https://www.cassidy.senate.gov/), a doctor and chairman of the [Senate](https://www.senate.gov/) health committee who had reluctantly voted for [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s confirmation, joined with blistering questions of his own.
 
 [Cassidy](https://www.cassidy.senate.gov/) asked [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) to explain the inconsistencies between his support for [Trump](https://www.donaldjtrump.com/)’s Operation Warp Speed — the first-term program that delivered Covid vaccines to Americans, for which [Cassidy](https://www.cassidy.senate.gov/) recently suggested [Trump](https://www.donaldjtrump.com/) [should win a Nobel prize](https://x.com/SenBillCassidy](https://www.cassidy.senate.gov/)/status/1963275275690496059) — and [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)'s statements saying those vaccines caused widespread injuries and deaths.
 
-[Cassidy](https://www.cassidy.senate.gov/), who also sits on the [Finance Committee](http://www.finance.senate.gov/), noted that [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s hand-picked replacements for the vaccine experts he fired have been paid witnesses in legal cases against pharmaceutical manufacturers — a concern that [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) dismissed. And [Cassidy](https://www.cassidy.senate.gov/) cited concerns by fellow conservatives over actions taken by [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) that have limited access to covid vaccines.
+[Cassidy](https://www.cassidy.senate.gov/), who also sits on the [Finance Committee](https://www.finance.senate.gov/), noted that [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s hand-picked replacements for the vaccine experts he fired have been paid witnesses in legal cases against pharmaceutical manufacturers — a concern that [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) dismissed. And [Cassidy](https://www.cassidy.senate.gov/) cited concerns by fellow conservatives over actions taken by [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) that have limited access to covid vaccines.
 
 “I would say, effectively, we’re denying people vaccine,” [Cassidy](https://www.cassidy.senate.gov/) charged.
 
@@ -67,11 +67,11 @@ During [Warren](https://www.warren.senate.gov/)’s questioning, [Kennedy](https
 
 “I told her that she had to resign because I asked her, ‘Are you a trustworthy person?’ And she said, ‘No.’”
 
-“These changes were absolutely necessary adjustments to restore the agency to its role as the world’s gold-standard public health agency, with the central mission of protecting Americans from infectious disease,” [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) said of the chaos. “[CDC](https;//www.cdc.gov/) failed that responsibility miserably during Covid.”
+“These changes were absolutely necessary adjustments to restore the agency to its role as the world’s gold-standard public health agency, with the central mission of protecting Americans from infectious disease,” [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) said of the chaos. “[CDC](https://www.cdc.gov/) failed that responsibility miserably during Covid.”
 
-[Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) acknowledged he had rejected the expertise of veteran [CDC](https;//www.cdc.gov/) officials.
+[Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) acknowledged he had rejected the expertise of veteran [CDC](https://www.cdc.gov/) officials.
 
-During the hearing, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) acknowledged he had rejected the expertise of veteran [CDC](https;//www.cdc.gov/) officials. When asked who at the [CDC](https;//www.cdc.gov/) he does rely on for vaccine expertise, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) named William Thompson — a longtime [CDC](https;//www.cdc.gov/) scientist [who once claimed](https://vaccinateyourfamily.org/wp-content/uploads/2020/09/Whistleblower_QA012017_updatedSept2020.pdf) the agency had withheld data linking vaccines to autism and who was the central figure in the 2016 anti-vaccine documentary “Vaxxed.”
+During the hearing, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) acknowledged he had rejected the expertise of veteran [CDC](https://www.cdc.gov/) officials. When asked who at the [CDC](https://www.cdc.gov/) he does rely on for vaccine expertise, [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) named William Thompson — a longtime [CDC](https://www.cdc.gov/) scientist [who once claimed](https://vaccinateyourfamily.org/wp-content/uploads/2020/09/Whistleblower_QA012017_updatedSept2020.pdf) the agency had withheld data linking vaccines to autism and who was the central figure in the 2016 anti-vaccine documentary “Vaxxed.”
 
 “[Secretary Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) is dead set on making it harder for children to get vaccines, and that kids are going to die because of it,” [Wyden](https://www.wyden.senate.gov/) said.
 
@@ -81,7 +81,7 @@ Responding to [Wyden](https://www.wyden.senate.gov/)’s question about [an opin
 
 [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) said his ideas were widely supported, despite the widespread consensus of medical experts and former and current health officials. “I will put my mailbag against your mailbag,” he told [Wyden](https://www.wyden.senate.gov/).
 
-In a heated exchange that ended with [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) pointing a finger at [Sen.](https://www.senate.gov/) [Michael Bennet (D-CO)](https://www.bennet.senate.gov/), the senator questioned [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s firing of 17 experts from the [CDC](https;//www.cdc.gov/)’s vaccine advisory panel, the Advisory Committee on Immunization Practices, and replacing them with vaccine critics.
+In a heated exchange that ended with [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) pointing a finger at [Sen.](https://www.senate.gov/) [Michael Bennet (D-CO)](https://www.bennet.senate.gov/), the senator questioned [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s firing of 17 experts from the [CDC](https://www.cdc.gov/)’s vaccine advisory panel, the Advisory Committee on Immunization Practices, and replacing them with vaccine critics.
 
 [Bennet](https://www.bennet.senate.gov/) asked whether [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) agreed with some of his replacements’ former false statements, including new ACIP member, Dr. Robert Malone, whom he quoted as saying mRNA Covid vaccines caused a form of AIDS, and Retsef Levi, who said mRNA vaccines cause serious harm and death among young people.
 
@@ -124,7 +124,7 @@ Brandy Zadrozny is a senior enterprise reporter for MSNBC. She was a previously 
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
 - [Department of Health and Human Services (HHS)](https://www.hhs.gov/)
     - [Administration for Children and Families (ACF)](https://acf.gov/)
-    - [Administration for Community Living (ACL)](http://acl.gov/node)
+    - [Administration for Community Living (ACL)](https://acl.gov/node)
     - [Agency for Healthcare Research and Quality (AHRQ)](https://www.ahrq.gov/)
     - [Agency for Toxic Substances and Disease Registry (ATSDR)](https://www.atsdr.cdc.gov/index.html)
     - [Centers for Disease Control and Prevention (CDC)](https://www.cdc.gov/)
@@ -168,7 +168,7 @@ Brandy Zadrozny is a senior enterprise reporter for MSNBC. She was a previously 
     - [Indian Health Service (IHS)](https://www.ihs.gov/)
     - [National Institutes of Health (NIH)](https://www.nih.gov/)
         - [National Institute for Occupational Safety and Health (NIOSH)](https://www.cdc.gov/niosh/)
-        - [National Institute of Allergy and Infectious Diseases (NIAID)](http://www.niaid.nih.gov/)
+        - [National Institute of Allergy and Infectious Diseases (NIAID)](https://www.niaid.nih.gov/)
         - [National Institute of Arthritis, Musculoskeletal and Skin Diseases (NIAMS)](https://www.niams.nih.gov/)
         - [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/)
         - [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/)
@@ -182,7 +182,7 @@ Brandy Zadrozny is a senior enterprise reporter for MSNBC. She was a previously 
     - [Congress](https://www.congress.gov/)
         - [Congressional Budget Office (CBO)](https://www.cbo.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Finance Committee](http://www.finance.senate.gov/)
+            - [Finance Committee](https://www.finance.senate.gov/)
             - [Elizabeth Warren (D-MA)](https://www.warren.senate.gov/)
             - [Ron Wyden (D-OR)](https://www.wyden.senate.gov/)
             - [Bill Cassidy (T-LA)](https://www.cassidy.senate.gov/)

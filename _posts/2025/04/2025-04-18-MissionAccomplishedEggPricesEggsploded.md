@@ -50,7 +50,7 @@ As for the larger context, I’m reminded of comments [Barack Obama](https://oba
 - [Senate](https://www.senate.gov/)
 - [US Department of Agriculture (USDA)](https://www.usda.gov/)
 - [Brooke Rollins – Secretary of Agriculture](https://www.usda.gov/our-agency/about-usda/our-secretary)
-- [Cage-free egg inventory recovers following avian flu outbreak / Economic Research Service](http://www.ers.usda.gov/data-products/charts-of-note/chart-detail?chartId=109075)
+- [Cage-free egg inventory recovers following avian flu outbreak / Economic Research Service](https://www.ers.usda.gov/data-products/charts-of-note/chart-detail?chartId=109075)
 - [Centers for Disease Control (CDC)](https://www.cdc.gov/)
 - [Bird Flu (H5N1)](https://www.cdc.gov/bird-flu/index.html)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)

@@ -49,7 +49,7 @@ Clarissa-Jan Lim is a breaking/trending news blogger for [MSNBC Digital](https:/
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -91,8 +91,8 @@ Clarissa-Jan Lim is a breaking/trending news blogger for [MSNBC Digital](https:/
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -179,7 +179,7 @@ Clarissa-Jan Lim is a breaking/trending news blogger for [MSNBC Digital](https:/
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -205,8 +205,8 @@ Clarissa-Jan Lim is a breaking/trending news blogger for [MSNBC Digital](https:/
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

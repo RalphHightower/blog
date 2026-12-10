@@ -42,7 +42,7 @@ Making matters slightly worse, all of this comes on the heels of [Trump](https:/
 
 Well, someone’s going to be playing golf instead of working, but I don’t think it’s the [federal workforce](https://www.opm.gov/).
 
-Let’s also not forget that as a candidate in 2016, the [Republican](https://www.gop.com/) seemed eager to give voters the impression that he’s a workaholic. At an event in [New Hampshire](https://www.nh.gov/), for example, while complaining about [Barack Obama](https://obamawhitehouse.archives.gov/)’s golf outings, [Trump declared](http://www.cbsnews.com/news/donald-trump-rolls-out-the-expletives-at-portsmouth-rally/) that if he were in office, “I’d want to stay in the [White House](https://www.whitehouse.gov/) and work my ass off.” Soon after, [he assured voters](https://www.nytimes.com/2017/03/19/us/trump-golf-florida.html?_r=0), “I’m going to be working for you. I’m not going to have time to go play golf.”
+Let’s also not forget that as a candidate in 2016, the [Republican](https://www.gop.com/) seemed eager to give voters the impression that he’s a workaholic. At an event in [New Hampshire](https://www.nh.gov/), for example, while complaining about [Barack Obama](https://obamawhitehouse.archives.gov/)’s golf outings, [Trump declared](https://www.cbsnews.com/news/donald-trump-rolls-out-the-expletives-at-portsmouth-rally/) that if he were in office, “I’d want to stay in the [White House](https://www.whitehouse.gov/) and work my ass off.” Soon after, [he assured voters](https://www.nytimes.com/2017/03/19/us/trump-golf-florida.html?_r=0), “I’m going to be working for you. I’m not going to have time to go play golf.”
 
 After taking office, [Trump](https://www.donaldjtrump.com/) [proceeded to golf rather obsessively](https://www.msnbc.com/rachel-maddow-show/maddowblog/dems-pounce-trump-returns-golfing-during-coronavirus-crisis-n1214676) throughout his [first term](https://trumpwhitehouse.archives.gov/). His [second term](https://www.whitehouse.gov/administration/donald-j-trump/) is [offering more of the same](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-picks-wrong-fight-smears-federal-employees-dont-work-rcna196258).
 
@@ -98,11 +98,11 @@ Sure you do, big guy. Sure you do.
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

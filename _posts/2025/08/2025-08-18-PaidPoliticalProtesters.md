@@ -22,13 +22,13 @@ For those who keep an eye on [Donald Trump](https://www.donaldjtrump.com/)’s r
 
 When he tells a story in which unnamed officials keep calling him “sir,” that’s [a dead giveaway](https://www.cnn.com/2019/07/16/politics/sir-trump-telltale-word-false/index.html), too. Likewise, anytime [Trump](https://www.donaldjtrump.com/) uses the phrases “[ahead of schedule](https://www.msnbc.com/rachel-maddow-show/small-business-aid-program-not-way-ahead-schedule-n1180096),” “[got caught](https://www.msnbc.com/rachel-maddow-show/maddowblog/got-caught-becomes-one-trump-s-most-obvious-telltale-signs-n1251873)” or, my personal favorite, “[exonerated](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-still-struggling-plain-meaning-exoneration-rcna160154),” he’s lying.
 
-But the [president](https://www.whitehouse.gov/) also has a [habit](https://www.nytimes.com/2025/08/07/us/politics/trump-new-economic-numbers.html) of [using](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/113289713317466166) the [phrase](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/111739140247304467) “just came out” when describing evidence that he’s made up out of whole cloth. On Friday, when he should’ve been preparing for his summit in [Alaska](https://www.alaska.gov/) with [Russia](http://government.ru/)’s [Vladimir Putin](http://kremlin.ru/), the [Republican](https://www.gop.com/) pushed an unfortunate variation of the line. As [The New Republic noted](https://newrepublic.com/post/199190/donald-trump-melts-down-washington-dc-protest-national-guard):
+But the [president](https://www.whitehouse.gov/) also has a [habit](https://www.nytimes.com/2025/08/07/us/politics/trump-new-economic-numbers.html) of [using](https://truthsocial.com/@realDonaldTrump/113289713317466166) the [phrase](https://truthsocial.com/@realDonaldTrump/111739140247304467) “just came out” when describing evidence that he’s made up out of whole cloth. On Friday, when he should’ve been preparing for his summit in [Alaska](https://www.alaska.gov/) with [Russia](http://government.ru/)’s [Vladimir Putin](http://kremlin.ru/), the [Republican](https://www.gop.com/) pushed an unfortunate variation of the line. As [The New Republic noted](https://newrepublic.com/post/199190/donald-trump-melts-down-washington-dc-protest-national-guard):
 
 > *Washington’s malcontent over the sudden federalization of its law enforcement has apparently come as a surprise to [Donald Trump](https://www.donaldjtrump.com/). In a post on [Liars Club](https://truthsocial.com/) Friday morning, the [president](https://www.whitehouse.gov/) claimed that the people protesting his decision to leverage hundreds of National Guards members to combat a seemingly unfounded rise in crime were actually paid Democratic agents.*
 
-“It’s just been found that the Democrats are buying protestors in order to fight my attack on crime,” the [president](https://www.whitehouse.gov/) [wrote online](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/115033574125099183), using clumsy passive-voice phrasing. The convicted felon added, “These are criminals who support crime.”
+“It’s just been found that the Democrats are buying protestors in order to fight my attack on crime,” the [president](https://www.whitehouse.gov/) [wrote online](https://truthsocial.com/@realDonaldTrump/115033574125099183), using clumsy passive-voice phrasing. The convicted felon added, “These are criminals who support crime.”
 
-The nonsensical claim, which he predictably failed to support with anything resembling evidence, is certainly familiar. Indeed, a couple of months ago, amid protests in the Los Angeles area, [Trump](https://www.donaldjtrump.com/) railed against “[paid insurrectionists](https://www.msnbc.com/rachel-maddow-show/maddowblog/paid-insurrectionists-unrest-l-trump-returns-unsettling-old-favorite-rcna212142)[^481],” “[professional agitators](https://bsky.app/profile/atrupar.com/post/3lr6u3t4vpi2t)” and “[paid troublemakers](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/114646378582957392)”
+The nonsensical claim, which he predictably failed to support with anything resembling evidence, is certainly familiar. Indeed, a couple of months ago, amid protests in the Los Angeles area, [Trump](https://www.donaldjtrump.com/) railed against “[paid insurrectionists](https://www.msnbc.com/rachel-maddow-show/maddowblog/paid-insurrectionists-unrest-l-trump-returns-unsettling-old-favorite-rcna212142)[^481],” “[professional agitators](https://bsky.app/profile/atrupar.com/post/3lr6u3t4vpi2t)” and “[paid troublemakers](https://truthsocial.com/@realDonaldTrump/114646378582957392)”
 
 [^481]: @RalphHightower: The only insurrectionists were those that stormed the [Capitol](https://www.congress.gov/) on [January 6, 2021]({% link January6DocumentDocumentLinks.md %}).
 
@@ -71,7 +71,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
 - foreign countries 
 - [United Kingdom (UK)](https://www.gov.uk/)
     - [London,  United Kingdom](https://www.london.gov.uk/home-page)
-- [Україна (UA)](https://www.gov.ua/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
     - [Офіційне інтернет-представництво Президента України](https://www.president.gov.ua/)
         - [Київ - офіційний портал](https://kyivcity.gov.ua/)
 - [Российская Федерация (RU)](http://government.ru/)
@@ -85,9 +85,9 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)

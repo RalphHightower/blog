@@ -49,7 +49,7 @@ Lawyers reviewing the unusually brief two-page indictment Thursday night and Fri
 
 For one, they noted, the indictment suggests [Comey](https://www.fbi.gov/history/directors/james-b-comey) agreed with the premise of a question from Sen. [Ted Cruz (T-TX)](https://www.cruz.senate.gov/) about whether he had authorized his deputy, Andrew McCabe, to leak information about an [FBI](https://www.fbi.gov/) probe. It appears to attribute a quote to [Comey](https://www.fbi.gov/history/directors/james-b-comey) that he never said.
 
-In answering a question from [Cruz](https://www.cruz.senate.gov/) at the September 2020 [Senate](https://www.senate.gov/) [Judiciary Committee](http://www.judiciary.senate.gov/) hearing, [Comey](https://www.fbi.gov/history/directors/james-b-comey) said he stood by his previous 2017 testimony to [Congress](https://www.congress.gov/) that he did not authorize a leak. But the indictment asserts that [Comey](https://www.fbi.gov/history/directors/james-b-comey) lied by “falsely stating to a [U.S. Senator](https://www.senate.gov/)” that he “had not ‘authorized someone else at the [FBI](https://www.fbi.gov/) to be an anonymous source in news reports.’”
+In answering a question from [Cruz](https://www.cruz.senate.gov/) at the September 2020 [Senate](https://www.senate.gov/) [Judiciary Committee](https://www.judiciary.senate.gov/) hearing, [Comey](https://www.fbi.gov/history/directors/james-b-comey) said he stood by his previous 2017 testimony to [Congress](https://www.congress.gov/) that he did not authorize a leak. But the indictment asserts that [Comey](https://www.fbi.gov/history/directors/james-b-comey) lied by “falsely stating to a [U.S. Senator](https://www.senate.gov/)” that he “had not ‘authorized someone else at the [FBI](https://www.fbi.gov/) to be an anonymous source in news reports.’”
 
 In fact, at the hearing in question, [Comey](https://www.fbi.gov/history/directors/james-b-comey) answered [Cruz](https://www.cruz.senate.gov/)’s question by saying: “I can only speak to my testimony. I stand by what the testimony you summarized, that I gave in May, of 2017.” He reiterated that his testimony “is the same today.”
 
@@ -91,14 +91,15 @@ Lisa Rubin contributed.
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
         - [Eastern District of Virginia / Eastern District of Virginia](https://www.justice.gov/usao-edva)
-        - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Ted Cruz (T-TX)](https://www.cruz.senate.gov/)
-            - [Judiciary](http://www.judiciary.senate.gov/)
+            - [Judiciary](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)

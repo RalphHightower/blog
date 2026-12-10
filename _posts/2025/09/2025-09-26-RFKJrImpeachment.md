@@ -27,7 +27,7 @@ Officials who’ve worked closely with [Kennedy](https://www.hhs.gov/about/leade
 
 As for [Democrats](https://www.democrats.org/), [The Hill reported](https://thehill.com/policy/healthcare/5521385-kennedy-health-care-impeachment/):
 
-> *[Rep.](https://www.house.gov%) [Haley Stevens (D-MI11)](https://stevens.house.gov/) announced Thursday she would introduce articles of impeachment against [Health and Human Services](https://www.hhs.gov/) [Secretary Robert F. Kennedy Jr.](https://www.hhs.gov/about/leadership/robert-kennedy.html) due to ‘health care chaos’ under his watch. ... [Stevens](https://stevens.house.gov/) has repeatedly called for [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s removal from his role since he became health secretary. She called for [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) to resign earlier this month, citing the slashing of medical research for pediatric cancer and vaccines.*
+> *[Rep.](https://www.house.gov/) [Haley Stevens (D-MI11)](https://stevens.house.gov/) announced Thursday she would introduce articles of impeachment against [Health and Human Services](https://www.hhs.gov/) [Secretary Robert F. Kennedy Jr.](https://www.hhs.gov/about/leadership/robert-kennedy.html) due to ‘health care chaos’ under his watch. ... [Stevens](https://stevens.house.gov/) has repeatedly called for [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s removal from his role since he became health secretary. She called for [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html) to resign earlier this month, citing the slashing of medical research for pediatric cancer and vaccines.*
 
 The [Michigan](https://www.michigan.gov/) [Democrat](https://www.democrats.org/), who’s also running for the Senate, is not exactly known as a partisan bomb-thrower. This week, however, [Stevens](https://stevens.house.gov/) said in an online statement, “Health care chaos. Reckless cuts. Rising costs. Michiganders and families across the country are paying the price for [RFK Jr.](https://www.hhs.gov/about/leadership/robert-kennedy.html)’s agenda. Enough is enough, which is why I’m drafting articles of impeachment against [Kennedy](https://www.hhs.gov/about/leadership/robert-kennedy.html).”
 
@@ -76,7 +76,7 @@ The more Americans reject him, the more obvious his failure becomes.
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
         - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Department of Health and Human Services (HHS)](https://www.hhs.gov/)
@@ -84,7 +84,7 @@ The more Americans reject him, the more obvious his failure becomes.
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
-            - [Haley Stevens (D-MI11)](http://stevens.house.gov/)
+            - [Haley Stevens (D-MI11)](https://stevens.house.gov/)
                 - Stop RFK’s BS Act
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)

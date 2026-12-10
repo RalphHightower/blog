@@ -28,7 +28,7 @@ In other words, top officials in [California](https://www.ca.gov/) correctly por
 
 In other words, top officials in [California](https://www.ca.gov/) correctly portrayed this deployment as a waste of resources. And there’s been mounting criticism of the [troops](https://calguard.ca.gov/) being pulled from other duties, such as firefighting and drug enforcement work, as well as the expensive deployment of [thousands of guard members](https://calguard.ca.gov/) — when only a fraction of them have actually been on the ground in [L.A.](https://lacity.gov/)
 
-With wildfire season in full swing, The [Associated Press](https://www.apnews.com/) reported Monday that the [Guard](https://www.nationalguard.mil/) had requested that [200 of the troops](https://calguard.ca.gov/) be allowed to return to their firefighting work — essentially, that [some of the troops](https://www.nationalguard.mil/) be relieved from acting as [Trump](https://www.donaldjtrump.com/)’s toy soldiers. And it appears the [administration](https://www.whitehouse.gov/administration/) is partially fulfilling that request.
+With wildfire season in full swing, The [Associated Press](https://apnews.com/) reported Monday that the [Guard](https://www.nationalguard.mil/) had requested that [200 of the troops](https://calguard.ca.gov/) be allowed to return to their firefighting work — essentially, that [some of the troops](https://www.nationalguard.mil/) be relieved from acting as [Trump](https://www.donaldjtrump.com/)’s toy soldiers. And it appears the [administration](https://www.whitehouse.gov/administration/) is partially fulfilling that request.
 
 According to a [news release](https://www.northcom.mil/Newsroom/Press-Releases/Article/4232021/task-force-51-releases-150-members-of-the-california-national-guard/) sent out Tuesday:
 
@@ -46,9 +46,6 @@ Ja’han Jones is an MSNBC opinion blogger. He previously wrote The ReidOut Blog
 - political parties
     - [Democrat Party](https://www.democrats.org/)
     - [Trumpian Party](https://www.gop.com/)
-- organizations 
-- universities 
-- foreign governments 
 - state, local governments
     - [California State Government](://www.ca.gov/)
         - [Gavin Newsom / Governor of California](https://www.gov.ca.gov/about/)
@@ -66,7 +63,7 @@ Ja’han Jones is an MSNBC opinion blogger. He previously wrote The ReidOut Blog
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Bureau of Indian Affairs](https://www.bia.gov/)
     - [National Center for Biotechnology Information](https://www.ncbi.nlm.nih.gov/)
     - [U.S. National Park Service](https://www.nps.gov/)
@@ -89,9 +86,9 @@ Ja’han Jones is an MSNBC opinion blogger. He previously wrote The ReidOut Blog
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
                 - [General Gregory M. Guillot, USAF > U.S. Northern Command > Biography](https://www.northcom.mil/Leadership/Article-View/Article/3666098/general-gregory-m-guillot-usaf/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)
@@ -103,7 +100,7 @@ Ja’han Jones is an MSNBC opinion blogger. He previously wrote The ReidOut Blog
             - [U.S. Navy](https://www.navy.mil/)
             - [National Guard](https://www.nationalguard.mil/)
             - [U.S. Space Command](https://www.spacecom.mil/)
-    - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+    - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Text - H.R.1 - 119th Congress (2025-2026): One Big Beautiful Bill Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/1/text)
@@ -186,7 +183,7 @@ Ja’han Jones is an MSNBC opinion blogger. He previously wrote The ReidOut Blog
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

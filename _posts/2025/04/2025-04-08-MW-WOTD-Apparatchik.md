@@ -12,25 +12,25 @@ title: "Merriam-Webster’s WOTD (Word Of The Day): Apparatchik. Appropriate For
 ---
 
 
-Today's [Merriam-Webster](https://www.merriam-webster.com/)'s [Word of the Day (WOTD)](http://www.merriam-webster.com/word-of-the-day/2025/04/08/) is [apparatchik](http://www.merriam-webster.com/dictionary/apparatchik). The definition is appropriate for [Trump’s](https://www.donaldjtrump.com/), his [cabinet](https://www.whitehouse.gov/administration/the-cabinet/), and [administration](https://www.whitehouse.gov/administration/), so I created a blog post of the [Trumpers](https://www.gop.com/). Anyway, I got sucked into a rabbit hole and forgot why I went to [Merriam-Webster](https://www.merriam-webster.com/).
+Today's [Merriam-Webster](https://www.merriam-webster.com/)'s [Word of the Day (WOTD)](https://www.merriam-webster.com/word-of-the-day/2025/04/08/) is [apparatchik](https://www.merriam-webster.com/dictionary/apparatchik). The definition is appropriate for [Trump’s](https://www.donaldjtrump.com/), his [cabinet](https://www.whitehouse.gov/administration/the-cabinet/), and [administration](https://www.whitehouse.gov/administration/), so I created a blog post of the [Trumpers](https://www.gop.com/). Anyway, I got sucked into a rabbit hole and forgot why I went to [Merriam-Webster](https://www.merriam-webster.com/).
 
 I'll add the [Trumpians](https://www.gop.com/) in the [House of Representatives](https://www.house.gov/) and [Senate](https://www.senate.gov) once I create the list.
 
-## [Merriam-Webster's Word of the Day for Apr 8 is "apparatchik":](http://www.merriam-webster.com/word-of-the-day/2025/04/08/)
+## [Merriam-Webster's Word of the Day for Apr 8 is "apparatchik":](https://www.merriam-webster.com/word-of-the-day/2025/04/08/)
 
 What It Means
 
-[Apparatchik](http://www.merriam-webster.com/dictionary/apparatchik) is used disapprovingly to refer to a blindly devoted official, follower, or member of an organization, such as a corporation or political party.
+[Apparatchik](https://www.merriam-webster.com/dictionary/apparatchik) is used disapprovingly to refer to a blindly devoted official, follower, or member of an organization, such as a corporation or political party.
 
-// This generation of graduates wants more out of life than to become establishment [apparatchiks](http://www.merriam-webster.com/dictionary/apparatchik).
+// This generation of graduates wants more out of life than to become establishment [apparatchiks](https://www.merriam-webster.com/dictionary/apparatchik).
 
-[See the entry >](http://www.merriam-webster.com/dictionary/apparatchik)
+[See the entry >](https://www.merriam-webster.com/dictionary/apparatchik)
 
 "Played by What We Do in the Shadows' Matt Berry, Shazbor is a faithful party apparatchik and staunch defender of his country's traditions ..." — Damon Wise, Deadline, 25 Jan. 2025
 
 Did you know?
 
-The apparat in [apparatchik](http://www.merriam-webster.com/dictionary/apparatchik) (a term English speakers borrowed from Russian) essentially means "party machine," with machine referring to a highly organized political group under the [leadership of a boss](https://www.whitehouse.gov/administration/donald-j-trump/) or small group of individuals: apparatchik originally referred to someone functioning as a cog in the system of the [Communist Party](https://www.gop.com/). The term is not a flattering one, and its negative connotations reflect the perception of some [Communists](https://www.gop.com/) as obedient drones in the [great Party machine](https://www.gop.com/). In current use, however, a person doesn't have to be a member of the [Communist Party](https://www.gop.com/) to be called an [apparatchik](http://www.merriam-webster.com/dictionary/apparatchik); they just have to be someone who mindlessly follows orders in an organization or bureaucracy.
+The apparat in [apparatchik](https://www.merriam-webster.com/dictionary/apparatchik) (a term English speakers borrowed from Russian) essentially means "party machine," with machine referring to a highly organized political group under the [leadership of a boss](https://www.whitehouse.gov/administration/donald-j-trump/) or small group of individuals: apparatchik originally referred to someone functioning as a cog in the system of the [Communist Party](https://www.gop.com/). The term is not a flattering one, and its negative connotations reflect the perception of some [Communists](https://www.gop.com/) as obedient drones in the [great Party machine](https://www.gop.com/). In current use, however, a person doesn't have to be a member of the [Communist Party](https://www.gop.com/) to be called an [apparatchik](https://www.merriam-webster.com/dictionary/apparatchik); they just have to be someone who mindlessly follows orders in an organization or bureaucracy.
 
 ### Definition 
 
@@ -40,18 +40,18 @@ plural ap​pa​rat​chiks also ap​pa​rat​chi​ki \ ˌä-pə-ˈrä(t)-c
 Definition
 1: a member of a Communist apparat
 2: a blindly devoted official, follower, or member of an organization (such as a corporation or [political party](https://www.gop.com/))
-//a movie studio >apparatchik](http://www.merriam-webster.com/dictionary/apparatchik)
+//a movie studio >apparatchik](https://www.merriam-webster.com/dictionary/apparatchik)
 First Known Use
 1941, in the meaning defined at sense 1
 History and Etymology
-[Russian](http://kremlin.ru), from apparat
+[Russian](https://kremlin.ru/), from apparat
 
 [#47’s Cabinet](https://www.whitehouse.gov/administration/the-cabinet/)
 
 | Federal Agency | Functions |
 |---|---|
 | [U.S. Department of Commerce (DOC)](https://www.commerce.gov/) | The [Department of Commerce (DOC)](https://www.commerce.gov/) works with businesses, universities, communities, and the Nation’s workers to promote job creation, economic growth, sustainable development, and improved standards of living for Americans. |
-| [Small Business Administration (SBS)](http://www.sba.gov/) | The [Small Business Administration (SBS)](http://www.sba.gov/) helps Americans start, build and grow businesses. Through an extensive network of field offices and partnerships, the Small Business Administration assists and protects the interests of small business concerns. |
+| [Small Business Administration (SBS)](https://www.sba.gov/) | The [Small Business Administration (SBS)](https://www.sba.gov/) helps Americans start, build and grow businesses. Through an extensive network of field offices and partnerships, the Small Business Administration assists and protects the interests of small business concerns. |
 | [Environmental Protection Agency (EPA)](https://www.epa.gov/) | The [Environmental Protection Agency (EPA)](https://www.epa.gov/) protects people and the environment from significant health risks, sponsors and conducts research, and develops and enforces environmental regulations. |
 | [Department of Justice (DOJ)](https://www.justice.gov/) | The [Department of Justice (DOJ)](https://www.justice.gov/) enforces federal laws, seeks just punishment for the guilty, and ensures the fair and impartial administration of justice. |
 | [Central Intelligence Agency (CIA)](https://www.cia.gov/) | The [Central Intelligence Agency (CIA)](https://www.cia.gov/) collects, evaluates, and disseminates vital information on economic, military, political, scientific, and other developments abroad to safeguard national security. |
@@ -70,7 +70,7 @@ History and Etymology
 | [Department of Veterans Affairs (VA)](https://www.va.gov/) | The [Department of Veterans Affairs (VA)](https://www.va.gov/) runs programs benefiting veterans and members of their families. It offers education opportunities and rehabilitation services and provides compensation payments for disabilities or death related to military service, home loan guaranties, pensions, burials, and health care that includes the services of nursing homes, clinics, and medical centers. |
 | [Department of Transportation (DOT)](https://www.transportation.gov/) | The [Department of Transportation (DOT)](https://www.transportation.gov/) is responsible for planning and coordinating federal transportation projects. It also sets safety regulations for all major modes of transportation. |
 | [Department of the Treasury](https://home.treasury.gov/) | The [Department of the Treasury](https://home.treasury.gov/) manages federal finances by collecting taxes and paying bills and by managing currency, government accounts and public debt. The [Department of the Treasury](https://home.treasury.gov/) also enforces finance and tax laws. |
-| [U.S. Trade Representative (USTR)](http://www.ustr.gov/) | The [U.S. Trade Representative (USTR)](http://www.ustr.gov/) negotiates with foreign governments to craft trade agreements and resolve disputes. |
+| [U.S. Trade Representative (USTR)](https://www.ustr.gov/) | The [U.S. Trade Representative (USTR)](https://www.ustr.gov/) negotiates with foreign governments to craft trade agreements and resolve disputes. |
 
 - [Donald J Trump](https://www.donaldjtrump.com/)
 - [President Donald Trump (45)](https://trumpwhitehouse.archives.gov/)
@@ -84,7 +84,7 @@ History and Etymology
 - [Environmental Protection Agency (EPA)](https://www.epa.gov/)
 - [Lee Zeldin](https://www.epa.gov/aboutepa/epa-administrator)
 - [Lee Zeldin – LinkedIn](https://www.linkedin.com/in/lee-zeldin-a36518114/)
-- [Small Business Administration (SBA)](http://www.sba.gov/)
+- [Small Business Administration (SBA)](https://www.sba.gov/)
 - [Kelly Loeffler](https://www.sba.gov/person/kelly-loeffler)
 - [Kelly Loeffler – LinkedIn](https://www.linkedin.com/in/kelly-loeffler-198341b7/)
 - [Department of Justice (DOJ)](https://www.justice.gov/)
@@ -102,7 +102,7 @@ History and Etymology
 - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
 - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
 - [Department of Education (ED)](https://www.ed.gov/)
-- [Linda McMahon](http://www.ed.gov/about/ed-organization/meet-secretary-of-education/linda-e-mcmahon)
+- [Linda McMahon](https://www.ed.gov/about/ed-organization/meet-secretary-of-education/linda-e-mcmahon)
 - [Linda McMahon – LinkedIn](https://www.linkedin.com/in/lindamcmahon/)
 - [Department of Energy (DOE)](https://www.energy.gov/)
 - [Chris Wright](https://www.energy.gov/person/chris-wright)
@@ -112,7 +112,7 @@ History and Etymology
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Kristi Noem](https://www.dhs.gov/person/kristi-noem)
 - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-- [Scott Turner](http://www.hud.gov/aboutus/leadership/scott-turner)
+- [Scott Turner](https://www.hud.gov/aboutus/leadership/scott-turner)
 - [Scott Turner – LinkedIn](https://www.linkedin.com/in/scottturnerofficial/)
 - [Department of the Interior (DOI)](https://www.doi.gov/)
 - [Doug Burgum](https://www.doi.gov/secretary-doug-burgum)
@@ -131,7 +131,7 @@ History and Etymology
 - [Sean Duffy – LinkedIn](https://www.linkedin.com/in/seanduffywi/)
 - [Department of the Treasury](https://home.treasury.gov/)
 - [Scott Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent)
-- [U.S. Trade Representative (USTR)](http://www.ustr.gov/)
+- [U.S. Trade Representative (USTR)](https://www.ustr.gov/)
 - [Jamieson Greer](https://ustr.gov/about-us/biographies-key-officials)
 - [Jamieson Greer – LinkedIn](https://www.linkedin.com/in/jamieson-greer-07289830/)
 - apparatchik

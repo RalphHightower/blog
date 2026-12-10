@@ -31,7 +31,7 @@ The agency’s research supports marine commerce by providing up-to-the-minute w
 
 In some places, key forecasting operations have already been disrupted. Staffing shortages have suspended some launches of weather balloons, a critical tool in tracking atmospheric conditions. Scientists say further reductions could hamper real-time storm tracking and predictive modeling. Citing staffing shortages following the first round of cuts, [NOAA](https://www.noaa.gov/) is suspending its monthly U.S. and global climate updates with the media.
 
-Protesters with handwritten signs gathered in late February outside the entrance to the [National Weather Center](http://www.ou.edu/nwc.html) in [Norman](http://www.ou.edu/nwc.html) after cuts were announced.
+Protesters with handwritten signs gathered in late February outside the entrance to the [National Weather Center](https://www.ou.edu/nwc.html) in [Norman](https://www.ou.edu/nwc.html) after cuts were announced.
 
 The hundreds who gathered at the center urged residents to call their elected officials and demand answers for why the agencies responsible for forecasts and severe weather alerts were targeted in the [Trump](https://www.whitehouse.gov/administration/donald-j-trump/) [administration](https://www.whitehouse.gov/administration/)’s efforts to eliminate federal “bloat.”
 
@@ -41,9 +41,9 @@ Former [NOAA](https://www.noaa.gov/) employees are trying to warn about the cons
 
 The federal workers fired in the recent cuts worry for anyone who relies on the agency’s forecasts.
 
-One person fired in the first wave of cuts, who worked at the [National Severe Storm Laboratory](https://www.nssl.noaa.gov/) in [Norman](http://www.ou.edu/nwc.html), researched ways to observe and predict severe weather to “save lives and reduce economic loss.” The worker asked to not be identified by name because they feared retaliation as they searched for a job within the same industry.
+One person fired in the first wave of cuts, who worked at the [National Severe Storm Laboratory](https://www.nssl.noaa.gov/) in [Norman](https://www.ou.edu/nwc.html), researched ways to observe and predict severe weather to “save lives and reduce economic loss.” The worker asked to not be identified by name because they feared retaliation as they searched for a job within the same industry.
 
-The former [NSSL](https://www.nssl.noaa.gov/) employee said around a dozen people from the lab and the [Storm Prediction Center](https://www.nssl.noaa.gov/) in the [Norman](http://www.ou.edu/nwc.html) facility have already been let go. The cuts reduced the staffing capabilities for the agencies to model and track storms as well as provide alerts for people in affected storm areas, the worker said.
+The former [NSSL](https://www.nssl.noaa.gov/) employee said around a dozen people from the lab and the [Storm Prediction Center](https://www.nssl.noaa.gov/) in the [Norman](https://www.ou.edu/nwc.html) facility have already been let go. The cuts reduced the staffing capabilities for the agencies to model and track storms as well as provide alerts for people in affected storm areas, the worker said.
 
 In the lab, the worker helped analyze data collected from storms and worked on improving systems to get better real-time data. The job required a move across the country and was a lifelong goal.
 
@@ -73,7 +73,7 @@ Frame said the privatization of weather data is only possible because of [NOAA](
 
 DOGE listed the [Radar Operations Center](https://www.roc.noaa.gov/) as part of its federal leases to be terminated. The center is a crucial hub for maintaining the nation’s Doppler radar network, which provides real-time data that operates 24 hours a day. It provides precipitation and wind data to meteorologists across the country.
 
-[Rep.](https://www.house.gov/) [Tom Cole (T-OK4(](https://cole.house.gov/) has attempted to reassure constituents, stating that the [National Weather Center](http://www.ou.edu/nwc.html) in [Norman](http://www.ou.edu/nwc.html), including the radar center, will remain operational.
+[Rep.](https://www.house.gov/) [Tom Cole (T-OK4(](https://cole.house.gov/) has attempted to reassure constituents, stating that the [National Weather Center](https://www.ou.edu/nwc.html) in [Norman](https://www.ou.edu/nwc.html), including the radar center, will remain operational.
 
 Cole said he doesn’t support the cuts to staff at [NOAA](https://www.noaa.gov) and the [NWS](https://www.weather.gov/) because he believes they provide vital services. He also said the federal cuts directed by DOGE are necessary.
 

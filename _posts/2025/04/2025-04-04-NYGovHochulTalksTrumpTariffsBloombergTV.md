@@ -142,7 +142,7 @@ I have a budget I'm negotiating right now that puts \$5,000 back in people's poc
 - [New York City (NYC)](https://www.nyc.gov/)
 - [Mayor Eric Adams](https://www.nyc.gov/office-of-the-mayor/bio.page)
 - [City Comptroller](https://comptroller.nyc.gov/)
-- [Public Advocate](http://pubadvocate.nyc.gov/)
+- [Public Advocate](https://pubadvocate.nyc.gov/)
 - [New York City Council](https://council.nyc.gov/)
 - [Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
 - [Department of Justice (DOJ)](https://www.justice.gov/)

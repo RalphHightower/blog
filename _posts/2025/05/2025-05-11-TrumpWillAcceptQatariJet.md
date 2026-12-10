@@ -37,7 +37,7 @@ Ali Al-Ansari, [Qatar](https://hukoomi.gov.qa/)’s media attaché to the U.S., 
 
 [Democrats](https://www.democrats.org/) have criticized the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) amid reports about their plans to accept a plane, saying that a gift of this magnitude would need congressional approval.
 
-"[Trump](https://www.donaldjtrump.com/) must seek [Congress](https://www.congress.gov/)’ consent to take this \$300 million gift from [Qatar](https://hukoomi.gov.qa/). The [Constitution](https://constitution.congress.gov/constitution/) is perfectly clear: no present “of any kind whatever” from a foreign state without [Congressional](https://www.congress.gov/) permission. A gift you use for four years and then deposit in your library is still a gift (and a grift)," [Rep.](https://www.house.gov/) [Jamie Raskin (D-MD)](https://raskin.house.gov/), the top [Democrat](https://www.democrats.org/) on the [House Judiciary Committee](http://judiciary.house.gov/), [wrote in a post](https://x.com/RepRaskin/status/1921553946574782586) on [X](https://x.com/).
+"[Trump](https://www.donaldjtrump.com/) must seek [Congress](https://www.congress.gov/)’ consent to take this \$300 million gift from [Qatar](https://hukoomi.gov.qa/). The [Constitution](https://constitution.congress.gov/constitution/) is perfectly clear: no present “of any kind whatever” from a foreign state without [Congressional](https://www.congress.gov/) permission. A gift you use for four years and then deposit in your library is still a gift (and a grift)," [Rep.](https://www.house.gov/) [Jamie Raskin (D-MD)](https://raskin.house.gov/), the top [Democrat](https://www.democrats.org/) on the [House Judiciary Committee](https://judiciary.house.gov/), [wrote in a post](https://x.com/RepRaskin/status/1921553946574782586) on [X](https://x.com/).
 
 [Rep.](https://www.house.gov/) [Ritchie Torres (D-NY)](https://ritchietorres.house.gov/), called for an investigation into the [administration](https://www.whitehouse.gov/administration/)'s plans to accept the plane, characterizing it as a "flying grift" that is "the most valuable gift ever conferred on a [President](https://www.whitehouse.gov/) by a foreign government."
 
@@ -55,7 +55,7 @@ Ali Al-Ansari, [Qatar](https://hukoomi.gov.qa/)’s media attaché to the U.S., 
 
 [Justice Department](https://www.justice.gov/) officials did not respond to a question from [NBC News](https://www.nbcnews.com/) whether [Trump](https://www.donaldjtrump.com/)’s acceptance of the plane could violate federal anti-bribery laws or the [Constitution](https://constitution.congress.gov/constitution/)’s [emoluments clause](https://constitution.congress.gov/browse/essay/artI-S9-C8-3/ALDE_00013206/) which bars the president and other federal officials from accepting gifts from foreign powers without the approval of [Congress](https://www.congress.gov/).
 
-[ABC News](hytps://abcnews.go.com/) reported that [Attorney General](https://www.justice.gov/) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) and other [DOJ](https://www.justice.gov/) lawyers had determined that the acceptance of the plane was legally permissible if the [Qatari government](https://hukoomi.gov.qa/) gifts it to the [Defense Department](https://www.defense.gov/) and it is later turned over to the [Trump Library Foundation](http://www.trumplibrary.gov/).
+[ABC News](hytps://abcnews.go.com/) reported that [Attorney General](https://www.justice.gov/) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) and other [DOJ](https://www.justice.gov/) lawyers had determined that the acceptance of the plane was legally permissible if the [Qatari government](https://hukoomi.gov.qa/) gifts it to the [Defense Department](https://www.defense.gov/) and it is later turned over to the [Trump Library Foundation](https://www.trumplibrary.gov/).
 
 A former senior [DOJ](https://www.justice.gov/) official who spoke on condition of anonymity said that for the jet gift to violate federal laws barring the payment of bribes or gratuities to officials, the gift would have to be motivated by corrupt intent.
 
@@ -97,7 +97,7 @@ Garrett Haake is [NBC News](https://www.nbcnews.com/)' senior [White House](http
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -139,8 +139,8 @@ Garrett Haake is [NBC News](https://www.nbcnews.com/)' senior [White House](http
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -228,7 +228,7 @@ Garrett Haake is [NBC News](https://www.nbcnews.com/)' senior [White House](http
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -254,8 +254,8 @@ Garrett Haake is [NBC News](https://www.nbcnews.com/)' senior [White House](http
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

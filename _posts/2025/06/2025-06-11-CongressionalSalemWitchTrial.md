@@ -18,9 +18,9 @@ title: "Trumpian Congressional Hearing on Declassification of JFK Files Was Real
 
 June 4, 2025, 2:04 PM EDT
 
-By [Alexis Coe](http://newamerica.org/our-people/alexis-coe/), presidential historian
+By [Alexis Coe](https://newamerica.org/our-people/alexis-coe/), presidential historian
 
-“Dear [Ms. Alexis Coe](http://newamerica.org/our-people/alexis-coe/): [The Task Force on the Declassification of Federal Secrets](https://oversight.house.gov/subcommittee/task-force-on-the-declassification-of-federal-secrets/) requests your testimony ...”
+“Dear [Ms. Alexis Coe](https://newamerica.org/our-people/alexis-coe/): [The Task Force on the Declassification of Federal Secrets](https://oversight.house.gov/subcommittee/task-force-on-the-declassification-of-federal-secrets/) requests your testimony ...”
 
 It was such a dignified pseudo-summons. I might have framed it, had the actual hearing — unsubtly and inaccurately titled “The [JFK Files](https://www.msnbc.com/rachel-maddow-show/maddowblog/biggest-avoidable-mistake-trumps-release-jfk-assassination-files-rcna197557): Assessing Over 60 Years of the Federal Government’s Obstruction, Obfuscation, and Deception” — not devolved into a bleak farce.
 
@@ -44,7 +44,7 @@ I wished I’d been allowed to make corrections throughout the hearing. The firs
 
 They understood archives the way toddlers understand taxes: not at all, and mostly through tantrum. They dismissed Ambassador Caroline Kennedy’s actual record of transparency and early release — she’s shared documents related to her assassinated father, said yes to countless research requests and generally bent over backward for historians. The majority’s witnesses never used her honorific. Never mind that nothing substantial had surfaced since the last release of archival material related to the [JFK](https://www.jfklibrary.org/) assassination. They felt entitled to more, more, more.
 
-The committee’s chairwoman, [Rep.](https://www.house.gov/) [Anna Paulina Luna](https://luna.house.gov/) of [Florida](https://www.myflorida.com$), reveled in it. She waxed rhapsodic about how [Donald Trump](https://www.donaldjtrump.com/) was the most transparent president ever, threatened to shake down [Russia](http://kremlin.ru/) for documents and cast American archivists as [CIA](https://www.cia.gov/) co-conspirators.
+The committee’s chairwoman, [Rep.](https://www.house.gov/) [Anna Paulina Luna](https://luna.house.gov/) of [Florida](https://www.myflorida.gov/), reveled in it. She waxed rhapsodic about how [Donald Trump](https://www.donaldjtrump.com/) was the most transparent president ever, threatened to shake down [Russia](http://kremlin.ru/) for documents and cast American archivists as [CIA](https://www.cia.gov/) co-conspirators.
 
 > *After the hearing, a few staffers apologized. Mostly, though, I faced a lot of people's backs.*
 
@@ -65,12 +65,12 @@ By that time, the feeling was mutual. I preferred the conspiracy theorists, too.
 So do I. Everything I do, including testifying, is an expression of my patriotism. I’m still down for the American Experiment — but I’m convinced the 119th [Congress](https://www.congress.gov/) will do nothing to protect it. Its performance will end soon enough, but the damage won’t.
 
 
-[Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
-[Alexis Coe](http://newamerica.org/our-people/alexis-coe/) is a presidential historian and a senior fellow at [New America](http://newamerica.org/our-story/) and the [New York Times](https://www.nytimes.com/) bestselling author of "Young Jack: John F. Kennedy, 1917-1957" (2025), "[You Never Forget Your First: A Biography of George Washington](https://www.penguinrandomhouse.com/books/554570/you-never-forget-your-first-by-alexis-coe/)" (2020) and "[Alice+Freda Forever: A Murder in Memphis](https://www.penguinrandomhouse.com/books/635189/alice--freda-forever-by-alexis-coe/)" (2014).
+[Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
+[Alexis Coe](https://newamerica.org/our-people/alexis-coe/) is a presidential historian and a senior fellow at [New America](https://newamerica.org/our-story/) and the [New York Times](https://www.nytimes.com/) bestselling author of "Young Jack: John F. Kennedy, 1917-1957" (2025), "[You Never Forget Your First: A Biography of George Washington](https://www.penguinrandomhouse.com/books/554570/you-never-forget-your-first-by-alexis-coe/)" (2020) and "[Alice+Freda Forever: A Murder in Memphis](https://www.penguinrandomhouse.com/books/635189/alice--freda-forever-by-alexis-coe/)" (2014).
 
 - [MSNBC](https://www.msnbc.com/)
-- [New America](http://newamerica.org/our-story/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/our-story/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [Alexis Coe / LinkedIn](https://www.linkedin.com/in/alexis-coe-29a6bb137/)
 - [You Never Forget Your First](https://www.penguinrandomhouse.com/books/554570/you-never-forget-your-first-by-alexis-coe/)
 - [Alice + Freda Forever](https://www.penguinrandomhouse.com/books/635189/alice--freda-forever-by-alexis-coe/)

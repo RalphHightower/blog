@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, James Downie, Wall Street Journal, organizations, universities, political parties, Democrat Party, Trumpian Party, foreign countries, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, House of Representatives, House Judiciary Committee Republicans, Jamie Raskin (D-MD8), President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, Liars Club, criminal associates, crime partners, human trafficking, sex trafficking]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-18 10:35 AM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -34,7 +34,7 @@ A post on [Trump's TruthSocial account Thursday evening](https://truthsocial.com
 
 In a subsequent post, [Trump wrote](https://truthsocial.com/@realDonaldTrump/114871557460531003), "Based on the ridiculous amount of publicity given to Jeffrey Epstein, I have asked [Attorney General](https://www.justice.gov/,) [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general) to produce any and all pertinent Grand Jury testimony, subject to Court approval. This SCAM, perpetuated by the Democrats, should end, right now!"
 
-[Rep.](https://www.house.gov/) [Jamie Raskin (D-MD8)](https://raskin.house.gov/), senior [Democrat](https://www.democrats.org/) on the [House Judiciary Committee Republicans /](http://judiciary.house.gov/), said releasing only grand jury testimony would be insufficient. "Just release all of the documents," he told [MSNBC](https://www.msnbc.com/)'s Alicia Menendez, "and the only thing that needs to be left out are the names and identities of the victims."
+[Rep.](https://www.house.gov/) [Jamie Raskin (D-MD8)](https://raskin.house.gov/), senior [Democrat](https://www.democrats.org/) on the [House Judiciary Committee Republicans /](https://judiciary.house.gov/), said releasing only grand jury testimony would be insufficient. "Just release all of the documents," he told [MSNBC](https://www.msnbc.com/)'s Alicia Menendez, "and the only thing that needs to be left out are the names and identities of the victims."
 
 In 2002, a year before the birthday card, [Trump told New York magazine](https://nymag.com/nymetro/news/people/n_7912/#print), "I’ve known Jeff for fifteen years. Terrific guy. He’s a lot of fun to be with. It is even said that he likes beautiful women as much as I do, and many of them are on the younger side." When Epstein was arrested on [sex-trafficking and conspiracy charges in 2019](https://www.cnbc.com/2019/07/09/trump-not-a-fan-of-jeffrey-epstein-accused-sex-trafficker.html), [Trump](https://www.donaldjtrump.com/) said the two had had a falling out and had not spoken in approximately 15 years.
 
@@ -59,7 +59,7 @@ James Downie is a writer and editor for [MSNBC](https://www.msnbc.com/) Daily. H
     - [Constitution of the United States](https://constitution.congress.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
     - [Senate](https://www.senate.gov/)
     - [House of Representatives](https://www.house.gov/)
@@ -69,7 +69,7 @@ James Downie is a writer and editor for [MSNBC](https://www.msnbc.com/) Daily. H
             - [Mike Johnson (T-LA4)](https://mikejohnson.house.gov/)
                 - [House](https://www.house.gov/) [Speaker](https://www.speaker.gov/) 
         - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
-        - [House Judiciary Committee Republicans /](http://judiciary.house.gov/)
+        - [House Judiciary Committee Republicans /](https://judiciary.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
     - [Donald J Trump](https://www.donaldjtrump.com/)

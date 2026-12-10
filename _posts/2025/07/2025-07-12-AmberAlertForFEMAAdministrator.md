@@ -20,7 +20,7 @@ By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
 The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/) had a credible official leading the [Federal Emergency Management Agency](https://www.fema.gov/). His name was Cameron Hamilton, and he had experience as a [Navy](https://www.navy.mil/) [SEAL](https://www.nsw.navy.mil/), a former combat medic and as the former director of the Emergency Medical Services Division at the [Department of Homeland Security](https://www.dhs.gov/).
 
-He was nevertheless [fired last month](https://www.msnbc.com/rachel-maddow-show/maddowblog/fema-chief-fired-cameron-hamilton-trump-rcna205676), not because he did something wrong but because Hamilton — a lifelong conservative Republican — testified before [Congress](https://www.congress.gov/) and told lawmakers that it would be in the public’s interest if [FEMA](https://www.fema.gov/) continued to exist. [Donald Trump](https://www.donaldjtrump.com/), of course, [wants to eliminate FEMA altogether](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/113985962341531654), and so Hamilton, [one day after his testimony](https://www.washingtonpost.com/politics/2025/05/09/trump-presidency-news/#link-THSXFS5I6FGMDJSZ54KHQJAHOY), found himself [out of a job](https://www.msnbc.com/rachel-maddow-show/maddowblog/fema-chief-fired-cameron-hamilton-trump-rcna205676).
+He was nevertheless [fired last month](https://www.msnbc.com/rachel-maddow-show/maddowblog/fema-chief-fired-cameron-hamilton-trump-rcna205676), not because he did something wrong but because Hamilton — a lifelong conservative Republican — testified before [Congress](https://www.congress.gov/) and told lawmakers that it would be in the public’s interest if [FEMA](https://www.fema.gov/) continued to exist. [Donald Trump](https://www.donaldjtrump.com/), of course, [wants to eliminate FEMA altogether](https://truthsocial.com/@realDonaldTrump/113985962341531654), and so Hamilton, [one day after his testimony](https://www.washingtonpost.com/politics/2025/05/09/trump-presidency-news/#link-THSXFS5I6FGMDJSZ54KHQJAHOY), found himself [out of a job](https://www.msnbc.com/rachel-maddow-show/maddowblog/fema-chief-fired-cameron-hamilton-trump-rcna205676).
 
 He was soon replaced by David Richardson, who has no background in emergency management, and who, on his first day as the agency’s acting chief, told [FEMA](https://www.fema.gov/)’s staff that he would “[run right over](https://www.usatoday.com/story/news/politics/2025/05/09/fema-head-run-right-over-staff/83533958007/?tbref=hp)” anyone who gets in his way.
 
@@ -118,7 +118,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [U.S. Agency for Global Media (USAGM)](https://www.usagm.gov/)
         - [Voice of America (VOA)](https://www.insidevoa.com/)
-        - [Radio Free Europe/Radio Liberty (RFE/RL)](http://www.rferl.org/)
+        - [Radio Free Europe/Radio Liberty (RFE/RL)](https://www.rferl.org/)
         - [VOA - Voice of America English News](https://www.voanews.com/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
@@ -138,25 +138,25 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
         - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
-        - [National Science Foundation (NSF)](http://www.nsf.gov/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
+        - [National Science Foundation (NSF)](https://www.nsf.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [General Services Administration (GSA)](https://www.gsa.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
         - John Brennan
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
             - [Andy Kim (D-NJ)](https://www.kim.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [James Comer (T-KY1)](https://comer.house.gov/)
         - [Madeleine Dean (D-PA4)](https://dean.house.gov/)
@@ -238,7 +238,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

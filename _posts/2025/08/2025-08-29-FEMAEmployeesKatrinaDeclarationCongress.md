@@ -16,7 +16,7 @@ title: "FEMA Employees: Katrina Declaration to Homeland Security & Congress"
 TO: Members of [Federal Emergency Management Agency Review Council](https://www.dhs.gov/fema-review-council-members)
 
 
-CC: [U.S. House Committee on Transportation and Infrastructure](https://transportation.house.gov/); [U.S. House Committee on Homeland Security](https://homeland.house.gov/); [U.S. House Committee on Oversight and Government Reform](https://oversight.house.gov/); [U.S. House Committee on Appropriations](https://appropriations.house.gov/); [U.S. Senate Committee on Homeland Security and Governmental Affairs](http://www.hsgac.senate.gov/); [U.S. Senate Committee on Appropriations](http://www.appropriations.senate.gov/); [Members of Congress](https://www.congress.gov/)
+CC: [U.S. House Committee on Transportation and Infrastructure](https://transportation.house.gov/); [U.S. House Committee on Homeland Security](https://homeland.house.gov/); [U.S. House Committee on Oversight and Government Reform](https://oversight.house.gov/); [U.S. House Committee on Appropriations](https://appropriations.house.gov/); [U.S. Senate Committee on Homeland Security and Governmental Affairs](https://www.hsgac.senate.gov/); [U.S. Senate Committee on Appropriations](https://www.appropriations.senate.gov/); [Members of Congress](https://www.congress.gov/)
 
  Twenty years ago, Hurricane Katrina made landfall along the Gulf Coast as a Category 3 hurricane, claiming an estimated 1,833 lives, leaving millions homeless, and causing approximately $161 billion in damage. Hurricane Katrina was not just a natural disaster, but a man-made one: the inexperience of senior leaders and the profound failure by the federal government to deliver timely, unified, and effective aid to those in need left survivors to fend for themselves for days, and highlighted how [Black, Indigenous, and low-income communities are disproportionally affected by disasters](https://givingcompass.org/article/hurricanes-disproportionately-impact-communities-of-color). These failures prompted Congress to pass the [Post-Katrina Emergency Management Reform Act of 2006 (PKEMRA)](https://www.doi.gov/sites/doi.gov/files/uploads/Post_Katrina_Emergency_Management_Reform_Act_pdf.pdf), which introduced safeguards to ensure such shortcomings of disaster preparation and response would not be repeated. However, two decades later, FEMA is enacting processes and leadership structures that echo the conditions PKEMRA was designed to prevent.
 
@@ -28,7 +28,7 @@ The following are our Six Statements of Opposition from FEMA’s workforce and o
 
 **1) We oppose the reduction in capability of FEMA to perform its missions.** 
 
-[Secretary Noem has impounded agency funds by requiring a personal review and approval of all contracts, grants and mission assignments over \$100,000](https://federalnewsnetwork.com/acquisition-policy/2025/06/absolutely-nuts-dhs-secretary-to-review-all-contract-and-grant-awards-over-100k/) which **reduces FEMA’s authorities and capabilities to swiftly deliver our mission**. Consequences of this manual review became tragically clear during the July 2025 floods in Kerrville, Texas, when mission assignments were delayed up to 72 hours;  [FEMA’s Urban Search and Rescue Branch Chief resigned, citing these delays as cause.](http://www.firerescue1.com/fema/fema-search-and-rescue-chief-resigns-amid-texas-flood-response-fallout)
+[Secretary Noem has impounded agency funds by requiring a personal review and approval of all contracts, grants and mission assignments over \$100,000](https://federalnewsnetwork.com/acquisition-policy/2025/06/absolutely-nuts-dhs-secretary-to-review-all-contract-and-grant-awards-over-100k/) which **reduces FEMA’s authorities and capabilities to swiftly deliver our mission**. Consequences of this manual review became tragically clear during the July 2025 floods in Kerrville, Texas, when mission assignments were delayed up to 72 hours;  [FEMA’s Urban Search and Rescue Branch Chief resigned, citing these delays as cause.](https://www.firerescue1.com/fema/fema-search-and-rescue-chief-resigns-amid-texas-flood-response-fallout)
 
 [PKEMRA §506](https://www.doi.gov/sites/doi.gov/files/uploads/Post_Katrina_Emergency_Management_Reform_Act_pdf.pdf) ([6 USC §316)](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title6-section316&num=0&edition=prelim)) states: “_the Agency shall be maintained as a distinct entity within the Department_” and the “_Secretary may not substantially or significantly reduce the authorities, responsibilities, or functions of the Agency or the capability of the Agency to perform those missions, authorities, responsibilities._” Noem's review of contracts is superfluous, given that FEMA is already required to develop "pre-scripted mission assignments", per [PKEMRA §653](https://www.doi.gov/sites/doi.gov/files/uploads/Post_Katrina_Emergency_Management_Reform_Act_pdf.pdf) ([6 USC §753](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title6-section753&num=0&edition=prelim)), in conjunction with federal partners that also have legal responsibilities to ensure rapid federal disaster response.
 
@@ -165,8 +165,8 @@ TOTAL NUMBER OF SIGNATORIES: 191
                     - [Glenn Youngkin](https://www.governor.virginia.gov/about/), [Governor](https://www.governor.virginia.gov/) of [Virginia](https://www.virginia.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Appropriations](http://www.appropriations.senate.gov/)
-            - [Homeland Security and Governmental Affairs](http://www.hsgac.senate.gov/)
+            - [Appropriations](https://www.appropriations.senate.gov/)
+            - [Homeland Security and Governmental Affairs](https://www.hsgac.senate.gov/)
     - [House of Representatives](https://www.house.gov/)
         - [Appropriations](https://appropriations.house.gov/)
         - [Homeland Security](https://homeland.house.gov/)
@@ -177,9 +177,9 @@ TOTAL NUMBER OF SIGNATORIES: 191
 - Trump crime businesses 
     - [Donald J Trump](https://www.donaldjtrump.com/)
          - [President Donald Trump (45)](https://trumpwhitehouse.archives.gov/)
-        - [President Donald Trump (47)](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/donald-j-trump/)
-        - [President Trump (47) Administration](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/)
-        - [President Trump (47) Cabinet](https://www.whitehouse.gov/[administration](https://www.whitehouse.gov/administration/)/the-cabinet/)
+        - [President Donald Trump (47)](https://www.whitehouse.gov/administration//donald-j-trump/)
+        - [President Trump (47) Administration](https://www.whitehouse.gov/administration//)
+        - [President Trump (47) Cabinet](https://www.whitehouse.gov/administration//the-cabinet/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
             - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
                 - [Kristi Noem / Homeland Security](https://www.dhs.gov/person/kristi-noem)

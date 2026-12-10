@@ -26,13 +26,13 @@ When the news broke last week that [Donald Trump](https://www.donaldjtrump.com/)
 
 A week later, however, it’s apparently a done deal. [The New York Times reported](https://www.nytimes.com/2025/05/21/us/politics/qatar-plane-trump-air-force-one.html):
 
-> *The [United States](https //www.usa.gov/) has accepted a [747](https://www.boeing.com/commercial/747-8) jetliner as a gift from the [government of Qatar](https://hukoomi.gov.qa/), and the [Air Force](https://www.af.mil/) has now been asked to figure out a way to rapidly upgrade it so it can be put into use as a new [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) for [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/), a [Defense Department](https://www.defense.gov=) spokesman confirmed Wednesday.*
+> *The [United States](https //www.usa.gov/) has accepted a [747](https://www.boeing.com/commercial/747-8) jetliner as a gift from the [government of Qatar](https://hukoomi.gov.qa/), and the [Air Force](https://www.af.mil/) has now been asked to figure out a way to rapidly upgrade it so it can be put into use as a new [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) for [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/), a [Defense Department](https://www.defense.gov/) spokesman confirmed Wednesday.*
 
 Sean Parnell, the chief [Pentagon](https://www.jcs.mil/) spokesman, said in a statement, “The [secretary](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) of [defense](https://www.defense.gov/) has accepted a [Boeing](https://www.boeing.com/) [747](https://www.boeing.com/commercial/747-8) from [Qatar](https://hukoomi.gov.qa/) in accordance with all federal rules and regulations. The [Department of Defense](https://www.defense.gov/) will work to ensure proper security measures and functional-mission requirements are considered for an aircraft used to transport the [president](https://www.whitehouse.gov/) of the [United States](https://www.usa.gov/).”
 
-[The Times](https://www.nytimes.com/)’ report added that the [Defense Department](https://www.defense.gov/) “has not given an estimate of when the work on the [Qatari](https://hukoomi.gov.qa/) plane might be done, even though [Mr. Trump](https://www.donaldjtrump.com/) and the [White House](https://www.whitehouse.gov/) have made clear the [president](https://www.whitehouse.gov=) wants it soon, perhaps even by the end of the year.”
+[The Times](https://www.nytimes.com/)’ report added that the [Defense Department](https://www.defense.gov/) “has not given an estimate of when the work on the [Qatari](https://hukoomi.gov.qa/) plane might be done, even though [Mr. Trump](https://www.donaldjtrump.com/) and the [White House](https://www.whitehouse.gov/) have made clear the [president](https://www.whitehouse.gov/) wants it soon, perhaps even by the end of the year.”
 
-What the [president](https://www.whitehouse.gov=) “wants” is likely to prove irrelevant: [NBC News recently reported](https://www.nbcnews.com/politics/national-security/turning-qatari-747-air-force-one-cost-1-billion-take-years-experts-say-rcna206582) that converting the luxury jet will “take years to complete.”
+What the [president](https://www.whitehouse.gov/) “wants” is likely to prove irrelevant: [NBC News recently reported](https://www.nbcnews.com/politics/national-security/turning-qatari-747-air-force-one-cost-1-billion-take-years-experts-say-rcna206582) that converting the luxury jet will “take years to complete.”
 
 Indeed, it’s worth emphasizing that the [administration](https://www.whitehouse.gov/administration/)’s decision to accept the [Qatari](https://hukoomi.gov.qa/) “gift” doesn’t end the controversy; it starts the controversy.
 
@@ -51,7 +51,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Rachel Maddow Show on MSNBC / Watch Rachel Maddow Live](https://www.msnbc.com/rachel-maddow-show)
 - [Rachel Maddow Blog / The Rachel Maddow Show - MSNBC](https://www.msnbc.com/maddowblog)
 - Steve Benen
-- [“All In with Chris Hayes”](http://www.msnbc.com/all)
+- [“All In with Chris Hayes”](https://www.msnbc.com/all)
 - [All In with Chris Hayes on MSNBC / The Chris Hayes Show](https://www.msnbc.com/all)
 - Chris Hayes 
 - [Ministry of Truth – HarperCollins](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -93,8 +93,8 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Citi / Global Investment Bank and Financial Services](https://www.citigroup.com/global)
 - [Investment Management & Financial Services / BlackRock](https://www.blackrock.com/us/individual)
 - [Palantir](https://www.palantir.com/)
-- [New America](http://newamerica.org/)
-- [Alexis Coe](http://newamerica.org/our-people/alexis-coe/)
+- [New America](https://newamerica.org/)
+- [Alexis Coe](https://newamerica.org/our-people/alexis-coe/)
 - [AIMS – American Institute for Maghrib Studies](https://aimsnorthafrica.org/)
 - [Oxford Research Encyclopedia of African History](https://oxfordre.com/africanhistory/africanhistory/oso/start)
 - [Trump Organization](https://www.trump.com/)
@@ -181,7 +181,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [Ritchie Torres (D-NY15)](https://ritchietorres.house.gov/)
 - [House Armed Services Committee](https://armedservices.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [Ronald Reagan Presidential Library & Museum / Ronald Reagan](https://www.reaganlibrary.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [President Barack Obama](https://obamawhitehouse.archives.gov/)
@@ -207,8 +207,8 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - grift
 - politics
 

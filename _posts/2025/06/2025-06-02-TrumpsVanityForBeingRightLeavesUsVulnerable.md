@@ -26,25 +26,24 @@ As [NBC News reported](https://www.nbcnews.com/news/us-news/us-intelligence-agen
 
 A week later, as [The Washington Post reported](https://www.washingtonpost.com/national-security/2025/05/14/gabbard-intelligence-venezuela-tren-de-aragua/), [Trump](https://www.donaldjtrump.com/)’s [highly controversial and wildly unqualified national intelligence director](https://www.linkedin.com/in/tulsigabbard/) decided to fire the leaders of the [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council) — the office that dared to tell the [White House](ht://www.whitehouse.gov/) what it didn’t want to hear.
 
-> *[Director of National Intelligence](https://www.odni.gov/) [Tulsi Gabbard](https://www.linkedin.com/in/tulsigabbard/) has fired the top two officials at the [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council), weeks after the [council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council) wrote an assessment that contradicted [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/)’s rationale for invoking the [Alien Enemies Act](https://www.archives.gov/milestone-documents/alien-and-sedition-acts) and deporting alleged [Venezuelan gang members](https://gob.ve/) without due process. [Gabbard](https://www.linkedin.com/in/tulsigabbard/) removed Michael Collins, the acting chair of the [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council), as well as his deputy, Maria Langan-Riekhof, according to a spokesperson for Gabbard’s office.*
+> *[Director of National Intelligence](https://www.dni.gov/) [Tulsi Gabbard](https://www.linkedin.com/in/tulsigabbard/) has fired the top two officials at the [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council), weeks after the [council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council) wrote an assessment that contradicted [President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/)’s rationale for invoking the [Alien Enemies Act](https://www.archives.gov/milestone-documents/alien-and-sedition-acts) and deporting alleged [Venezuelan gang members](https://gob.ve/) without due process. [Gabbard](https://www.linkedin.com/in/tulsigabbard/) removed Michael Collins, the acting chair of the [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council), as well as his deputy, Maria Langan-Riekhof, according to a spokesperson for Gabbard’s office.*
 
 The official line from [Gabbard](https://www.linkedin.com/in/tulsigabbard/) is that she’s combatting the “politicization” of the intelligence community, a conspiratorial line embraced by partisans who disapprove of the extent to which intelligence agencies have presented evidence the president doesn’t like.
 
 Indeed, as the [Post](https://www.washingtonpost.com/) noted, [Gabbard](https://www.linkedin.com/in/tulsigabbard/) has actually “removed or sidelined officials perceived to not support Trump’s political agenda.”
 
-Or put another way, if anyone is “politicizing” [U.S.](https://www.usa.gov/) intelligence, it’s [Gabbard](https://www.linkedin.com/in/tulsigabbard/) and her [Team Trump colleagues](https://www.whitehouse.gov/administration/the-cabinet/). What’s more, the [DNI](https://www.odni.gov/)’s latest purge sends a dangerous signal to intelligence officials throughout the [government](https://www.usa.gov/): Produce reports that make the [president](https://www.whitehouse.gov/) happy, regardless of the facts, or you might be next.
+Or put another way, if anyone is “politicizing” [U.S.](https://www.usa.gov/) intelligence, it’s [Gabbard](https://www.linkedin.com/in/tulsigabbard/) and her [Team Trump colleagues](https://www.whitehouse.gov/administration/the-cabinet/). What’s more, the [DNI](https://www.dni.gov/)’s latest purge sends a dangerous signal to intelligence officials throughout the [government](https://www.usa.gov/): Produce reports that make the [president](https://www.whitehouse.gov/) happy, regardless of the facts, or you might be next.
 
 [Rep.](https://www.house.gov/) [Jim Himes (D-CT)](https://himes.house.gov/), the ranking [Democrat](https://www.democrats.org/) on the [House Intelligence Committee](https://intelligence.house.gov/), told the [Post](https://www.washingtonpost.com/), “Absent evidence to justify the firings, the workforce can only conclude that their jobs are contingent on producing analysis that is aligned with the [president](https://www.whitehouse.gov/)’s agenda, rather than truthful and apolitical.”
 
-The developments come against a backdrop of [Trump](https://www.donaldjtrump.com/) [ignoring intelligence briefings and reports](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-reportedly-shrugs-intelligence-briefings-needs-doesnt-want-rcna206248) and reports, as he moves forward with [a “major downsizing”](https://www.msnbc.com/rachel-maddow-show/maddowblog/white-house-invites-risks-major-downsizing-us-intelligence-agencies-rcna204855) at U.S. intelligence agencies. In case that weren’t quite enough, let’s also not forget that [the president recently fired](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-purges-national-security-officials-destabilizing-team-rcna199673) the leadership of the [National Security Agency](http://www.nsa.gov/), a key intelligence gathering department, as well as the [National Security Council](https://www.whitehouse.gov/nsc/)’s director for intelligence.
+The developments come against a backdrop of [Trump](https://www.donaldjtrump.com/) [ignoring intelligence briefings and reports](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-reportedly-shrugs-intelligence-briefings-needs-doesnt-want-rcna206248) and reports, as he moves forward with [a “major downsizing”](https://www.msnbc.com/rachel-maddow-show/maddowblog/white-house-invites-risks-major-downsizing-us-intelligence-agencies-rcna204855) at U.S. intelligence agencies. In case that weren’t quite enough, let’s also not forget that [the president recently fired](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-purges-national-security-officials-destabilizing-team-rcna199673) the leadership of the [National Security Agency](https://www.nsa.gov/), a key intelligence gathering department, as well as the [National Security Council](https://www.whitehouse.gov/nsc/)’s director for intelligence.
 
 In [Trump](https://trumpwhitehouse.archives.gov/)’s first term, he and his team [were merely hostile](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-reportedly-shrugs-intelligence-briefings-needs-doesnt-want-rcna206248) toward the U.S. intelligence community. In his second term, the broader offensive against the U.S. intelligence community is far more aggressive and damaging.
 
-Steve Benen
-Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/rachel-maddow-show)," the editor of [MaddowBlog](https://www.msnbc.com/rachel-maddow-show) and an [MSNBC](https://www.msnbc.com/) political contributor. He's also the bestselling author of ["Ministry of Truth: Democracy, Reality, and the Republicans' War on the Recent Past."](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
+[Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601) is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/rachel-maddow-show)," the editor of [MaddowBlog](https://www.msnbc.com/rachel-maddow-show) and an [MSNBC](https://www.msnbc.com/) political contributor. He's also the bestselling author of ["Ministry of Truth: Democracy, Reality, and the Republicans' War on the Recent Past."](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
 
 - [MSNBC](https://www.msnbc.com/)
-- Steve Benen
+- [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 - [The Rachel Maddow Show](https://www.msnbc.com/rachel-maddow-show)
 - [MaddowBlog](https://www.msnbc.com/rachel-maddow-show) 
 - ["Ministry of Truth: Democracy, Reality, and the Republicans' War on the Recent Past."](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
@@ -60,7 +59,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [US Courts](https://www.uscourts.gov/)
 - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [National Intelligence Council](https://www.dni.gov/index.php/who-we-are/organizations/207-about/organization/national-intelligence-council)
-- [National Security Agency (NSA)](http://www.nsa.gov/)
+- [National Security Agency (NSA)](https://www.nsa.gov/)
 - [National Security Council (NSC)](https://www.whitehouse.gov/nsc/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - [Department of Defense (DOD)](https://www.defense.gov/)
@@ -77,9 +76,9 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

@@ -43,13 +43,13 @@ For days, images of the [East Wing](https://www.whitehouse.gov/)’s demolition 
 
 But even as [Trump](https://www.donaldjtrump.com/) has repeatedly talked about building a new ballroom, the norms guiding the construction process appear to have fallen by the wayside.
 
-A rigorous three-part process typically plays out after the [National Park Service](https://www.nps.gov/) submits a plan for new construction at the [White House](https://www.whitehouse.gov/). The 12-member [National Capital Planning Commission](http://www.ncpc.gov/) — which oversees federal building construction and includes three presidential appointees — then ensures the project is “in compliance with environmental laws, historical preservation laws and regulations,” said L. Preston Bryant Jr., who chaired the [NCPC](http://www.ncpc.gov/) for nine years beginning under [President](https://www.whitehouse.gov/) [Barack Obama](https://obamawhitehouse.archives.gov/) and continuing halfway through the first [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/).
+A rigorous three-part process typically plays out after the [National Park Service](https://www.nps.gov/) submits a plan for new construction at the [White House](https://www.whitehouse.gov/). The 12-member [National Capital Planning Commission](https://www.ncpc.gov/) — which oversees federal building construction and includes three presidential appointees — then ensures the project is “in compliance with environmental laws, historical preservation laws and regulations,” said L. Preston Bryant Jr., who chaired the [NCPC](https://www.ncpc.gov/) for nine years beginning under [President](https://www.whitehouse.gov/) [Barack Obama](https://obamawhitehouse.archives.gov/) and continuing halfway through the first [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/).
 
 “Normally, you would go through the process of early consultation, conceptual review, preliminary review and final approval well before you stick a shovel in the ground, much less start demolishing something like a third of the [White House](https://www.whitehouse.gov/),” Bryant told [MSNBC](https://www.msnbc.com/). “And this whole process could take a year.”
 
 > *“Normally, you would go through the process of early consultation, conceptual review, preliminary review and final approval well before you stick a shovel in the ground, much less start demolishing something like a third of the [White House](https://www.whitehouse.gov/),” said Bryant.*
 
-This week’s demolition began without any plan being submitted to the [NCPC](http://www.ncpc.gov/). An [administration](https://www.whitehouse.gov/administration/) official told [MSNBC](https://www.msnbc.com/) that construction plans “have not yet been submitted,” but that they will be at the “appropriate time.”
+This week’s demolition began without any plan being submitted to the [NCPC](https://www.ncpc.gov/). An [administration](https://www.whitehouse.gov/administration/) official told [MSNBC](https://www.msnbc.com/) that construction plans “have not yet been submitted,” but that they will be at the “appropriate time.”
 
 Asked Thursday whether the [president](https://www.whitehouse.gov/) can tear down anything he wants without oversight, [White House](https://www.whitehouse.gov/) press secretary Karoline Leavitt said that the law was on [Trump](https://www.donaldjtrump.com/)’s side.
 
@@ -79,9 +79,9 @@ On Thursday, [Trump](https://www.donaldjtrump.com/) said he’d raised more than
 
 — Soorin Kim and Simone Perez contributed reporting.
 
-Laura Barrón-López covers the [White House](https;//www.whitehouse.gov/) for [MSNBC](https://www.msnbc.com/). Previously, she covered the [White House](https;//www.whitehouse.gov/) and national politics for [PBS](https://www.politico.com/) [NewsHour](https://www.pbs.org/show/newshour/) and [Politico](https://www.politico.com/). 
+Laura Barrón-López covers the [White House](https://www.whitehouse.gov/) for [MSNBC](https://www.msnbc.com/). Previously, she covered the [White House](https://www.whitehouse.gov/) and national politics for [PBS](https://www.politico.com/) [NewsHour](https://www.pbs.org/show/newshour/) and [Politico](https://www.politico.com/). 
 
-Vaughn Hillyard is a senior [White House](https;//www.whitehouse.gov/) reporter for [MSNBC](https://www.msnbc.com/). Over the last 12 years, he has reported on the road across all 50 states and 20 countries, chronicling policy-impact stories in towns across America, the last three presidential elections, and the evolution of the [MAGA](https://www.donaldjtrump.com/) movement since its inception.
+Vaughn Hillyard is a senior [White House](https://www.whitehouse.gov/) reporter for [MSNBC](https://www.msnbc.com/). Over the last 12 years, he has reported on the road across all 50 states and 20 countries, chronicling policy-impact stories in towns across America, the last three presidential elections, and the evolution of the [MAGA](https://www.donaldjtrump.com/) movement since its inception.
 
 ----
 - media
@@ -153,7 +153,7 @@ Vaughn Hillyard is a senior [White House](https;//www.whitehouse.gov/) reporter 
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Commission of Fine Arts / Commission of Fine Arts](https://www.cfa.gov/home)
-    - [National Capital Planning Commission (NCPC)](http://www.ncpc.gov/)
+    - [National Capital Planning Commission (NCPC)](https://www.ncpc.gov/)
     - [National Park Service (NPS)](https://www.nps.gov/)
     - [Occupational Safety and Health Administration (OSHA)](https://www.osha.gov/)
     - [Congress](https://www.congress.gov/)

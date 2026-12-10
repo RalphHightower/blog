@@ -26,7 +26,7 @@ For many Americans, the word “concentration camp” evokes another country, a 
 
 But it’s not just a new prison, Alcatraz or otherwise. I visited four continents to write a [global history of concentration camps](https://www.kirkusreviews.com/book-reviews/andrea-pitzer/one-long-night/). This facility’s purpose fits the classic model: mass civilian detention [without real trials](https://www.miamiherald.com/news/local/immigration/article309792865.html) targeting vulnerable groups for political gain based on ethnicity, race, religion or political affiliation [rather than for crimes committed](https://www.cbsnews.com/news/ice-detentions-non-criminal-immigrants-violent-crime-convictions-analysis/). And its existence points to serious dangers ahead for the country.
 
-This camp stands apart from other [immigration detention facilities](https://www.ice.gov/detention-facilities) for a few reasons. First, its [projected capacity of 5,000 beds](https://www.nbcmiami.com/news/local/alligator-alcatraz-immigration-detention-site-in-the-everglades-what-to-know/3645008/) is several times the average detention center (though [Immigration and Customs Enforcement](https://www.ice.gov/) is [looking at even larger facilities](https://www.cbsnews.com/news/ice-releases-some-migrant-detainees-detention-facilities-reach-109-percent-capacity/)). Its improvised tents and chain-link cages put detainees on display [reminiscent of El Salvador’s CECOT prison](https://www.msnbc.com/morning-joe/watch/kilmar-abrego-garcia-was-beaten-tortured-at-cecot-prison-court-filing-242649669805). And it is billed as a “temporary” camp, with the theory being that the [administration](https://www.whitehouse.gov/administration/) can seamlessly process massive numbers of detainees with rapid-fire judicial hearings by [National Guard members-turned-immigration judges](http://tampabay.com/news/florida-politics/2025/07/01/alligator-alcatraz-trump-desantis-immigration-judge-national-guard/). In practice, this is unlikely to go smoothly.
+This camp stands apart from other [immigration detention facilities](https://www.ice.gov/detention-facilities) for a few reasons. First, its [projected capacity of 5,000 beds](https://www.nbcmiami.com/news/local/alligator-alcatraz-immigration-detention-site-in-the-everglades-what-to-know/3645008/) is several times the average detention center (though [Immigration and Customs Enforcement](https://www.ice.gov/) is [looking at even larger facilities](https://www.cbsnews.com/news/ice-releases-some-migrant-detainees-detention-facilities-reach-109-percent-capacity/)). Its improvised tents and chain-link cages put detainees on display [reminiscent of El Salvador’s CECOT prison](https://www.msnbc.com/morning-joe/watch/kilmar-abrego-garcia-was-beaten-tortured-at-cecot-prison-court-filing-242649669805). And it is billed as a “temporary” camp, with the theory being that the [administration](https://www.whitehouse.gov/administration/) can seamlessly process massive numbers of detainees with rapid-fire judicial hearings by [National Guard members-turned-immigration judges](https://tampabay.com/news/florida-politics/2025/07/01/alligator-alcatraz-trump-desantis-immigration-judge-national-guard/). In practice, this is unlikely to go smoothly.
 
 While concentration camps have historical roots in earlier forms of mass detention, they themselves are modern. The patenting and mass production of barbed wire and automatic weapons over a century ago made it possible to detain large groups with a small guard force for the first time.
 
@@ -52,7 +52,7 @@ Meanwhile, the budget reconciliation bill would likely make [Immigration and Cus
 
 > *We’re still in the early stages of this arc, but Americans aren’t helpless before the administration and its allies.*
 
-In the [Everglades](https://www.nps.gov/ever/) Tuesday, [Trump](https://www.donaldjtrump.com/) announced his interest in a multistate network of sites like the one he came to see. [Florida proposed the facility](https://www.cbsnews.com/news/trump-alligator-alcatraz-detention-center-florida/) as a temporary camp for deportations, but the historical term for this kind of camp is a transit camp, and they’re concentration camps, too. The U.S. also has already sent detainees to [El Salvador](https://www.gob.sv/), [Panama](https://www.presidencia.gob.pa/), [Rwanda](https://www.gov.rw/overview) and [Libya](https://www.pm.gov.ly/), among other nations, and is in talks [with dozens more countries](https://www.nytimes.com/2025/06/25/us/politics/trump-immigrants-deportations.html). We’re watching the imposition of a global concentration camp network.
+In the [Everglades](https://www.nps.gov/ever/) Tuesday, [Trump](https://www.donaldjtrump.com/) announced his interest in a multistate network of sites like the one he came to see. [Florida proposed the facility](https://www.cbsnews.com/news/trump-alligator-alcatraz-detention-center-florida/) as a temporary camp for deportations, but the historical term for this kind of camp is a transit camp, and they’re concentration camps, too. The U.S. also has already sent detainees to [El Salvador](https://www.gob.sv/), [Panama](https://www.presidencia.gob.pa/), [Rwanda](https://www.gov.rw/) and [Libya](https://www.pm.gov.ly/), among other nations, and is in talks [with dozens more countries](https://www.nytimes.com/2025/06/25/us/politics/trump-immigrants-deportations.html). We’re watching the imposition of a global concentration camp network.
 
 When people think of concentration camps, they think of more than a million people murdered at Auschwitz. But extermination camps appeared only after nearly a decade of Nazi rule and several evolutions in wartime detention.
 
@@ -119,11 +119,11 @@ The history of this kind of detention underlines that it would be a mistake to t
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
@@ -201,7 +201,7 @@ The history of this kind of detention underlines that it would be a mistake to t
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Kristi Noem](https://www.dhs.gov/person/kristi-noem)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)

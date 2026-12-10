@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Steve Benen, The Rachel Maddow Show, MaddowBlog, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, NBC News, New York Times (NYT), organizations, companies, foreign countries, state local governments, political parties, Trumpian Party, Democrat Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Department of State (DOS), Federal Bureau of Investigation (FBI), Congress, U.S. Capitol Police, Senate, Ron Wyden (D-OR), J.D. Vance (T-OH), House of Representatives, Jamie Raskin (D-MD8), Democratic Leader Hakeem Jeffries / Office of the Democratic Leader, Ro Khanna (D-CA17), Marc Veasey (D-TX33), President of the United States (POTUS), White House (WH), President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, Donald J Trump, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con artist, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners, criminal businesses, Faux News, Mark Levin, Jesse Watters, Sean Hannity, Greg Gutfeld, Laura Ingraham, criminal associates, Turning Point USA, Student Action Summit, The Charlie Kirk Show - Charlie Kirk, Charlie Kirk / LinkedIn, Tucker Carlson, Megyn Kelly, Benny Johnson, Alex Jones, Laura Loomer, crime partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-08 11:36 AM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -82,7 +82,7 @@ If members of [Team Trump](https://www.donaldjtrump.com/) want to know who to bl
             - [J.D. Vance (T-OH)](https://bioguide.congress.gov/search/bio/V000137)
         - [House of Representatives](https://www.house.gov/)
             - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
-                - [Democratic Leader Hakeem Jeffries / Office of the Democratic Leader](http://democraticleader.house.gov/)
+                - [Democratic Leader Hakeem Jeffries / Office of the Democratic Leader](https://democraticleader.house.gov/)
             - [Ro Khanna (D-CA17)](https://khanna.house.gov/)
             - [Marc Veasey (D-TX33)](https://veasey.house.gov/)
     - Trump crime associates 

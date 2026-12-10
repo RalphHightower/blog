@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, All In with Chris Hayes on MSNBC / The Chris Hayes Show, Chris Hayes, Ministry of Truth – HarperCollins, Penguin Press - Penguin Books, Allison Detzel, New York Times (NYT), New York Magazine, organizations, people, Mary McCord / Georgetown Law, Michele Norris, companies, Democracy Docket, Marc Elias / Elias Law Group LLP, Marc Elias, Democracy Docket, Democracy Forward, foreign countries, state local governments, political parties, Democrat Party, Trumpian Party, Federal Government, Constitution of the United States, FOIA.gov - Freedom of Information Act, Supreme Court of the United States (SCOTUS), US Courts, District of Columbia / United States District Court, Department of Justice (DOJ), Federal Bureau of Prisons (BOP), Federal Bureau of Prisons (BOP), FCI Tallahassee, FPC Bryan, Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, Lindsey Graham (T-SC), House of Representatives, Ro Khanna (D-CA17), Thomas Massie (T-KY4), Oversight Committee, Mike Johnson (T-LA4), House Speaker, President of the United States (POTUS), White House (WH), Trump criminal government, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Office of the Deputy Attorney General / Office of the Deputy Attorney General, Todd Blanche / LinkedIn, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con artist, crime, cryptocurrency, criminal associates, “Joe Rogan Experience”, criminal businesses, criminal media, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-09-04 7:08 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -42,7 +42,7 @@ The discharge petition is bipartisan in large part because it’s been signed on
 
 [Trump](https://www.donaldjtrump.com/) is going to try to bring the MAGA hammer down on the dissenters. But if Wednesday’s news conference is any indication, this story is not going anywhere, no matter how badly [Trump](https://www.donaldjtrump.com/) may want it to.
 
-Chris Hayes hosts [“All In with Chris Hayes”](http://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a [Bernard Schwartz Fellow](https://www.bernardlschwartz.com/us-economic-policy) at the [New America Foundation](http://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
+Chris Hayes hosts [“All In with Chris Hayes”](https://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on [MSNBC](https://www.msnbc.com/). He is the editor-at-large at [The Nation](https://www.thenation.com/). A former fellow at [Harvard University](https://www.harvard.edu/)’s [Edmond J. Safra Foundation Center for Ethics](https://www.ethics.harvard.edu/home), Hayes was a [Bernard Schwartz Fellow](https://www.bernardlschwartz.com/us-economic-policy) at the [New America Foundation](https://newamerica.org/). His latest book is “[The Sirens’ Call: How Attention Became the World’s Most Endangered Resource](https://www.c-span.org/program/book-tv/the-sirens-call-how-attention-became-the-worlds-most-endangered-resource/655543)” ([Penguin Press](https://www.penguin.com/penguin-press-overview/)).
 
 Allison Detzel contributed.
 
@@ -119,7 +119,7 @@ Allison Detzel contributed.
 - crime
 - cryptocurrency 
 - criminal associates
-- [“Joe Rogan Experience”](http://www.youtube.com/@joerogan)
+- [“Joe Rogan Experience”](https://www.youtube.com/@joerogan)
 - criminal businesses
 - criminal media 
 - criminal partners

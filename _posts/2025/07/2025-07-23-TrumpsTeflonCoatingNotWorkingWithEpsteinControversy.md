@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Ryan Teague Beckwith, Federal –  2020 Election Interference January 6 Insurrection, organizations, universities, political parties, Democrat Party, Trumpian Party, foreign governments, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), BOP –  Federal Bureau of Prisons Web Site, Department of State (DOS), Federal Bureau of Investigation (FBI), James Comey, Congress, President of the United States (POTUS), Senate, House of Representatives, House Rules Committee, Mike Johnson (T-LA4), House Speaker, Thomas Massie (T-KY4), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal associates, criminal businesses, Trump Tower / New York NY, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-23 10:39 AM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -22,7 +22,7 @@ An editor once asked me [President](https://www.whitehouse.gov/) [Donald Trump](
 
 Since he burst onto the political scene in 2015, [Trump](https://www.donaldjtrump.com/) has made claims, dropped them, adopted a new argument that contradicts the old one, casually admitted something he long denied, changed the subject and generally just thrown every possible argument at the wall to see what would stick.
 
-He [spent years](https://www.latimes.com/politics/la-na-pol-trump-birther-timeline-20160916-snap-htmlstory.html) arguing that [Barack Obama](https://www.democrats.org/) wasn’t born in the United States, [simply admitted that wasn’t true](https://www.nbcnews.com/politics/2016-election/donald-trump-obama-was-born-united-states-n649501) and [falsely blamed Hillary Clinton](https://www.pbs.org/newshour/politics/ap-fact-check-trumps-bogus-birtherism-claim-clinton) for starting the rumor. He swore his 2016 campaign had only [only low-level contacts](https://time.com/5290531/donald-trump-robert-mueller-russia-investigation-arguments/) with [Russia](https://government.ru/); then [admitted his son, son-in-law and campaign head](https://time.com/5290531/donald-trump-robert-mueller-russia-investigation-arguments/) met at [Trump Tower](https://www.trump.com/residential-real-estate-portfolio/trump-tower-new-york) with a [Russian](http://government.ru/) woman claiming to have dirt on Hillary Clinton — and argued that anyone would do the same.
+He [spent years](https://www.latimes.com/politics/la-na-pol-trump-birther-timeline-20160916-snap-htmlstory.html) arguing that [Barack Obama](https://www.democrats.org/) wasn’t born in the United States, [simply admitted that wasn’t true](https://www.nbcnews.com/politics/2016-election/donald-trump-obama-was-born-united-states-n649501) and [falsely blamed Hillary Clinton](https://www.pbs.org/newshour/politics/ap-fact-check-trumps-bogus-birtherism-claim-clinton) for starting the rumor. He swore his 2016 campaign had only [only low-level contacts](https://time.com/5290531/donald-trump-robert-mueller-russia-investigation-arguments/) with [Russia](https://government.ru/); then [admitted his son, son-in-law and campaign head](https://time.com/5290531/donald-trump-robert-mueller-russia-investigation-arguments/) met at [Trump Tower](https://www.trump.com/residential-real-estate-portfolio/trump-tower-new-york) with a [Russian](https://government.ru/) woman claiming to have dirt on Hillary Clinton — and argued that anyone would do the same.
 
 Even his defense attorneys adopted this tactic, arguing during his impeachment trial over the [Jan. 6 attack on the Capitol]({% link January6DocumentDocumentLinks.md %}) that he could be tried instead on [criminal charges](https://www.nytimes.com/2021/02/09/us/politics/bruce-castor-trump-lawyer.html), then claiming when he faced criminal charges that he had [presidential immunity](https://www.pbs.org/newshour/show/the-arguments-trumps-attorneys-are-making-to-claim-hes-immune-from-jan-6-prosecution).
 
@@ -77,7 +77,7 @@ Ryan Teague Beckwith is a newsletter editor for [MSNBC](https://www.msnbc.com/).
     - [BOP: Federal Bureau of Prisons Web Site](https://www.bop.gov/)
    - [Department of State (DOS)](https://www.state.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
         - [Senate](https://www.senate.gov/)

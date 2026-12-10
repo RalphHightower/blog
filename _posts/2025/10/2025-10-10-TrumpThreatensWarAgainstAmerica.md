@@ -1,7 +1,7 @@
 ---
 layout: post
-tags: [media, MSNBC News - Breaking News and News Today / Latest News, “All In with Chris Hayes” , CBS News / Breaking news top stories & today’s latest headlines, Chicago Tribune - Chicago News Sports Weather Business & Things to Do, NBC News - Breaking Headlines and Video Reports on World U.S. and Local Angles / NBC News, Newsweek - News Analysis Politics Business Technology, The Daily Beast / The Latest in Politics Media & Entertainment News, Chicago Tribune - Chicago News Sports Weather Business & Things to Do, organizations, political parties, Democrat Party, Trumpian Party, candidates, Kat Abughazalehfor Illinois, universities, companies, foreign governments, Vatican, Leo XIV, state local governments, Illinois (IL), The Governor, JB Pritzker Governor, City of Chicago, City of Chicago  –  –  Office of the Mayor, Tennessee State Government - TN.gov, Government - The City of Memphis, federal government, Constitution of the United States, U.S. Constitution - Article I / Library of Congress, U.S. Constitution - Article II / Library of Congress, U.S. Constitution - Article III / Library of Congress, U.S. Constitution - Article IV / Library of Congress, U.S. Constitution - Article V / Library of Congress, U.S. Constitution - Article VI / Library of Congress, U.S. Constitution - Article VII / Library of Congress, Supreme Court of the United States (SCOTUS), US Courts, Department of Justice (DOJ), Federal Bureau of Investigation (FBI), Insurrection Act of 1807, Department of Defense (DOD), Joint Chiefs of Staff (JCS), U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), U.S. Military Academy West Point, U.S. Air Force, U.S. Army, U.S. Coast Guard (USCG), U.S. Marine Corps, National Guard, U.S. Navy, National Guard, U.S. Space Command, Department of Homeland Security (DHS), Immigration and Customs Enforcement (ICE), Federal Reserve, Federal Reserve Board - Federal Reserve Act, U.S. Department of the Treasury, Congress, Senate, House of Representatives, President of the United States (POTUS), White House (WH), Trump autocracy, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, press secretary, Karoline Leavitt, grifter, self-dealing, corruption, con artist, crime, cryptocurrency, criminal associates, criminal businesses, criminal media, criminal organizations, criminal partners]
-categories: [Donald Trump, Insurrection Act of 1807, Divided States of America]
+tags: [media,MSNBC News - Breaking News and News Today / Latest News,“All In with Chris Hayes” ,CBS News / Breaking news top stories & today’s latest headlines,Chicago Tribune - Chicago News Sports Weather Business & Things to Do,NBC News - Breaking Headlines and Video Reports on World U.S. and Local Angles / NBC News,Newsweek - News Analysis Politics Business Technology,The Daily Beast / The Latest in Politics Media & Entertainment News,Chicago Tribune - Chicago News Sports Weather Business & Things to Do,political parties,Democrat Party,Trumpian Party,candidates,Kat Abughazalehfor Illinois,universities,companies,foreign governments,Vatican,Leo XIV,state local governments,Illinois (IL),The Governor,JB Pritzker Governor,City of Chicago,City of Chicago  –  –  Office of the Mayor,Tennessee State Government - TN.gov,Government - The City of Memphis,federal government,Constitution of the United States,U.S. Constitution - Article I / Library of Congress,U.S. Constitution - Article II / Library of Congress,U.S. Constitution - Article III / Library of Congress,U.S. Constitution - Article IV / Library of Congress,U.S. Constitution - Article V / Library of Congress,U.S. Constitution - Article VI / Library of Congress,U.S. Constitution - Article VII / Library of Congress,Supreme Court of the United States (SCOTUS),US Courts,Department of Justice (DOJ),Federal Bureau of Investigation (FBI),Insurrection Act of 1807,Department of Defense (DOD),Joint Chiefs of Staff (JCS),U.S. Africa Command (AFRICOM),U.S. Central Command (CENTCOM),U.S. Northern Command (USNORTHCOM),Indo-Pacific Command (USINDOPACOM),U.S. Southern Command (SOUTHCOM),U.S. Special Operations Command (USSOCOM),Strategic Command (USSTRATCOM),U.S. European Command (USEUCOM),U.S. Military Academy West Point,U.S. Air Force,U.S. Army,U.S. Coast Guard (USCG),U.S. Marine Corps,National Guard,U.S. Navy,National Guard,U.S. Space Command,Department of Homeland Security (DHS),Immigration and Customs Enforcement (ICE),Federal Reserve,Federal Reserve Board - Federal Reserve Act,U.S. Department of the Treasury,Congress,Senate,House of Representatives,President of the United States (POTUS),White House (WH),Trump autocracy,Donald J Trump,President Donald Trump (45),President Donald Trump (47),President Trump (47) Administration,President Trump (47) Cabinet,press secretary,Karoline Leavitt,grifter,self-dealing,corruption,con artist,crime,cryptocurrency,criminal associates,criminal businesses,criminal media,criminal organizations,criminal partners]
+categories: [Donald Trump,Insurrection Act of 1807,Divided States of America]
 date: 2025-10-10 17:20
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -59,30 +59,27 @@ This [administration](https://www.whitehouse.gov/administration/) has decisively
 
 Americans know that they have the right to film [ICE](https://www.ice.gov/) agents and to even peacefully verbally challenge them. They know they have a right to [protest](https://www.msnbc.com/rachel-maddow-show/maddowblog/-took-freedom-speech-away-first-amendment-trump-says-quiet-part-loud-rcna236600), to stand outside [detention centers](https://www.msnbc.com/top-stories/latest/ice-facilities-conditions-detention-immigrants-rcna214576), to try and [shame people](https://www.msnbc.com/11th-hour/watch/-shame-protesters-confront-ice-agents-as-trump-reshapes-federal-law-enforcement-240936005803) who are committing what they believe to be grave injustices, and the fact that they are continuing to do that, even in the face of this onslaught, is a testament to the fact that Americans will not be intimidated.
 
-Chris Hayes hosts [“All In with Chris Hayes” ](http://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on MSNBC. He is the editor-at-large at The Nation. A former fellow at Harvard University’s Edmond J. Safra Foundation Center for Ethics, Hayes was a Bernard Schwartz Fellow at the New America Foundation. His latest book is “The Sirens’ Call: How Attention Became the World’s Most Endangered Resource” (Penguin Press).
+Chris Hayes hosts [“All In with Chris Hayes” ](https://www.msnbc.com/all) at 8 p.m. ET Tuesday through Friday on MSNBC. He is the editor-at-large at The Nation. A former fellow at Harvard University’s Edmond J. Safra Foundation Center for Ethics, Hayes was a Bernard Schwartz Fellow at the New America Foundation. His latest book is “The Sirens’ Call: How Attention Became the World’s Most Endangered Resource” (Penguin Press).
 
 
 ----
 - media
-- [MSNBC News - Breaking News and News Today / Latest News](http://www.msnbc.com/)
-    - [“All In with Chris Hayes” ](http://www.msnbc.com/all)
+- [MSNBC News - Breaking News and News Today / Latest News](https://www.msnbc.com/)
+    - [“All In with Chris Hayes” ](https://www.msnbc.com/all)
 - [CBS News / Breaking news, top stories & today's latest headlines](https://www.cbsnews.com/)
 - [Chicago Tribune - Chicago News, Sports, Weather, Business & Things to Do](https://www.chicagotribune.com/)
 - [NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles / NBC News](https://www.nbcnews.com/)
 - [Newsweek - News, Analysis, Politics, Business, Technology](https://www.newsweek.com/)
 - [The Daily Beast / The Latest in Politics, Media & Entertainment News](https://www.thedailybeast.com/)
 - [Chicago Tribune - Chicago News, Sports, Weather, Business & Things to Do](https://www.chicagotribune.com/)
-- organizations
 - political parties
 - [Democrat Party](https://www.democrats.org/)
 - [Trumpian Party](https://www.gop.com/)
 - candidates
 - [Kat Abughazalehfor Illinois](https://www.katforillinois.com/)
-- universities
-- companies
 - foreign governments
 - [Vatican](https://www.vatican.va/)
-    - [Leo XIV](http://www.vatican.va/content/leo-xiv/en.html)
+    - [Leo XIV](https://www.vatican.va/content/leo-xiv/en.html)
 - state, local governments 
 - [Illinois (IL)](https://www.illinois.gov/)
     - [The Governor](https://gov.illinois.gov/about/the-governor.html)
@@ -112,9 +109,9 @@ Chris Hayes hosts [“All In with Chris Hayes” ](http://www.msnbc.com/all) at
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)

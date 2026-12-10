@@ -24,7 +24,7 @@ In government, the practice is generally known as “dual-hatting,” which refe
 
 About a month ago, billionaire Jared Isaacman was poised to be easily confirmed as the new [NASA](https://www.nasa.gov/) administrator, but the [president](https://www.whitehouse.gov/) [abruptly pulled his nomination](https://www.msnbc.com/rachel-maddow-show/maddowblog/demise-trumps-nasa-pick-different-personnel-failures-rcna210461) at the last minute after concluding that Isaacman wasn’t enough of a far-right partisan. [Trump](https://www.donaldjtrump.com/) said he’d announce a new nominee soon after, but that hasn’t yet happened.
 
-Instead, the [White House](https://www.whitehouse.gov/) [wants](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/114826109463640311) the [transportation](https://www.transportation.gov/) [secretary](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) — a former [Faux News](https://www.foxnews.com/) host who’s spent much of his tenure [trying to avoid blame](https://www.msnbc.com/rachel-maddow-show/maddowblog/faa-sean-duffy-air-travel-rcna206529) for recent failures — to handle both jobs, at least for now.
+Instead, the [White House](https://www.whitehouse.gov/) [wants](https://truthsocial.com/@realDonaldTrump/114826109463640311) the [transportation](https://www.transportation.gov/) [secretary](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy) — a former [Faux News](https://www.foxnews.com/) host who’s spent much of his tenure [trying to avoid blame](https://www.msnbc.com/rachel-maddow-show/maddowblog/faa-sean-duffy-air-travel-rcna206529) for recent failures — to handle both jobs, at least for now.
 
 Whether the [administration](https://www.whitehouse.gov/administration/) has struggled to find qualified people willing to lead [NASA](https://www.nasa.gov/), or whether qualified people have turned down overtures to work for [Trump](https://www.donaldjtrump.com/), is unclear.
 
@@ -122,7 +122,7 @@ Maybe [Trump](https://www.donaldjtrump.com/) changed his mind about his space am
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [U.S. Agency for Global Media (USAGM)](https://www.usagm.gov/)
         - [Voice of America (VOA)](https://www.insidevoa.com/)
-        - [Radio Free Europe/Radio Liberty (RFE/RL)](http://www.rferl.org/)
+        - [Radio Free Europe/Radio Liberty (RFE/RL)](https://www.rferl.org/)
         - [VOA - Voice of America English News](https://www.voanews.com/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
@@ -132,9 +132,9 @@ Maybe [Trump](https://www.donaldjtrump.com/) changed his mind about his space am
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)
@@ -147,9 +147,9 @@ Maybe [Trump](https://www.donaldjtrump.com/) changed his mind about his space am
             - [National Guard](https://www.nationalguard.mil/)
             - [U.S. Space Command](https://www.spacecom.mil/)
         - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
-        - [National Science Foundation (NSF)](http://www.nsf.gov/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
+        - [National Science Foundation (NSF)](https://www.nsf.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [General Services Administration (GSA)](https://www.gsa.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
@@ -157,7 +157,7 @@ Maybe [Trump](https://www.donaldjtrump.com/) changed his mind about his space am
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [House Budget Committee ](https://budget.house.gov/)
             - [U.S. House Committee on Financial Services](https://financialservices.house.gov/)
@@ -236,7 +236,7 @@ Maybe [Trump](https://www.donaldjtrump.com/) changed his mind about his space am
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Steve Benen, The Rachel Maddow Show, MaddowBlog, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, NBC News, The New Republic, victims (Epstein), Virginia Giuffre, organizations, universities, political parties, Democrat Party, Trumpian Party, foreign countries, state local governments, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Supreme Court Justices, US Courts, Department of Justice (DOJ), Office of the Pardon Attorney, Department of State (DOS), Department of Housing and Urban Development (HUD), HUD’s Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD), Department of Defense (DOD), Joint Chiefs of Staff (JCS), Air Force, Joint Base Andrews, Air Force One, Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, House of Representatives, President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, criminal, cryptocurrency, criminal associates, criminal businesses, The Mar-a-Lago Club, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-29 10:27 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -40,7 +40,7 @@ It was at that point when a different reporter asked whether Virginia Giuffre �
 
 The on-the-record comments clearly suggested that the [president](https://www.whitehouse.gov/) was aware of Giuffre — who was [a teenager when she worked in the spa](https://www.nbcnews.com/politics/politics-news/trump-says-jeffrey-epstein-stole-virginia-giuffre-worked-mar-lago-spa-rcna221810) at [Trump](https://www.donaldjtrump.com/)’s [Mar-a-Lago](https://www.maralagoclub.com/) — and she was one of the employees [Trump](https://www.donaldjtrump.com/) was annoyed to see go after Epstein “stole” her.
 
-If [White House](http://www.whitehouse.gov/) officials were hoping to see the story start to fade away, those hopes were dashed aboard [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/).
+If [White House](https://www.whitehouse.gov/) officials were hoping to see the story start to fade away, those hopes were dashed aboard [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/).
 
 [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601) is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/rachel-maddow-show)," the editor of [MaddowBlog](https://www.msnbc.com/rachel-maddow-show) and an [MSNBC](https://www.msnbc.com/) political contributor. He's also the bestselling author of ["Ministry of Truth: Democracy, Reality, and the Republicans' War on the Recent Past."](https://www.harpercollins.com/products/ministry-of-truth-steve-benen)
 
@@ -70,15 +70,15 @@ If [White House](http://www.whitehouse.gov/) officials were hoping to see the st
     - [Department of Justice (DOJ)](https://www.justice.gov/)
         - [Office of the Pardon Attorney](https://www.justice.gov/pardon)
    - [Department of State (DOS)](https://www.state.gov/)
-   - [Department of Housing and Urban Development (HUD)](http://www.hud.gov/)
-       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
+   - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
+       - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
             - [Air Force](https://www.af.mil/)
                 - [Joint Base Andrews](https://www.jba.af.mil/)
                     - [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
         - [House of Representatives](https://www.house.gov/)

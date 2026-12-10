@@ -31,7 +31,7 @@ In normal, modern administrations, the pipeline flows in the opposite direction:
 
 Late last week, for example, far-right influencers targeted a [Navy](https://www.navy.mil/) commander. [Defense](https://www.defense.gov/) [Secretary Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) [fired her soon after](https://newrepublic.com/post/200082/pete-hegseth-fired-pronouns-libs-tiktok).
 
-A few days earlier, [Senate](https://www.senate.gov/) [Intelligence Committee](http://www.intelligence.senate.gov/) [Vice Chairman](https://www.intelligence.senate.gov/about-the-committee/committee-members/) [Mark Warner (D-VA)](https://www.warner.senate.gov/) was supposed to participate in a classified oversight meeting at an intelligence agency, but the meeting was canceled after right-wing activist [Laura Loomer](https://loomered.com/) [launched public attacks](https://www.nbcnews.com/politics/politics-news/intelligence-meeting-canceled-attacks-far-right-activist-laura-loomer-rcna228710) against the agency and its director. (How [Loomer](https://loomered.com/) learned of the scheduled gathering is still unclear.)
+A few days earlier, [Senate](https://www.senate.gov/) [Intelligence Committee](https://www.intelligence.senate.gov/) [Vice Chairman](https://www.intelligence.senate.gov/about-the-committee/committee-members/) [Mark Warner (D-VA)](https://www.warner.senate.gov/) was supposed to participate in a classified oversight meeting at an intelligence agency, but the meeting was canceled after right-wing activist [Laura Loomer](https://loomered.com/) [launched public attacks](https://www.nbcnews.com/politics/politics-news/intelligence-meeting-canceled-attacks-far-right-activist-laura-loomer-rcna228710) against the agency and its director. (How [Loomer](https://loomered.com/) learned of the scheduled gathering is still unclear.)
 
 “This is the kind of thing that happens in authoritarian regimes,” the [Virginia](https://www.virginia.gov/) [Democrat](https://www.democrats.org/) [told reporters](https://www.nytimes.com/2025/09/03/us/politics/senator-warner-laura-loomer.html) soon after.
 
@@ -81,7 +81,7 @@ It’s a problem that there are so many amateurs in the [White House](https://ww
     - [U.S. Constitution - Article VII / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
@@ -97,7 +97,7 @@ It’s a problem that there are so many amateurs in the [White House](https://ww
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Mark Warner (D-VA)](https://www.warner.senate.gov/)
-            - [Intelligence Committee](http://www.intelligence.senate.gov/)
+            - [Intelligence Committee](https://www.intelligence.senate.gov/)
                 - [Vice Chairman](https://www.intelligence.senate.gov/about-the-committee/committee-members/)
         - [House of Representatives](https://www.house.gov/)
      - [President of the United States (POTUS)](https://www.whitehouse.gov/)

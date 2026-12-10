@@ -28,11 +28,6 @@ Bankruptcy’s a badge now—call it presidential class. 🎶<br />
 <br />
 
 - media
-- companies
-- universities 
-- foreign countries 
-- political parties
-- state, local governments 
 - Federal Government 
 - Trump Grift
 - [Donald J Trump](https://www.donaldjtrump.com/)
@@ -47,8 +42,8 @@ Bankruptcy’s a badge now—call it presidential class. 🎶<br />
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Marco Rubio](https://www.state.gov/biographies/marco-rubio/)
 - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 - Trump crime businesses
     - DT Marks DEFI LLC
     - [The Executive Branch Club](https://www.theexecutivebranchclub.com/)
@@ -115,7 +110,7 @@ Bankruptcy’s a badge now—call it presidential class. 🎶<br />
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

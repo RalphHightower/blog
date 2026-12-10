@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, The Cross Section, Paul Waldman, “White Rural Rage –  The Threat to American Democracy”, Homepage / Media Matters for America, companies, foreign countries, North Korea, Federal Government, Constitution of the United States, U.S. Constitution - Article II / Resources / Constitution Annotated / Congress.gov / Library of Congress, U.S. Constitution - Article III / Resources / Constitution Annotated / Congress.gov / Library of Congress, First Amendment, U.S. Constitution - Fourteenth Amendment / Resources / Constitution Annotated / Congress.gov / Library of Congress, 2020 Presidential Election Results – Federal Election Commission (FEC), Supreme Court of the United States (SCOTUS), Justices, US Courts, United States Court of Appeals for the Fourth Circuit, District of Maryland / United States District Court, George L. Russell III Chief District Judge / District of Maryland / United States District Court, Federal Reserve Board, Home - Federal Reserve Bank of Atlanta, Home - Federal Reserve Bank of Boston, Federal Reserve Bank of Chicago, Federal Reserve Bank of Cleveland, Federal Reserve Bank of Dallas - Dallasfed.org, Federal Reserve Bank of Kansas City, Federal Reserve Bank of Minneapolis, Federal Reserve Bank of New York - Serving the Second District and the Nation, Federal Reserve Bank of Philadelphia, Federal Reserve Bank of Richmond, Federal Reserve Bank of St. Louis / Economic Resources & Data, Federal Reserve Bank of San Francisco, The Fed - Federal Open Market Committee, Federal Reserve Board - Board Members, Jerome H. Powell, Michael S. Barr, Michelle W. Bowman, Susan M. Collins, Lisa D. Cook, Austan D. Goolsbee, Philip N. Jefferson, Neel Kashkari, Adriana D. Kugler, Alberto G. Musalem, Christopher J. Waller, Neel Kashkari, John C. Williams, Department of Justice (DOJ), Todd Blanche, Emil Bove, Office of the Solicitor General / Office of the Solicitor General, Office of the Solicitor General / Solicitor General D. John Sauer / United States Department of Justice, Department of Homeland Security (DHS), Federal Emergency Management Agency (FEMA), Federal Bureau of Investigation (FBI), Immigration and Customs Enforcement (ICE), Department of the Interior (DOI), Office of Personnel Management (OPM), National Oceanic and Atmospheric Administration (NOAA), National Weather Service (NWS), U.S. Agency for Global Media (USAGM), Voice of America (VOA), Radio Free Europe/Radio Liberty (RFE/RL), VOA - Voice of America English News, Department of Defense (DOD), Joint Chiefs of Staff (JCS), Defense Intelligence Agency (DIA), General Dan Caine > U.S. Department of Defense > Biography, U.S. Military Academy West Point, U.S. Air Force, Joint Base Andrews, U.S. Army, U.S. Coast Guard (USCG), U.S. Marine Corps, National Guard, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Department of Housing and Urban Development (HUD), HUD’s Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD), National Science Foundation (NSF), Office of the Director of National Intelligence (ODNI), Department of Homeland Security (DHS), General Services Administration (GSA), Federal Bureau of Investigation (FBI), James Comey, Central Intelligence Agency (CIA), John Brennan, Congress, U.S. Capitol Police, Senate, Judiciary Committee, House of Representatives, House Budget Committee, Madeleine Dean (D-PA4), President of the United States (POTUS), White House (WH), President Barack Obama, President Joe Biden, Trump crime businesses, DT Marks DEFI LLC, The Executive Branch Club, Chris Buskirk, Adam Foroughi / LinkedIn, Omeed Malik / LinkedIn, Jeff Miller, Chamath Palihapitiya / LinkedIn, David Sacks, Donald Trump Jr., Cameron Winklevoss / LinkedIn, Tyler Winklevoss / LinkedIn, Alex Witkoff, Steve Witkoff, Zachary Witkoff / LinkedIn, World Liberty Financial, Corey Kaplan / LinkedIn, Corey Caplan, Thomas DiFiore FRM·CAIA / LinkedIn, Alex Dulub / LinkedIn, Ryan Fang / LinkedIn, Zak Folkman / LinkedIn, Alex Golubitsky / LinkedIn, Chase Herro, Octavian Lojnita / LinkedIn, Matt Morgan, Sandy Peng, Luke Pearson, Bogdan Purnavel / LinkedIn, Brandi Reynolds CAMS-Audit CCAS / LinkedIn, Rich Teo / LinkedIn, Barron Trump, Rafael Yakobi / LinkedIn, $TRUMP, $MELANIA, Trump Media and Technology Group, Trump Organization, The Mar-a-Lago Club, Trump International Golf Club, Trump National Doral Golf Club, Trump National Jupiter Golf Club, Trump National Golf Club Washington D.C., Trump National Golf Club Bedminster, Trump National Golf Club Colts Neck, Trump National Golf Club Philadelphia, Trump National Golf Club Hudson Valley, Trump National Golf Club Westchester, Trump National Golf Club Los Angeles, Trump International Golf Club Dubai, Trump International Golf Links & Hotel Ireland Doonbeg, Trump MacLeod House & Lodge Scotland, Trump Turnberry, Trump crime family, Donald J Trump, Eric F. Trump / LinkedIn, Donald Trump Jr. / LinkedIn, Ivanka Trump, Jared Kushner, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, press secretary, Karoline Leavitt, Scott Turner / LinkedIn, Doug Burgum, Doug Burgum – LinkedIn, Marco Rubio, Marco Rubio – LinkedIn, Pete Hegseth, Pete Hegseth – LinkedIn, Tulsi Gabbard – Director of National Intelligence, Tulsi Gabbard – LinkedIn, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, Kari Lake, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, criminal associates, criminal partners]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-07-10 2:44 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -18,7 +18,7 @@ title: "Trump’s Personal Lawyer, Pam Bondi, Can't Deliver to MAGA Cultists"
 July 10, 2025, 6:00 AM EDT
 By Paul Waldman, author and commentator
 
-During [Donald Trump](https://www.donaldjtrump.com/)’s first term as [president](https://www.whitehouse.gov/), no fewer than eight people [served](https://en.wikipedia.org/wiki/United_States_Attorney_General) as [attorney general](https://www.justice.gov/). Nearly all of them disappointed him in one way or another, usually because they and [Trump](https://www.donaldjtrump.com/) disagreed over ideas such as “following the law” or “not taking orders from the [president](https://www.whitehouse.gov/).” In 2018, [Trump](https://www.donaldjtrump.com/) famously [whined](https://www.nbcnews.com/politics/donald-trump/trump-attacks-jeff-sessions-i-don-t-have-attorney-general-n910986) “I don’t have an [attorney general](https://www.justice.gov/)” after Jeff Sessions recused himself from an investigation into [Russia](http://kremlin.ru/)’s efforts to meddle in the [2016 election](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf), rather than quash it on [Trump](https://www.donaldjtrump.com/)’s behalf.
+During [Donald Trump](https://www.donaldjtrump.com/)’s first term as [president](https://www.whitehouse.gov/), no fewer than eight people [served](https://en.wikipedia.org/wiki/United_States_Attorney_General) as [attorney general](https://www.justice.gov/). Nearly all of them disappointed him in one way or another, usually because they and [Trump](https://www.donaldjtrump.com/) disagreed over ideas such as “following the law” or “not taking orders from the [president](https://www.whitehouse.gov/).” In 2018, [Trump](https://www.donaldjtrump.com/) famously [whined](https://www.nbcnews.com/politics/donald-trump/trump-attacks-jeff-sessions-i-don-t-have-attorney-general-n910986) “I don’t have an [attorney general](https://www.justice.gov/)” after Jeff Sessions recused himself from an investigation into [Russia](https://kremlin.ru/)’s efforts to meddle in the [2016 election](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf), rather than quash it on [Trump](https://www.donaldjtrump.com/)’s behalf.
 
 So for his second term, [Trump](https://www.donaldjtrump.com/) knew what he wanted at the [Justice Department](https://www.justice.gov/): a committed loyalist who would turn the [department](https://www.justice.gov/) into his [personal law firm](https://www.justice.gov/) and defend him in public with a fervor bordering on the comical.
 
@@ -55,7 +55,7 @@ Paul Waldman is a journalist and author whose writing has appeared in dozens of 
     - [Homepage / Media Matters for America](https://www.mediamatters.org/)
 - companies 
 - foreign countries 
-   - [North Korea](http://naenara.com.kp)
+   - [North Korea](https://naenara.com.kp/)
 - Federal Government 
     - [Constitution of the United States](https://constitution.congress.gov/)
         - [U.S. Constitution - Article II / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-2/)
@@ -112,7 +112,7 @@ Paul Waldman is a journalist and author whose writing has appeared in dozens of 
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [U.S. Agency for Global Media (USAGM)](https://www.usagm.gov/)
         - [Voice of America (VOA)](https://www.insidevoa.com/)
-        - [Radio Free Europe/Radio Liberty (RFE/RL)](http://www.rferl.org/)
+        - [Radio Free Europe/Radio Liberty (RFE/RL)](https://www.rferl.org/)
         - [VOA - Voice of America English News](https://www.voanews.com/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
@@ -132,24 +132,24 @@ Paul Waldman is a journalist and author whose writing has appeared in dozens of 
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
         - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
-        - [National Science Foundation (NSF)](http://www.nsf.gov/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
+        - [National Science Foundation (NSF)](https://www.nsf.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [General Services Administration (GSA)](https://www.gsa.gov/)
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
         - John Brennan
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [House Budget Committee ](https://budget.house.gov/)
         - [Madeleine Dean (D-PA4)](https://dean.house.gov/)
@@ -228,7 +228,7 @@ Paul Waldman is a journalist and author whose writing has appeared in dozens of 
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

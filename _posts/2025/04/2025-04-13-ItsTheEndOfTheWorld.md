@@ -23,11 +23,11 @@ Twitter:   / remhq
 Facebook:   / remhq  
 Website: https://remhq.com
 
-Subscribe for more R.E.M.: http://bit.ly/subscribe-to-remhq
+Subscribe for more R.E.M.: https://bit.ly/subscribe-to-remhq
 
 Listen to more R.E.M. 
-Spotify: http://found.ee/REM-spotify-r-1
-Apple Music: http://found.ee/REM-apple-r
+Spotify: https://found.ee/REM-spotify-r-1
+Apple Music: https://found.ee/REM-apple-r
 
 #REM #ItsTheEndOfTheWorld #Remastered
 

@@ -66,6 +66,7 @@ That was four months ago. The problem is vastly worse now, and there’s no reas
         - [New York Times (NYT)](https://www.nytimes.com/)
         - [Washington Post](https://www.washingtonpost.com/)
         - [Faux News](https://www.foxnews.com/)
+    - [Washington Times - Politics, Breaking News, US and World News](https://www.washingtontimes.com/)
 - companies 
 - foreign countries 
 - state, local governments
@@ -96,12 +97,12 @@ That was four months ago. The problem is vastly worse now, and there’s no reas
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
         - Miles Taylor 
     - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-        - [James Comey](https://www.fbi.gov/history/directors/james-b-comey)
+        - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
     - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
         - John Brennan
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [House Budget Committee ](https://budget.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)

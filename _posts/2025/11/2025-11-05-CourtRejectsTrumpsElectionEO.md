@@ -20,7 +20,7 @@ By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
 When [Donald Trump](https://www.donaldjtrump.com/) signed an executive order in March asserting radical powers over federal elections, it was widely assumed that the [president](https://www.whitehouse.gov/)’s power grab would spark lawsuits he was likely to lose. Those assumptions, unsurprisingly, were correct. [The New York Times reported](https://www.nytimes.com/2025/10/31/us/politics/trump-proof-citizenship-voter-registration.html):
 
-> *A federal judge in [Washington](https://wldc.gov/) permanently barred the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) on Friday from requiring proof of citizenship on federal voter registration forms, a change dictated in an executive order [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) signed in March. The ruling definitively halted the effort to compel the [Elections Assistance Commission](http://www.eac.gov/), an independent body, to adopt nationwide changes to voting procedures.*
+> *A federal judge in [Washington](https://wldc.gov/) permanently barred the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) on Friday from requiring proof of citizenship on federal voter registration forms, a change dictated in an executive order [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) signed in March. The ruling definitively halted the effort to compel the [Elections Assistance Commission](https://www.eac.gov/), an independent body, to adopt nationwide changes to voting procedures.*
 
 [Judge Colleen Kollar-Kotelly](https://www.dcd.uscourts.gov/content/senior-judge-colleen-kollar-kotelly), who was first appointed to the bench by [Ronald Reagan](https://www.reaganlibrary.gov/), explained in her [81-page ruling](https://storage.courtlistener.com/recap/gov.uscourts.dcd.279032/gov.uscourts.dcd.279032.218.0_1.pdf) that [Trump](https://www.donaldjtrump.com/) was claiming a power to which he is not entitled.
 
@@ -122,7 +122,7 @@ This post updates our [related earlier coverage](https://www.msnbc.com/rachel-ma
     - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
-    - [Election Assistance Commission (EAC)](http://www.eac.gov/)
+    - [Election Assistance Commission (EAC)](https://www.eac.gov/)
     - [Congress](https://www.congress.gov/)
         - [S.128 - 119th Congress (2025-2026): SAVE Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/senate-bill/128)
         - [Senate](https://www.senate.gov/)

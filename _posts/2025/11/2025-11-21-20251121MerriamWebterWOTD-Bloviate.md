@@ -11,7 +11,7 @@ title: "Merriam-Webster's WOTD (Word Of The Day): Bloviate. Something that Trump
 ---
 
 
-## [Merriam-Webster's Word of the Day for Nov 21 is "bloviate":](http://www.merriam-webster.com/word-of-the-day/2025/11/21/)
+## [Merriam-Webster's Word of the Day for Nov 21 is "bloviate":](https://www.merriam-webster.com/word-of-the-day/2025/11/21/)
 
 What It Means
 To bloviate is to speak or write in an arrogant tone and with more words than are necessary.
@@ -20,7 +20,7 @@ To bloviate is to speak or write in an arrogant tone and with more words than ar
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Coke6nvWs30?si=GnPLnEdnwnjW4lmB&amp;start=145" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-[See the entry >](http://www.merriam-webster.com/dictionary/bloviate)
+[See the entry >](https://www.merriam-webster.com/dictionary/bloviate)
 
 
 Examples

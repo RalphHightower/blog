@@ -24,11 +24,11 @@ The [Georgia](https://www.georgia.gov/) election interference case against [Pres
 
 [Willis](https://fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/District-Attorney/DA-Executive-Team/Fani-Willis) was disqualified from the case over an “appearance of impropriety” due to her romantic relationship with special prosecutor Nathan Wade, whom she had tapped to lead the case.
 
-[Fulton County](https://fultoncountyga.gov/) [Superior Court](http://www.fultonsuperiorcourtga.gov/home) [Judge Scott McAfee](http://www.fultonsuperiorcourtga.gov/judge/judge-scott-mcafee) had set a deadline of Friday for authorities to name a new prosecutor or drop the case.
+[Fulton County](https://fultoncountyga.gov/) [Superior Court](https://www.fultonsuperiorcourtga.gov/home) [Judge Scott McAfee](https://www.fultonsuperiorcourtga.gov/judge/judge-scott-mcafee) had set a deadline of Friday for authorities to name a new prosecutor or drop the case.
 
 In his statement, [Skandalakis](https://pacga.org/staff/) said he did not believe that “allowing the case to be dismissed for want of prosecution” was the right course of action.
 
-[McAfee](http://www.fultonsuperiorcourtga.gov/judge/judge-scott-mcafee) set a status hearing for Dec. 1.
+[McAfee](https://www.fultonsuperiorcourtga.gov/judge/judge-scott-mcafee) set a status hearing for Dec. 1.
 
 [Trump](https://www.donaldjtrump.com/) and his co-defendants are accused of conspiring to “unlawfully change the outcome of the election” in 2020. He pleaded not guilty to the charges, and he has repeatedly said that the prosecution was politically motivated and [sought to get the case thrown out](https://www.politico.com/news/2024/01/08/trump-seeks-georgia-dismissal-immunity-00134305).
 
@@ -70,8 +70,8 @@ Clarissa-Jan Lim is a breaking news reporter for MS NOW. She was previously a se
     - [Fulton County](https://fultoncountyga.gov/)
         - [Atlanta, GA / Home](https://www.atlantaga.gov/)
         - [District Attorney](https://fultoncountyga.gov/districtattorney)
-        - [Home Page / Superior Court of Fulton County](http://www.fultonsuperiorcourtga.gov/home)
-            - [Judge Scott McAfee / Superior Court of Fulton County](http://www.fultonsuperiorcourtga.gov/judge/judge-scott-mcafee)
+        - [Home Page / Superior Court of Fulton County](https://www.fultonsuperiorcourtga.gov/home)
+            - [Judge Scott McAfee / Superior Court of Fulton County](https://www.fultonsuperiorcourtga.gov/judge/judge-scott-mcafee)
         - [Coweta County, GA Website / Home](https://www.coweta.ga.us/)
 - federal government
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)

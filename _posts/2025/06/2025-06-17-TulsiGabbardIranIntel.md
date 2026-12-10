@@ -25,17 +25,17 @@ He then said it over and over again. Less than an hour later, he published [a fo
 
 Soon after, while talking to reporters on [Air Force One](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/), the [president](https://www.whitehouse.gov/) said once again, “[Iran](https://irangov.ir/) cannot have a nuclear weapon, it’s very simple.” But as [The Associated Press reported](https://apnews.com/article/trump-iran-nuclear-israel-g7-132d92f3b5f4014cced1c5029d839ae9), that’s not all he said.
 
-He also dismissed congressional testimony from [National Intelligence Director](https://www.odni.gov/) [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), who told [lawmakers](https://www.congress.gov/) in March that U.S. spy agencies did not believe [Iran](https://irangov.ir/) was building a nuclear weapon. ‘I don’t care what she said,’ [Trump](https://www.donaldjtrump.com/) said. ‘I think they were very close to having it.’
+He also dismissed congressional testimony from [National Intelligence Director](https://www.dni.gov/) [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), who told [lawmakers](https://www.congress.gov/) in March that U.S. spy agencies did not believe [Iran](https://irangov.ir/) was building a nuclear weapon. ‘I don’t care what she said,’ [Trump](https://www.donaldjtrump.com/) said. ‘I think they were very close to having it.’
 
 He appeared quite serious about this.
 
 There are a handful of elements to this that are worth keeping in mind.
 
-Right off the bat, [Trump](https://www.donaldjtrump.com/)’s own [director of national intelligence](https://www.odni.gov/) really did tell the [House](https://www.house.gov/) [Intelligence Committee](https://intelligence.house.gov/) in March that the U.S. intelligence community “continues to assess that [Iran](https://irangov.ir/) is not building a nuclear weapon and Supreme leader Khomeini has not authorized the nuclear weapons program that he suspended in 2003.”
+Right off the bat, [Trump](https://www.donaldjtrump.com/)’s own [director of national intelligence](https://www.dni.gov/) really did tell the [House](https://www.house.gov/) [Intelligence Committee](https://intelligence.house.gov/) in March that the U.S. intelligence community “continues to assess that [Iran](https://irangov.ir/) is not building a nuclear weapon and Supreme leader Khomeini has not authorized the nuclear weapons program that he suspended in 2003.”
 
 What’s more, if [Trump](https://www.donaldjtrump.com/) prefers to ignore that intelligence and believes that [Iran](https://irangov.ir/) is “very close” to having nuclear weapons, he might want to grapple with the fact that he [abandoned a successful and effective international nuclear agreement with Iran](https://www.msnbc.com/rachel-maddow-show/maddowblog/trumps-talk-deal-iran-makes-little-sense-rcna174563) during his [first term](https://trumpwhitehouse.archives.gov/,), which [necessarily made Iran vastly more dangerous](https://www.msnbc.com/rachel-maddow-show/maddowblog/trumps-talk-deal-iran-makes-little-sense-rcna174563).
 
-As for [Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), under normal circumstances, when a [president](https://www.whitehouse.gov/) publicly declares he doesn’t care what his own [director of national intelligence](https://www.odni.gov/) says, that’s generally a sign that it’s time to write a resignation letter.
+As for [Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), under normal circumstances, when a [president](https://www.whitehouse.gov/) publicly declares he doesn’t care what his own [director of national intelligence](https://www.dni.gov/) says, that’s generally a sign that it’s time to write a resignation letter.
 
 But as notable as all of these elements are, let’s also not forget recent history: It wasn’t that long ago when the [United States](https://www.usa.gov/) had a different [Republican](https://www.gop.com/) [president](https://www.whitehouse.gov/) who disregarded his own country’s intelligence and insisted that a Middle Eastern foe had weapons of mass destruction.
 
@@ -65,7 +65,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
         - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
@@ -94,11 +94,11 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
@@ -176,7 +176,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

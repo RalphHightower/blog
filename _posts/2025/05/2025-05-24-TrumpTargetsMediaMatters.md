@@ -105,7 +105,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [Senate](https://www.senate.gov/)
 - [House of Representatives](https://www.house.gov/)
 - [LaMonica McIver (D-NJ10)](https://mciver.house.gov/)
-- [House Judiciary Committee](http://judiciary.house.gov/)
+- [House Judiciary Committee](https://judiciary.house.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [White House (WH)](https://www.whitehouse.gov/)
 - Trump Grift

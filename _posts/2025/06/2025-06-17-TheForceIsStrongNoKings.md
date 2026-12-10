@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC Daily, Vox, HuffPost, Politico, The New York Times (NYT), The Atlantic, The Nation, The Intercept, USA Today, The Guardian, CBS News, Associated Press (AP), WyoFile / News about the people places and policy of Wyoming, The New Yorker, Wichita KS Breaking News Sports & Crime / Wichita Eagle, North Dakota Monitor, organizations, Waging Nonviolence, universities, Harvard University, political parties, Democrat Party, Trumpian Party, state local governments, Gavin Newsom / Governor of California, Los Angeles California (CA), federal government, Constitution of the United States, First Amendment, Supreme Court of the United States (SCOTUS), US Courts, Director of National Intelligence (DNI), Department of Homeland Security (DHS), Department of Justice (DOJ), Central Intelligence Agency (CIA), Department of Defense (DOD), Joint Chiefs of Staff (JCS), GENERAL PAUL J. SELVA > Air Force > Biography Display, U.S. Army’s 250th Birthday Celebration, U.S. Military Academy West Point, U.S. Air Force, U.S. Army, U.S. Army’s 250th Birthday Celebration, U.S. Coast Guard (USCG), U.S. Marine Corps, National Guard, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Office of the Director of National Intelligence (ODNI), Department of Homeland Security (DHS), Congress, Congressional Budget Office (CBO), Senate, House of Representatives, House Budget Committee, President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump Administration (47), Trump crime businesses, Trump Organization, The Mar-a-Lago Club, Trump International Golf Club, Trump National Doral Golf Club, Trump National Jupiter Golf Club, Trump National Golf Club Washington D.C., Trump National Golf Club Bedminster, Trump National Golf Club Colts Neck, Trump National Golf Club Philadelphia, Trump National Golf Club Hudson Valley, Trump National Golf Club Westchester, Trump National Golf Club Los Angeles, Trump International Golf Club Dubai, Trump International Golf Links & Hotel Ireland Doonbeg, Trump MacLeod House & Lodge Scotland, Trump Turnberry, Trump crime family, Donald J Trump, Eric F. Trump / LinkedIn, Donald Trump Jr. / LinkedIn, Ivanka Trump, Jared Kushner, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, President Donald Trump (47), President Trump Administration (47), politics]
-categories: [Donald Trump]
+categories: [Donald Trump, authoritarian, 50501, No Kings, fight tyranny, defend liberty, Ezra Levin, Leah Greenberg]
 date: 2025-06-17 3:52 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -94,11 +94,11 @@ Zeeshan Aleem is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). 
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Congressional Budget Office (CBO)](https://www.cbo.gov/)

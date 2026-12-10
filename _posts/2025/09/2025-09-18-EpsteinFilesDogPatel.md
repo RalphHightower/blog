@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC News - Breaking News and News Today / Latest News, Anthony L. Fisher, Business Insider, CNN / Breaking News Latest News and Videos, New York Post – Breaking News Top Headlines Photos & Videos, The New York Times (NYT) - Breaking News US News World News and Videos, Reuters / Breaking International News & Views, The Daily Beast / The Latest in Politics Media & Entertainment News, The Guardian – Latest news sport and opinion, Jonah Goldberg, The Washington Post - Breaking news and latest headlines U.S. news world news and video - The Washington Post, The Wall Street Journal (WSJ) - Breaking News Business Financial & Economic News World News and Video, organizations, political parties, Democrat Party, Trumpian Party, universities, Utah Valley University / Utah Valley University, venues, State Farm Stadium, companies, foreign governments, Welcome to Rwanda (RW), terrorist groups, Tutsis, Hutus, state local governments, The Official Website of New York State (NY), Governor Kathy Hochul, About / Governor Kathy Hochul, Official Website of New York City Government - nyc.gov (NYC), Zohran for NYC, federal government, Constitution of the United States, U.S. Constitution - Article I / Library of Congress, U.S. Constitution - Article II / Library of Congress, U.S. Constitution - Article III / Library of Congress, U.S. Constitution - Article IV / Library of Congress, U.S. Constitution - Article V / Library of Congress, U.S. Constitution - Article VI / Library of Congress, U.S. Constitution - Article VII / Library of Congress, U.S. Constitution - First Amendment / Library of Congress, Supreme Court of the United States (SCOTUS), US Courts, Federal Reserve, Federal Reserve Board - Federal Reserve Act, U.S. Department of the Treasury, Supreme Court of the United States (SCOTUS), Department of Justice (DOJ), Federal Bureau of Investigation (FBI), Congress, Senate, Mike Lee (T-UT), House of Representatives, Nancy Pelosi (D-CA12), President of the United States (POTUS), White House (WH), freedom of speech, first amendment, Trump autocracy, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, press secretary, Karoline Leavitt, JD Vance, Vice President JD Vance, Pam Bondi, Office of the Deputy Attorney General / Office of the Deputy Attorney General, Todd Blanche / LinkedIn, Kash Patel, Deputy Director Dan Bongino — FBI, Secretary Robert F. Kennedy Jr. (RFKJr), Trump crime family, Donald J Trump, Eric F. Trump / LinkedIn, Donald Trump Jr. / LinkedIn, Ivanka Trump, Jared Kushner, Barron Trump, grifter, self-dealing, corruption, con artist, criminal, cryptocurrency, criminal associates, criminal businesses, criminal media, criminal organizations, criminal partners, Turning Point USA, Charlie Kirk – Deceased, The Charlie Kirk Show, Home - Stephen K Bannon’s War Room, Candace Owens, Infowars, Alex Jones, Laura Loomer]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump, Charlie Kirk, Turning Point USA]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino, Charlie Kirk, Turning Point USA]
 date: 2025-09-18 23:36
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -18,7 +18,7 @@ title: "FBI Government Gangster, Kash Patel, Dogged By Epstein Files at Senate H
 Sept. 16, 2025, 3:49 PM EDT
 By Erum Salam
 
-At [FBI](https://www.fbi.gov/) [Director Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)’s [Senate](https://www.senate.gov/) [judiciary](http://www.judiciary.senate.gov/) hearing on Tuesday, the controversy around [the Epstein files](https://www.msnbc.com/opinion/msnbc-opinion/trump-esptein-files-petition-ro-khanna-rcna230592) — which has divided those who are demanding more answers from the government about the late convicted sex offender and those, like [Donald Trump](https://www.donaldjtrump.com/), who claim it’s “[a dead issue](https://www.msnbc.com/ana-cabrera-reports/watch/trump-jeffrey-epstein-s-birthday-letter-is-a-dead-issue-247179333666)” — proved inescapable.
+At [FBI](https://www.fbi.gov/) [Director Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)’s [Senate](https://www.senate.gov/) [judiciary](https://www.judiciary.senate.gov/) hearing on Tuesday, the controversy around [the Epstein files](https://www.msnbc.com/opinion/msnbc-opinion/trump-esptein-files-petition-ro-khanna-rcna230592) — which has divided those who are demanding more answers from the government about the late convicted sex offender and those, like [Donald Trump](https://www.donaldjtrump.com/), who claim it’s “[a dead issue](https://www.msnbc.com/ana-cabrera-reports/watch/trump-jeffrey-epstein-s-birthday-letter-is-a-dead-issue-247179333666)” — proved inescapable.
 
 [Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) first clashed with lawmakers about his [handling of the investigation](https://www.msnbc.com/msnbc/watch/fbi-director-kash-patel-faces-new-scrutiny-over-charlie-kirk-investigation-247527493933) into the fatal shooting of conservative influencer [Charlie Kirk](https://www.charliekirk.com/) last week, with particular questions about his [premature announcement](https://x.com/DirectorKash/status/1965903392934633587) of an individual in custody who, along with a second subject, was later released after investigators determined they had no connection to the shooting.
 
@@ -68,7 +68,7 @@ organizations
     - [U.S. Constitution - Article VII / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
@@ -78,7 +78,7 @@ organizations
         - [Senate](https://www.senate.gov/)
             - [Richard Blumenthal (D-CT)](https://www.blumenthal.senate.gov/)
             - [John Kennedy (T-LA)](https://www.kennedy.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
 - [President of the United States (POTUS)](https://www.whitehouse.gov/)
 - [White House (WH)](https://www.whitehouse.gov/)
