@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC News - Breaking News and News Today / Latest News, Akayla Gardner, White House Correspondents’ Association (WHCA), organizations, political parties, Democrat Party, Trumpian Party, universities, companies, foreign governments, Welcome to GOV.UK, Prime Minister’s Office 10 Downing Street - GOV.UK, The official website of the Royal Family / The Royal Family, Home page - London City Hall, The Labour Party, Reform Party National Committee - Reform Party National Committee, Homepage - Nigel Farage, The Scottish Government - gov.scot, Your gateway to the EU News Highlights / European Union, Україна (UA), Российская Федерация (RU), terrorist groups, Hamas, state local governments, federal government, Constitution of the United States, U.S. Constitution - Article I / Library of Congress, U.S. Constitution - Article II / Library of Congress, U.S. Constitution - Article III / Library of Congress, U.S. Constitution - Article IV / Library of Congress, U.S. Constitution - Article V / Library of Congress, U.S. Constitution - Article VI / Library of Congress, U.S. Constitution - Article VII / Library of Congress, Supreme Court of the United States (SCOTUS), US Courts, Federal Reserve, Federal Reserve Board - Federal Reserve Act, U.S. Department of the Treasury, Supreme Court of the United States (SCOTUS), Department of Justice (DOJ), Federal Bureau of Investigation (FBI), Congress, Senate, House of Representatives, President of the United States (POTUS), White House (WH), Trump autocracy, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, press secretary, Karoline Leavitt, grifter, self-dealing, corruption, con artist, crime, cryptocurrency, criminal associates, criminal businesses, The Mar-a-Lago Club, Trump International Golf Club, criminal media, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-09-18 19:34
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -41,7 +41,7 @@ That puts the [prime minister](https://www.gov.uk/government/organisations/prime
 
 “He’s having to walk this delicate tightrope where on the international stage, the U.S. and the [U.K.](https://www.gov.uk/) have such a strong and deep partnership” and “he wants American support,” Martins said, but “if he’s seen as too close to [Trump](https://www.donaldjtrump.com/), that could expose him to some backlash there, that he’s going to have to live with politically.”
 
-Subscribe to the [Project 47 newsletter](http://msnbc.com/project47) to receive weekly updates on and expert insight into the key issues and figures defining [Trump](https://www.donaldjtrump.com/)’s second term.
+Subscribe to the [Project 47 newsletter](https://msnbc.com/project47) to receive weekly updates on and expert insight into the key issues and figures defining [Trump](https://www.donaldjtrump.com/)’s second term.
 
 Akayla Gardner is a [White House correspondent](https://whca.press/) for [MSNBC](https://www.msnbc.com/).
 
@@ -69,7 +69,7 @@ Akayla Gardner is a [White House correspondent](https://whca.press/) for [MSNBC]
     - [The Scottish Government - gov.scot](https://www.gov.scot/)
 - [Your gateway to the EU, News, Highlights / European Union](https://european-union.europa.eu/index_en)
 - [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
-- [Российская Федерация (RU)](http://government.ru/)
+- [Российская Федерация (RU)](https://government.ru/)
 - terrorist groups 
 - Hamas
 - state, local governments 
@@ -84,7 +84,7 @@ Akayla Gardner is a [White House correspondent](https://whca.press/) for [MSNBC]
     - [U.S. Constitution - Article VII / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)

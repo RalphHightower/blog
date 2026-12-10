@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, MSNBC, Steve Benen, The Rachel Maddow Show, MaddowBlog, “Ministry of Truth –  Democracy Reality and the Republicans’ War on the Recent Past.”, New York Times (NYT), Politico, NBC News, organizations, political parties, Democrat Party, Trumpian Party, universities, companies, JPMorgan Chase, foreign governments, state local governments, Arizona (AZ), federal government, Constitution of the United States, U.S. Constitution - Article I / Library of Congress, U.S. Constitution - Article II / Library of Congress, U.S. Constitution - Article III / Library of Congress, U.S. Constitution - Article IV / Library of Congress, U.S. Constitution - Article V / Library of Congress, U.S. Constitution - Article VI / Library of Congress, U.S. Constitution - Article VII / Library of Congress, Supreme Court of the United States (SCOTUS), US Courts, Federal Reserve, Federal Reserve Board - Federal Reserve Act, U.S. Department of the Treasury, Department of Justice (DOJ), Federal Bureau of Investigation (FBI), Congress, S. Rept. 119-39 - National Defense Authorization Act for Fiscal Year 2026 / Congress.gov / Library of Congress, Senate, Finance Committee, Chuck Schumer (D-NY), Minority Leader, Josh Hawley (T-MO), Rand Paul (T-KY), Ron Wyden (D-OR), House of Representatives, Thomas Massie (T-KY4), Ro Khanna (D-CA17), James Walkinshaw (D-VA17), Raúl Grijalva (D-AZ7) – Deceased, Oversight Committee, President of the United States (POTUS), White House (WH), Trump autocracy, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Office of the Deputy Attorney General / Office of the Deputy Attorney General, Todd Blanche / LinkedIn, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal associates, criminal businesses, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-09-11 11:13
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -29,7 +29,7 @@ Not surprisingly, the effort fell short, but the fact that two [Senate](https://
 
 What’s more, the minority leader is hardly the only [Democrat](https://www.democrats.org/) working on the Epstein controversy. [The New York Times reported](https://www.nytimes.com/live/2025/09/10/us/trump-news/199c08d9-260e-5358-8f91-582c8aef30ac?smid=url-share):
 
-> *[Senator](https://www.senate.gov/) [Ron Wyden (D-OR)](https://www.wyden.senate.gov/), who has led an investigation into some of Jeffrey Epstein’s financial dealings, introduced a bill to compel the [Treasury Department](https://home.treasury.gov/) to turn over copies of all suspicious activity reports filed by banks for thousands of transactions by Epstein and dozens of his associates or business partners. [Wyden](https://www.wyden.senate.gov/), the [Senate](https://www.senate.gov/) [Finance Committee](http://www.finance.senate.gov/)’s ranking member, previously sent letters to [Treasury officials](https://home.treasury.gov/) demanding copies of the reports but was rebuffed.*
+> *[Senator](https://www.senate.gov/) [Ron Wyden (D-OR)](https://www.wyden.senate.gov/), who has led an investigation into some of Jeffrey Epstein’s financial dealings, introduced a bill to compel the [Treasury Department](https://home.treasury.gov/) to turn over copies of all suspicious activity reports filed by banks for thousands of transactions by Epstein and dozens of his associates or business partners. [Wyden](https://www.wyden.senate.gov/), the [Senate](https://www.senate.gov/) [Finance Committee](https://www.finance.senate.gov/)’s ranking member, previously sent letters to [Treasury officials](https://home.treasury.gov/) demanding copies of the reports but was rebuffed.*
 
 Among the banks whose reports [Wyden](https://www.wyden.senate.gov/) is trying to obtain is [JPMorgan Chase](https://www.jpmorgan.com/), which served as Epstein’s primary banker for many years and has been [accused of helping to enable](https://www.nytimes.com/2025/09/08/magazine/jeffrey-epstein-jp-morgan.html) to enable Epstein’s activities. (The bank has denied any wrongdoing.)
 
@@ -72,7 +72,7 @@ Proponents are expected to reach the benchmark later this month with a Sept. 23 
     - [U.S. Constitution - Article VII / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
@@ -80,7 +80,7 @@ Proponents are expected to reach the benchmark later this month with a Sept. 23 
     - [Congress](https://www.congress.gov/)
         - [S. Rept. 119-39 - National Defense Authorization Act for Fiscal Year 2026 / Congress.gov / Library of Congress](https://www.congress.gov/committee-report/119th-congress/senate-report/39/1)
         - [Senate](https://www.senate.gov/)
-            - [Finance Committee](http://www.finance.senate.gov/)
+            - [Finance Committee](https://www.finance.senate.gov/)
             - [Chuck Schumer (D-NY)](https://www.schumer.senate.gov/)
                 - [Minority Leader](https://bioguide.congress.gov/search/bio/S000148)
             - [Josh Hawley (T-MO)](https://www.hawley.senate.gov/)

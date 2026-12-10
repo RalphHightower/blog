@@ -27,7 +27,7 @@ A private dinner attended by dozens of [administration](https://www.whitehouse.g
 
 The Wednesday evening event was supposed to be one of celebration: It was both the much-anticipated inaugural dinner at [Executive Branch](https://www.executivebranch.com/), the ultra-exclusive Georgetown club created by and for [Trump](https://www.donaldjtrump.com/) world’s uberrich, and a birthday party for MAGA-friendly podcaster Chamath Palihapitiya.
 
-A long table for the 30-some guests was set with top-of-the-line crystal and china. The guest list included [Transportation](https://www.transportation.gov/) [Secretary Sean Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy), [Commerce](https://www.commerce.gov/) [Secretary Howard Lutnick](https://www.commerce.gov/about/leadership/howard-lutnick), [Interior](https://www.doi.gov/) [Secretary Doug Burgum](https://www.doi.gov/secretary-doug-burgum), [Agriculture](https://www.usda.gov/) [Secretary Brooke Rollins](https://www.usda.gov/our-agency/about-usda/our-secretary), [Director of National Intelligence](https://www.odni.gov/) [Tulsi Gabbard](https://www.linkedin.com/in/tulsigabbard/), [SBA](https://www.sba.gov/) [Administrator Kelly Loeffler](https://www.sba.gov/person/kelly-loeffler), [Medicare](https://www.medicare.gov/) and [Medicaid](https://www.medicaid.gov/) [chief Mehmet Oz](https://www.cms.gov/about-cms/who-we-are/leadership/office-administrator-0#biography-0), plus venture capitalist David Sacks, Palihapitiya’s partner on the “All In” podcast.
+A long table for the 30-some guests was set with top-of-the-line crystal and china. The guest list included [Transportation](https://www.transportation.gov/) [Secretary Sean Duffy](https://www.transportation.gov/meet-secretary/us-transportation-secretary-sean-duffy), [Commerce](https://www.commerce.gov/) [Secretary Howard Lutnick](https://www.commerce.gov/about/leadership/howard-lutnick), [Interior](https://www.doi.gov/) [Secretary Doug Burgum](https://www.doi.gov/secretary-doug-burgum), [Agriculture](https://www.usda.gov/) [Secretary Brooke Rollins](https://www.usda.gov/our-agency/about-usda/our-secretary), [Director of National Intelligence](https://www.dni.gov/) [Tulsi Gabbard](https://www.linkedin.com/in/tulsigabbard/), [SBA](https://www.sba.gov/) [Administrator Kelly Loeffler](https://www.sba.gov/person/kelly-loeffler), [Medicare](https://www.medicare.gov/) and [Medicaid](https://www.medicaid.gov/) [chief Mehmet Oz](https://www.cms.gov/about-cms/who-we-are/leadership/office-administrator-0#biography-0), plus venture capitalist David Sacks, Palihapitiya’s partner on the “All In” podcast.
 
 But amid the cocktail-hour din, [Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) lashed out at [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) in an expletive-laden diatribe. The [Treasury](https://home.treasury.gov/) secretary had heard from several people that the [Federal Housing Finance Agency](https://www.fhfa.gov/) director had been badmouthing him to [Trump](https://www.donaldjtrump.com/), a person close to him said. He wasn’t about to engage in chit-chat as if nothing was amiss.
 
@@ -51,7 +51,7 @@ Seeking to deescalate the situation, [Malik](https://www.linkedin.com/in/omeed-m
 
 The confrontation — which one [Trump](https://www.donaldjtrump.com/) insider called “bonkers” and another called “unhinged” — underscores the surprising tensions between top [Trump](https://www.donaldjtrump.com/) officials tasked with working on the nation’s most sensitive economic matters.
 
-[Trump](https://www.donaldjtrump.com/) announced in May that [Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent), [Lutnick](https://www.commerce.gov/about/leadership/howard-lutnick) and [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) would collaborate on a plan to [privatize Fannie Mae and Freddie Mac](https://truthsocial.com/@realDonaldTrump](https://www.donaldjtrump.com/)/posts/114548257487682819), the federal housing finance organs [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) oversees. In recent weeks, [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) has taken the lead on an initiative that could put as [much as 15 percent of Fannie and Freddie](https://www.politico.com/news/2025/08/08/fannie-mae-freddie-mac-public-offerings-trump-00499944) on the public markets.
+[Trump](https://www.donaldjtrump.com/) announced in May that [Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent), [Lutnick](https://www.commerce.gov/about/leadership/howard-lutnick) and [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) would collaborate on a plan to [privatize Fannie Mae and Freddie Mac](https://truthsocial.com/@realDonaldTrump/posts/114548257487682819), the federal housing finance organs [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) oversees. In recent weeks, [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) has taken the lead on an initiative that could put as [much as 15 percent of Fannie and Freddie](https://www.politico.com/news/2025/08/08/fannie-mae-freddie-mac-public-offerings-trump-00499944) on the public markets.
 
 But behind the scenes, the two men have clashed in something of a turf war over the mortgage giants as well as other economic matters, four [Trump](https://www.donaldjtrump.com/) insiders told me. [Bessent](https://home.treasury.gov/about/general-information/officials/scott-bessent) believes, some of the people familiar with their conflict say, that [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte) has inserted himself into matters the secretary views as his jurisdiction. [Pulte](https://www.fhfa.gov/about/leadership/william-j-pulte), they add, has bristled at the threat of being bigfooted.
 
@@ -111,7 +111,7 @@ Filed Under: [Fannie Mae](https://www.fanniemae.com/), [Federal Housing Finance 
     - [U.S. Constitution - Article VII / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
         - [Jerome Powell](https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm)
         - [Lisa Cook](https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm)
@@ -131,11 +131,11 @@ Filed Under: [Fannie Mae](https://www.fanniemae.com/), [Federal Housing Finance 
         - [United States Secret Service](https://www.secretservice.gov/)
         - [Transportation Security Administration (TSA)](https://www.tsa.gov/)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
-    - [Home / U.S. Department of Education (ED)](http://www.ed.gov/)
+    - [Home / U.S. Department of Education (ED)](https://www.ed.gov/)
     - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/)
     - [Department of Transportation (DOT)](https://www.transportation.gov/) 
     - [Department of Interior (DOI)](https://www.doi.gov/) 
-    - [Director of National Intelligence](https://www.odni.gov/) 
+    - [Director of National Intelligence](https://www.dni.gov/) 
     - [Small Business Administration (SBA)](https://www.sba.gov/)
     - [Department of Commerce (DOC)](https://www.commerce.gov/)
         - [Bureau of Economic Analysis (BEA)](https://www.bea.gov)

@@ -21,7 +21,7 @@ Lately, on a nearly daily basis, [Democratic leaders in Congress](https://www.ms
 
 On a nearly daily basis, [Republicans](https://www.gop.com/) ignore those appeals and move forward with a partisan plan intended to keep the government’s lights on. That trend continued Tuesday afternoon, when [House](https://www.house.gov/) [GOP](https://www.gop.com/) leaders [unveiled a stopgap spending bill](https://www.nbcnews.com/politics/congress/house-republicans-release-bill-government-funded-shutdown-rcna231699) (called a continuing resolution, or “CR”) that would prevent a shutdown and push the next deadline to Nov. 21. [Republicans](https://www.gop.com/) realize that [Democrats](https://www.democrats.org/) expect to see a solution that addresses health care policy, but the majority disregarded the minority party’s demands.
 
-“The [House](https://www.house.gov/) [Republican](https://www.gop.com/)-only spending bill fails to meet the needs of the American people and does nothing to stop the looming healthcare crisis,” [Senate](https://www.senate.gov/) [Minority Leader](https://bioguide.congress.gov/search/bio/S000148) [Chuck Schumer (D-NY)](https://www.schumer.senate.gov/) and [House](https://www.house.gov/) [Minority Leader](http://democraticleader.house.gov/) [Hakeem Jeffries (D-NY8)](https://jeffries.house.gov/) said in a joint statement. The [New York](https://www.ny.gov/) [Democrats](https://www.democrats.org/) added, “At a time when families are already being squeezed by higher costs, [Republicans](https://www.gop.com/) refuse to stop Americans from facing double-digit hikes in their health insurance premiums.”
+“The [House](https://www.house.gov/) [Republican](https://www.gop.com/)-only spending bill fails to meet the needs of the American people and does nothing to stop the looming healthcare crisis,” [Senate](https://www.senate.gov/) [Minority Leader](https://bioguide.congress.gov/search/bio/S000148) [Chuck Schumer (D-NY)](https://www.schumer.senate.gov/) and [House](https://www.house.gov/) [Minority Leader](https://democraticleader.house.gov/) [Hakeem Jeffries (D-NY8)](https://jeffries.house.gov/) said in a joint statement. The [New York](https://www.ny.gov/) [Democrats](https://www.democrats.org/) added, “At a time when families are already being squeezed by higher costs, [Republicans](https://www.gop.com/) refuse to stop Americans from facing double-digit hikes in their health insurance premiums.”
 
 [GOP](https://www.gop.com/) leaders’ apparent indifference to [Democrat](https://www.democrats.org/)ic concerns didn't come out of nowhere: It reflects [Donald Trump](https://www.donaldjtrump.com/)’s directive to his party. Though it didn’t generate a lot of coverage, [Politico reported](https://www.politico.com/news/2025/09/12/donald-trump-shutdown-democrats-00560031) late last week:
 
@@ -75,7 +75,7 @@ Which of these scenarios will play out? The answer will unfold over the next 14 
     - [U.S. Constitution - Article VII / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
@@ -88,7 +88,7 @@ Which of these scenarios will play out? The answer will unfold over the next 14 
                 - [Minority Leader](https://bioguide.congress.gov/search/bio/S000148)
     - [House of Representatives](https://www.house.gov/)
     - [Hakeem Jeffries (D-NY8)](https://jeffries.house.gov/)
-        - [House Minority Leader](http://democraticleader.house.gov/)
+        - [House Minority Leader](https://democraticleader.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump autocracy

@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [media, organizations, political parties, Democrat Party, Trumpian Party, universities, companies, foreign governments, state local governments, federal government, Constitution of the United States, U.S. Constitution - Article I / Library of Congress, U.S. Constitution - Article II / Library of Congress, U.S. Constitution - Article III / Library of Congress, U.S. Constitution - Article IV / Library of Congress, U.S. Constitution - Article V / Library of Congress, U.S. Constitution - Article VI / Library of Congress, U.S. Constitution - Article VII / Library of Congress, Supreme Court of the United States (SCOTUS), US Courts, Federal Reserve, Federal Reserve Board - Federal Reserve Act, U.S. Department of the Treasury, Department of Justice (DOJ), Federal Bureau of Investigation (FBI), Congress, S. Rept. 119-39 - National Defense Authorization Act for Fiscal Year 2026 / Congress.gov / Library of Congress, Senate, Finance Committee, Chuck Schumer (D-NY), Minority Leader, Josh Hawley (T-MO), Rand Paul (T-KY), Ron Wyden (D-OR), House of Representatives, Thomas Massie (T-KY4), Ro Khanna (D-CA17), James Walkinshaw (D-VA17), Raúl Grijalva (D-AZ7) – Deceased, Oversight Committee, President of the United States (POTUS), White House (WH), Trump autocracy, Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, JD Vance, Vice President JD Vance, Pam Bondi, Office of the Deputy Attorney General / Office of the Deputy Attorney General, Todd Blanche / LinkedIn, Kash Patel, Deputy Director Dan Bongino — FBI, tariffs, politics, stupidity, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal associates, criminal businesses, criminal partners, human trafficking, sex trafficking, pedophile, Jeffrey Epstein, Ghislaine Maxwell]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, Trump Crime Family, Donald Trump]
+categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
 date: 2025-09-12 20:20
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -55,7 +55,7 @@ Allison Detzel is an editor/producer for [MSNBC](https://www.msnbc.com/) Digital
     - [U.S. Constitution - Article VII / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
@@ -63,7 +63,7 @@ Allison Detzel is an editor/producer for [MSNBC](https://www.msnbc.com/) Digital
     - [Congress](https://www.congress.gov/)
         - [S. Rept. 119-39 - National Defense Authorization Act for Fiscal Year 2026 / Congress.gov / Library of Congress](https://www.congress.gov/committee-report/119th-congress/senate-report/39/1)
         - [Senate](https://www.senate.gov/)
-            - [Finance Committee](http://www.finance.senate.gov/)
+            - [Finance Committee](https://www.finance.senate.gov/)
             - [Chuck Schumer (D-NY)](https://www.schumer.senate.gov/)
                 - [Minority Leader](https://bioguide.congress.gov/search/bio/S000148)
             - [Josh Hawley (T-MO)](https://www.hawley.senate.gov/)

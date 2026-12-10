@@ -109,7 +109,7 @@ So, [DOGE](https://doge.gov/) mishandled your [Social Security number](https://w
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Office of Personnel Management (OPM)](https://www.opm.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
-        - [U.S. Citizenship and Immigration Services (USCIS)](http://www.uscis.gov/)
+        - [U.S. Citizenship and Immigration Services (USCIS)](https://www.uscis.gov/)
         - [U.S. Customs and Border Protection (CBP)](https://www.cbp.gov/)
         - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
         - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)

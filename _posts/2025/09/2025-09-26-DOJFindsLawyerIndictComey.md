@@ -45,7 +45,7 @@ The filing of felony charges based on five-year-old testimony before [Congress](
 
 [Halligan](https://www.justice.gov/usao-edva)’s announcement said [Comey](https://www.fbi.gov/history/directors/james-b-comey) faces up to five years in prison if convicted of making false statements and obstruction related to his 2020 congressional testimony regarding the [FBI](https://www.fbi.gov/)'s investigations during the 2016 election campaign.
 
-The [Comey](https://www.fbi.gov/history/directors/james-b-comey) case is a prime example of [Trump](https://www.donaldjtrump.com/)'s promise to punish political adversaries. [Trump](https://www.donaldjtrump.com/)’s [DOJ](https://www.justice.gov/) revived the allegation that [Comey](https://www.fbi.gov/history/directors/james-b-comey) misled [Congress](https://www.congress.gov/), despite it having been reviewed and passed over by a [Trump](https://www.donaldjtrump.com/)-appointed special counsel, John Durham, who brought a skeptical eye to the [FBI](https://www.fbi.gov/)’s investigation of [Russian](http://government.ru/) interference in the [U.S. 2016 election](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf).
+The [Comey](https://www.fbi.gov/history/directors/james-b-comey) case is a prime example of [Trump](https://www.donaldjtrump.com/)'s promise to punish political adversaries. [Trump](https://www.donaldjtrump.com/)’s [DOJ](https://www.justice.gov/) revived the allegation that [Comey](https://www.fbi.gov/history/directors/james-b-comey) misled [Congress](https://www.congress.gov/), despite it having been reviewed and passed over by a [Trump](https://www.donaldjtrump.com/)-appointed special counsel, John Durham, who brought a skeptical eye to the [FBI](https://www.fbi.gov/)’s investigation of [Russian](https://government.ru/) interference in the [U.S. 2016 election](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf).
 
 As the revived [Comey](https://www.fbi.gov/history/directors/james-b-comey) case seemed to stall last week, [Trump](https://www.donaldjtrump.com/) boasted about forcing out Siebert.
 
@@ -104,7 +104,7 @@ Sep 20, 2025, 6:44 PM
         - [Eastern District of Virginia / Eastern District of Virginia](https://www.justice.gov/usao-edva)
         - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
             - [James B. Comey, September 4, 2013 - May 9, 2017 — FBI](https://www.fbi.gov/history/directors/james-b-comey)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Federal Election Commission (FEC)](https://www.fec.gov/)

@@ -7,7 +7,7 @@ date: 2025-09-06 3:17 PM
 #image: 'BASEURL/assets/blog/img/.png'
 #description:
 #permalink:
-title: "Trump’s Pick yo Lead Bureau of Labor Statistics (BLS), E.J. Antoni, Is Like Karoline Leavitt Reading Trump’s Weight Instead of a Nurse. He's Also a J6'er"
+title: "Trump’s Pick to Lead Bureau of Labor Statistics (BLS), E.J. Antoni, Is Like Karoline Leavitt Reading Trump’s Weight Instead of a Nurse. He's Also a J6'er"
 ---
 
 Data is data. It doesn't belong to a political party. [Donnie](https://www.donaldjtrump.com/) hates negative news. After a negative jobs report, he fired the Commissioner of the [Bureau of Labor Statistics](https://www.bls.gov/). He wants to "cook the books" to make him look good. But that will be detrimental to businesses, Wall Street and Main Street. Should they expand? Where should they expand?
@@ -42,7 +42,7 @@ The [White House](https://www.whitehouse.gov/) has made no effort to push back a
 
 Given everything we know about [Antoni](https://www.heritage.org/staff/ej-antoni-phd), there’s little reason to believe that’s true.
 
-The broader question is whether [Senate] [Republicans](https://www.gop.com/) will care. His nomination will have to advance through the [Health, Education, Labor and Pensions (HELP) committee](http://www.help.senate.gov/) — a panel that includes [Republican](https://www.gop.com/) [Sens.](https://www.senate.gov/) [Susan Collins (T-ME)](https://www.collins.senate.gov/) and [Lisa Murkowski (T-AK)](https://www.murkowski.senate.gov/) — and it’s a safe bet they’ll take note of an online item in which [Antoni](https://www.heritage.org/staff/ej-antoni-phd) appears to have written, after [Sen.](https://www.senate.gov/) John McCain’s death, “I like a senator who doesn’t die.”
+The broader question is whether [Senate] [Republicans](https://www.gop.com/) will care. His nomination will have to advance through the [Health, Education, Labor and Pensions (HELP) committee](https://www.help.senate.gov/) — a panel that includes [Republican](https://www.gop.com/) [Sens.](https://www.senate.gov/) [Susan Collins (T-ME)](https://www.collins.senate.gov/) and [Lisa Murkowski (T-AK)](https://www.murkowski.senate.gov/) — and it’s a safe bet they’ll take note of an online item in which [Antoni](https://www.heritage.org/staff/ej-antoni-phd) appears to have written, after [Sen.](https://www.senate.gov/) John McCain’s death, “I like a senator who doesn’t die.”
 
 Unless the [White House](https://www.whitehouse.gov/) has reason to believe [Antoni](https://www.heritage.org/staff/ej-antoni-phd)’s nomination is doomed and not worth fighting for, he will receive a confirmation hearing, which has not yet been scheduled. Watch this space.
 
@@ -95,7 +95,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
     - [U.S. Constitution - Article VII / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-7/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [US Department of Agriculture (USDA)](https://www.usda.gov/)
         - [Supplemental Nutrition Assistance Program (SNAP) / Food and Nutrition Service](https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program)
@@ -113,7 +113,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
         - [United States Secret Service](https://www.secretservice.gov/)
         - [Transportation Security Administration (TSA)](https://www.tsa.gov/)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
-    - [Home / U.S. Department of Education (ED)](http://www.ed.gov/)
+    - [Home / U.S. Department of Education (ED)](https://www.ed.gov/)
     - [Department of Commerce (DOC)](https://www.commerce.gov/)
         - [Bureau of Economic Analysis (BEA)](https://www.bea.gov)
         - [Bureau of Industry and Security (BIS)](https://www.bis.doc.gov)
@@ -152,7 +152,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
         - [Senate](https://www.senate.gov/)
             - [Patty Murray (D-WA)](https://www.murray.senate.gov/)
             - [Susan Collins (T-ME)](https://www.collins.senate.gov/)
-            - [Lisa Murkowski (T-AK)](https://www.murkowski.senate.gov/)            - [Health, Education, Labor, and Pensions](http://www.help.senate.gov/)
+            - [Lisa Murkowski (T-AK)](https://www.murkowski.senate.gov/)            - [Health, Education, Labor, and Pensions](https://www.help.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)

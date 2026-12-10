@@ -35,7 +35,7 @@ Plenty of studies indicate that noncitizen voting is [so vanishingly](https://ww
 
 [Justin Levitt](https://www.lls.edu/faculty/justinlevitt/), a former [Justice Department](https://www.justice.gov/) official who’s an election law expert at [Loyola Marymount University](https://www.lmu.edu/)’s [law school](https://www.lls.edu/), likens [DOJ](https://www.justice.gov/)’s efforts to [Trump](https://www.donaldjtrump.com/) deploying the [National Guard](https://www.nationalguard.mil/) to handle domestic law enforcement. He told the [Times](https://www.nytimes.com/), “It’s wading in, without authorization and against the law, with an overly heavy federal hand to take over a function that states are actually doing just fine.” He described the reported effort as “wildly illegal” and “deeply troubling” and said “nobody asked for this.”
 
-In what appears to be a related effort to ostensibly identify noncitizen voting, [NPR reports](https://www.npr.org/2025/09/10/nx-s1-5477367/save-election-citizenship-data-trump) that election officials have checked the citizenship status and other information of more than 33 million voters through the [U.S. Citizenship and Immigration Services](http://www.uscis.gov/)’s [Systematic Alien Verification for Entitlements (SAVE)](https://www.uscis.gov/save) Program.
+In what appears to be a related effort to ostensibly identify noncitizen voting, [NPR reports](https://www.npr.org/2025/09/10/nx-s1-5477367/save-election-citizenship-data-trump) that election officials have checked the citizenship status and other information of more than 33 million voters through the [U.S. Citizenship and Immigration Services](https://www.uscis.gov/)’s [Systematic Alien Verification for Entitlements (SAVE)](https://www.uscis.gov/save) Program.
 
 [Sean Morales-Doyle](https://www.brennancenter.org/about/leadership/sean-morales-doyle), director of the voting rights and elections program at the [Brennan Center for Justice](https://www.brennancenter.org/) at [NYU](https://www.nyu.edu/) [Law](https://www.law.nyu.edu/), expressed concerns about the [SAVE](https://www.uscis.gov/save) searches in an email to [MSNBC](https://www.msnbc.com/):
 
@@ -43,7 +43,7 @@ In what appears to be a related effort to ostensibly identify noncitizen voting,
 
 [Trump](https://www.donaldjtrump.com/), of course, doesn’t hew to the truth when he denies election results. But armed with more information, his efforts to cast doubt on election results or manufacture narratives about massive noncitizen voting could become more sophisticated.
 
-Zeeshan Aleem is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). Previously, he worked at [Vox](https://www.vox.com/), [HuffPost](https://www.huffpost.com/) and [Politico](https://www.politico.com/), and he has also been published in, among other places, [The New York Times](https://www.nytimes.com/), [The Atlantic](https://www.theatlantic.com/), [The Nation](https://www.thenation.com/), and [The Intercept](https://theintercept.com/). You can sign up for his free politics newsletter [here](http://zeeshanaleem.substack.com/subscribe).
+Zeeshan Aleem is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). Previously, he worked at [Vox](https://www.vox.com/), [HuffPost](https://www.huffpost.com/) and [Politico](https://www.politico.com/), and he has also been published in, among other places, [The New York Times](https://www.nytimes.com/), [The Atlantic](https://www.theatlantic.com/), [The Nation](https://www.thenation.com/), and [The Intercept](https://theintercept.com/). You can sign up for his free politics newsletter [here](https://zeeshanaleem.substack.com/subscribe).
 
 ----
 - media
@@ -57,7 +57,7 @@ Zeeshan Aleem is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). 
 - [The Nation](https://www.thenation.com/)
 - [Vox](https://www.vox.com/)
 - [NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR](https://www.npr.org/)
-- [Nineteen Eighty-four / George Orwell](https://web.archive.org/web/20090207061037/http://ebooks.adelaide.edu.au/o/orwell/george/o79n/complete.html)
+- [Nineteen Eighty-four / George Orwell](https://web.archive.org/web/20090207061037/https://ebooks.adelaide.edu.au/o/orwell/george/o79n/complete.html)
 - [1984 Full Movie Original Version - YouTube](https://www.youtube.com/watch?v=jDblb6mos24)
 - organizations
 - [American Immigration Council](https://www.americanimmigrationcouncil.org/)
@@ -87,14 +87,14 @@ Zeeshan Aleem is a writer and editor for [MSNBC Daily](https://www.msnbc.com/). 
     - [Federal Election Commission (FEC)](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
-    - [Federal Reserve](https;//www.federalreserve.gov/)
+    - [Federal Reserve](https://www.federalreserve.gov/)
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
         - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-    - [U.S. Citizenship and Immigration Services](http://www.uscis.gov/)
+    - [U.S. Citizenship and Immigration Services](https://www.uscis.gov/)
         - [Systematic Alien Verification for Entitlements (SAVE)](https://www.uscis.gov/save)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
