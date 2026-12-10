@@ -1,13 +1,13 @@
 ---
 layout: post
-tags: [MSNBC, NBC News, New York Times (NYT), CNN, Jake Tapper, Alex Thompson, Democrat Party, Trumpian Party, Federal Government, Constitution of the United States, Supreme Court of the United States (SCOTUS), US Courts, Central Intelligence Agency (CIA), Department of Defense (DOD), Joint Chiefs of Staff (JCS), U.S. Military Academy West Point, U.S. Air Force, U.S. Army, U.S. Coast Guard (USCG), U.S. Marine Corps, U.S. Navy, National Guard, U.S. Space Command, U.S. Africa Command (AFRICOM), U.S. Central Command (CENTCOM), U.S. Northern Command (USNORTHCOM), Indo-Pacific Command (USINDOPACOM), U.S. Southern Command (SOUTHCOM), U.S. Special Operations Command (USSOCOM), Strategic Command (USSTRATCOM), U.S. European Command (USEUCOM), Congress, Senate, House of Representatives, President of the United States (POTUS), White House (WH), Donald J Trump, President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (47), President Trump (47) Cabinet, President Trump Administration (47), dementia, conspiracy theories, crackpot, cognitive decline, politics]
-categories: [Trump Crime Family]
+tags: [MSNBC,NBC News,New York Times (NYT),CNN,Jake Tapper,Alex Thompson,Democrat Party,Trumpian Party,Federal Government,Constitution of the United States,Supreme Court of the United States (SCOTUS),US Courts,Central Intelligence Agency (CIA),Department of Defense (DOD),Joint Chiefs of Staff (JCS),U.S. Military Academy West Point,U.S. Air Force,U.S. Army,U.S. Coast Guard (USCG),U.S. Marine Corps,U.S. Navy,National Guard,U.S. Space Command,U.S. Africa Command (AFRICOM),U.S. Central Command (CENTCOM),U.S. Northern Command (USNORTHCOM),Indo-Pacific Command (USINDOPACOM),U.S. Southern Command (SOUTHCOM),U.S. Special Operations Command (USSOCOM),Strategic Command (USSTRATCOM),U.S. European Command (USEUCOM),Congress,Senate,House of Representatives,President of the United States (POTUS),White House (WH),Donald J Trump,President of the United States (POTUS),White House (WH),Donald J Trump,President Donald Trump (47),President Trump (47) Cabinet,President Trump Administration (47),dementia,conspiracy theories,crackpot,cognitive decline,politics]
+categories: [Trump Crime Family,President Donald Trump (47),President Trump (47) Cabinet,President Trump Administration (47),dementia,conspiracy theories,crackpot,cognitive decline]
 date: 2025-06-02 8:00 PM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
 #description:
 #permalink:
-title: "Trump Crime Family" Trump Sees Human Clones"
+title: "Trump Crime Family: Trump Sees Human Clones"
 ---
 
 There’s some crazy shit happening in Washington, DC. First, [Elon Musk](https://ir.tesla.com/corporate/elon-musk/) sees zombies. Next, [Jacky Rosen (D-NV)](https://www.rosen.senate.gov/) questions [Marco Rubio](https://www.state.gov/biographies/marco-rubio/) if his body has been snatched.
