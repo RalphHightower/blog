@@ -20,11 +20,11 @@ Seth takes a closer look at [Trump](https://www.donaldjtrump.com/) calling criti
 
 [Late Night with Seth Meyers](https://www.nbc.com/late-night-with-seth-meyers). Stream now on Peacock: https://bit.ly/3erP2gX
 
-Subscribe to Late Night: http://bit.ly/LateNightSeth
+Subscribe to Late Night: https://bit.ly/LateNightSeth
  
 Watch [Late Night with Seth Meyers](https://www.nbc.com/late-night-with-seth-meyers) Weeknights 12:35ET/11:35c on [NBC](https://www.nbc.com/).
  
-Get more Late Night with Seth Meyers: http://www.nbc.com/late-night-with-se...
+Get more Late Night with Seth Meyers: https://www.nbc.com/late-night-with-se...
  
 LATE NIGHT ON SOCIAL
 Follow Late Night on Twitter:   / latenightseth  
@@ -105,9 +105,9 @@ YouTube:    / nbc
             - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
             - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
             - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-            - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+            - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
             - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-            - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+            - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
             - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
             - [U.S. Military Academy, West Point](https://www.westpoint.edu/)
             - [U.S. Air Force](https://www.af.mil/)

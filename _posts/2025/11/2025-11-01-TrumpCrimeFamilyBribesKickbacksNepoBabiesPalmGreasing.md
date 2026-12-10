@@ -48,7 +48,7 @@ At that same event on Monday in [Egypt](https://www.presidency.eg/), [Trump](htt
 That’s not, of course, to be confused with the family boondoggle in [Qatar](https://hukoomi.gov.qa/), where the [Trumps](https://trump.com/) also plan to build [a golf course](https://apnews.com/article/trump-qatar-deal-conflicts-saudi-arabia-emoluments-7379bee2e307d39bd43b534a05ae3207) and [hotel](https://www.trump.com/golf/trump-international-doha).
 
 You may remember that during [Trump](https://www.donaldjtrump.com/)’s first term, he called [Qatar](https://hukoomi.gov.qa/) [a funder of terrorism at a very high level.”](https://www.c-span.org/clip/white-house-event/president-calls-on-qatar-to-stop-supporting-terrorism/4673146)
- However, this time around, on top of closing a deal for a [Trump](https://www.donaldjtrump.com/) luxury development in [Qatar](https://hukoomi.gov.qa/), the country has given the [president](https://www.whitehouse.gov/) a [\$400 million luxury jet](https://www.msnbc.com/all-in/watch/-hand-me-down-how-trump-got-his-jet-from-qatar-239693381917), which he says he plans to re-fit at taxpayer expense for his own use as [president](https://www.whitehouse.gov/), and then keep for his [presidential library](http://www.trumplibrary.gov/home) after he leaves office.
+ However, this time around, on top of closing a deal for a [Trump](https://www.donaldjtrump.com/) luxury development in [Qatar](https://hukoomi.gov.qa/), the country has given the [president](https://www.whitehouse.gov/) a [\$400 million luxury jet](https://www.msnbc.com/all-in/watch/-hand-me-down-how-trump-got-his-jet-from-qatar-239693381917), which he says he plans to re-fit at taxpayer expense for his own use as [president](https://www.whitehouse.gov/), and then keep for his [presidential library](https://www.trumplibrary.gov/home) after he leaves office.
 
 Earlier this month, [Trump](https://www.donaldjtrump.com/) announced that if [Qatar](https://hukoomi.gov.qa/) is attacked, the United States will [respond as if we have been attacked](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-offers-qatar-gave-fancy-plane-nato-security-guarantee-rcna235175). He has basically given them fake [NATO](https://www.nato.int/) membership on his own say-so. And on Friday, [Defense](https://www.defense.gov/) [Secretary Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) announced that the United States would host a [Qatari air force facility](https://www.msnbc.com/rachel-maddow-show/maddowblog/pete-hegseths-odd-comments-qatar-air-force-base-spark-swift-backlash-rcna237275) at the [Mountain Home Airbase (MUO)](https://www.mountainhome.af.mil/) in Idaho.
 
@@ -190,8 +190,8 @@ Allison Detzel contributed.
                 - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
                 - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
 - [The Trump Declaration for Enduring Peace and Prosperity – The White House](https://www.whitehouse.gov/presidential-actions/2025/10/the-trump-declaration-for-enduring-peace-and-prosperity/). Presidential Memoranda. October 13 2025
-- [Donald J. Trump Presidential Library](http://www.trumplibrary.gov/home)
-- [Trump Library Foundation](http://www.trumplibrary.gov/)
+- [Donald J. Trump Presidential Library](https://www.trumplibrary.gov/home)
+- [Trump Library Foundation](https://www.trumplibrary.gov/)
 {% if tags contains "weaponization" or categories contains "weaponization" %}
   {% include TrumpWeaponization.html %}
 {% endif %}

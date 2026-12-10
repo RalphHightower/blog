@@ -18,7 +18,7 @@ title: "Jim Jordan (T-OH4) Tries To Find Conspiracies In the 2020 Election Inter
 Nov. 5, 2025, 2:51 PM EST
 By [Ja'han Jones](https://www.ms.now/author/jahan-jones)
 
-[Republicans](https://www.gop.com/)’ probe into bogus allegations of anti-conservative “spying” during the [Biden administration](https://bidenwhitehouse.archives.gov/) advanced Tuesday as [House Judiciary](https://judiciary.house.gov/) [Chair](http://judiciary.house.gov/the-committee/the-chairman) [Rep.](https://www.house.gov/) [Jim Jordan (T-OH4)](https://jordan.house.gov/), is demanding answers from phone companies [Verizon](https://www.verizon.com/) and [AT&T](https://www.att.com/).
+[Republicans](https://www.gop.com/)’ probe into bogus allegations of anti-conservative “spying” during the [Biden administration](https://bidenwhitehouse.archives.gov/) advanced Tuesday as [House Judiciary](https://judiciary.house.gov/) [Chair](https://judiciary.house.gov/the-committee/the-chairman) [Rep.](https://www.house.gov/) [Jim Jordan (T-OH4)](https://jordan.house.gov/), is demanding answers from phone companies [Verizon](https://www.verizon.com/) and [AT&T](https://www.att.com/).
 
 The allegations center on [former special counsel Jack Smith](https://www.justice.gov/archives/sco-smith)’s investigation of [Donald Trump](https://www.donaldjtrump.com/) and his allies’ attempt to unlawfully overturn his [2020 election loss](https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf). Specifically, the claims concern [Smith](https://www.justice.gov/archives/sco-smith)’s choice to subpoena some [Republicans](https://www.gop.com/)’ phone toll records — data that crucially does not include the actual substance of any conversations. My colleague [Steve Benen](https://www.ms.now/author/steve-benen) [wrote an excellent explainer](https://www.ms.now/rachel-maddow-show/maddowblog/january-6-fbi-republican-conspiracy-theory-rcna236367) last month about how the claims have already unraveled, both because there’s no evidence [Smith](https://www.justice.gov/archives/sco-smith) or his team did snoop on those conversations and because the idea of [Republican](https://www.gop.com/) lawmakers’ communications coming up in an investigation into a [Republican](https://www.gop.com/) [president](https://www.whitehouse.gov/)’s attempts to overturn his election loss is hardly a stretch in the first place. [Smith](https://www.justice.gov/archives/sco-smith) has [denied allegations of spying](https://www.nytimes.com/2025/10/21/us/politics/jack-smith-phone-records-republicans.html) and seems [quite eager to testify](https://www.ms.now/rachel-maddow-show/maddowblog/republicans-seek-jack-smiths-testimony-former-special-counsel-plenty-s-rcna237737) about all of this in a public hearing.
 
@@ -104,7 +104,7 @@ Ja’han Jones is an MS NOW opinion blogger. He previously wrote The ReidOut Blo
             - [Jim Jordan (T-OH4)](https://jordan.house.gov/)
 [House Judiciary](https://judiciary.house.gov/)
                 - [House Judiciary Committee](https://judiciary.house.gov/)
-                    - [The Chairman / House Judiciary Committee Republicans](http://judiciary.house.gov/the-committee/the-chairman)
+                    - [The Chairman / House Judiciary Committee Republicans](https://judiciary.house.gov/the-committee/the-chairman)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump autocracy

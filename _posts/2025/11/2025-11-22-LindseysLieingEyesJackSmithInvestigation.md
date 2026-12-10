@@ -295,8 +295,8 @@ The team behind “Day of Rage” will release scenes and other reporting that w
 
 Sign up for our Visual Investigations newsletter: https://nyti.ms/3xhj7dE
 
-Subscribe: http://bit.ly/U8Ys7n
-More from The New York Times Video:  http://nytimes.com/video
+Subscribe: https://bit.ly/U8Ys7n
+More from The New York Times Video:  https://nytimes.com/video
 
 Whether it's reporting on conflicts abroad and political divisions at home, or covering the latest style trends and scientific developments, New York Times video journalists provide a revealing and unforgettable view of the world. It's all the news that's fit to watch.
 

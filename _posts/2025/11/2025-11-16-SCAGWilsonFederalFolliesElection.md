@@ -76,7 +76,7 @@ You can read the letter [here](https://gcc02.safelinks.protection.outlook.com/?u
 - [Louisiana.gov - The official website of Louisiana](https://www.louisiana.gov/)
     - [Louisiana Office of the Attorney General](https://ag.louisiana.gov/)
         - [Liz Murrell – Louisiana Office of the Attorney General](https://ag.louisiana.gov/About)
-- [Home / Nebraska.gov](http://designegov.nebraska.gov/)
+- [Home / Nebraska.gov](https://designegov.nebraska.gov/)
     - [Welcome / Nebraska Attorney General Mike Hilgers](https://ago.nebraska.gov/)
         - [Mike Hilgers – About / Nebraska Attorney General Mike Hilgers](https://ago.nebraska.gov/about)
 - [Ohio.gov / Official Website of the State of Ohio / Ohio.gov](https://ohio.gov/)

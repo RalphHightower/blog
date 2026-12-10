@@ -13,7 +13,7 @@ title: "Merriam-Webster WOTD (Word Of The Day): Perdition"
 
 <div id="daysRemaining"></div>
 
-## [Merriam-Webster's Word of the Day for Nov 25 is "perdition":](http://www.merriam-webster.com/word-of-the-day/2025/11/25/)
+## [Merriam-Webster's Word of the Day for Nov 25 is "perdition":](https://www.merriam-webster.com/word-of-the-day/2025/11/25/)
 
 ### What It Means
 
@@ -23,7 +23,7 @@ Perdition refers to hell, or to the state of being in hell forever as punishment
 
 // It’s this kind of selfishness that leads down the road to perdition.
 
-[See the entry >](http://www.merriam-webster.com/dictionary/perdition)
+[See the entry >](https://www.merriam-webster.com/dictionary/perdition)
 
 ### Examples
 
@@ -36,13 +36,13 @@ Perdition is a word that gives a darn, and then some. It was borrowed into Engli
 
 ----
 - media
-- [Merriam-Webster's Word of the Day for Nov 25 is "perdition":](http://www.merriam-webster.com/word-of-the-day/2025/11/25/)
+- [Merriam-Webster's Word of the Day for Nov 25 is "perdition":](https://www.merriam-webster.com/word-of-the-day/2025/11/25/)
 - [AC/DC doesn't miss a beat in super-charged, hard rock celebration at Soldier Field](https://chicago.suntimes.com/music/2025/05/25/acdc-soldier-field-review-chicago-music). May 25, 2025. By Jeff Elbel
 - political parties
 - [Democrat Party](https://www.democrats.org/)
 - [Trumpian Party](https://www.gop.com/)
 - companies
-- [Merriam-Webster](http://www.merriam-webster.com/)
+- [Merriam-Webster](https://www.merriam-webster.com/)
 - foreign governments
 - state, local governments 
 - Trump autocracy
@@ -97,7 +97,7 @@ function updateCounters() {
     const daysRemaining = getDaysDiff(now, endDate);
 
     setElementText('daysRemaining', "It's going to be a long " + (daysRemaining >= 0 ? daysRemaining + " days through perdition until Donnie's term ends." : "Hallelujah! Trump is no longer president!"));
-    //setElementText('daysRemaining', "It's going to be a long " + (daysRemaining >= 0 ? daysRemaining + " days through <a href=\"http://www.merriam-webster.com/dictionary/perdition\">perdition</a> until <a href=\"https://www.donaldjtrump.com/\">Donnie's</a> term ends." : "Hallelujah! Trump is no longer president!"));
+    //setElementText('daysRemaining', "It's going to be a long " + (daysRemaining >= 0 ? daysRemaining + " days through <a href=\"https://www.merriam-webster.com/dictionary/perdition\">perdition</a> until <a href=\"https://www.donaldjtrump.com/\">Donnie's</a> term ends." : "Hallelujah! Trump is no longer president!"));
     }
 
 updateCounters();
