@@ -1,7 +1,7 @@
 ---
 layout: post
-tags: [media, MSNBC, Clarissa-Jan Lim, Reuters, organizations, universities, political parties, Democrat Party, Trumpian Party, foreign countries, federal government, Constitution of the United States, Supreme Court of the United States (SCOTUS), Federal Bureau of Investigation (FBI), James Comey, Congress, Senate, House of Representatives, House Judiciary Committee Republicans /, Jamie Raskin (D-MD8), President of the United States (POTUS), White House (WH), Donald J Trump, President Donald Trump (45), President Donald Trump (47), President Trump (47) Administration, President Trump (47) Cabinet, Pam Bondi, Kash Patel, Deputy Director Dan Bongino — FBI, grift, self-dealing, corruption, con, crime, cryptocurrency, criminal businesses, Liars Club, criminal associates, , human trafficking, sex trafficking]
-categories: [Jeffrey Epstein, Ghislaine Maxwell, human trafficking, sex trafficking, pedophile, Trump Crime Family, Donald Trump, Department of Justice (DOJ), Pam Bondi, Todd Blanche, Federal Bureau of Investigation (FBI), Kash Patel, Dan Bongino]
+tags: [media,MSNBC,Clarissa-Jan Lim,Reuters,organizations,universities,political parties,Democrat Party,Trumpian Party,foreign countries,federal government,Constitution of the United States,Supreme Court of the United States (SCOTUS),Federal Bureau of Investigation (FBI),James Comey,Congress,Senate,House of Representatives,House Judiciary Committee Republicans /,Jamie Raskin (D-MD8),President of the United States (POTUS),White House (WH),Donald J Trump,President Donald Trump (45),President Donald Trump (47),President Trump (47) Administration,President Trump (47) Cabinet,Pam Bondi,Kash Patel,Deputy Director Dan Bongino — FBI,grift,self-dealing,corruption,con,crime,cryptocurrency,criminal businesses,Liars Club,criminal associates,human trafficking,sex trafficking]
+categories: [Jeffrey Epstein,Ghislaine Maxwell,human trafficking,sex trafficking,pedophile,Trump Crime Family,Donald Trump,Department of Justice (DOJ),Pam Bondi,Todd Blanche,Federal Bureau of Investigation (FBI),Kash Patel,Dan Bongino]
 date: 2025-02-28 10:24 AM
 excerpt: ''
 #image: 'BASEURL/assets/blog/img/.png'
@@ -72,6 +72,6 @@ Clarissa-Jan Lim is a breaking/trending news blogger for [MSNBC](https://www.msn
 - cryptocurrency 
 - criminal associates
 - criminal businesses
-    - [Liars Club](https://truthsocial.com/)
+- [Liars Club](https://truthsocial.com/)
 - human trafficking 
 - sex trafficking 
