@@ -102,7 +102,7 @@ Additional reporting by Juliana Kaplan.
 |---|---|
 | [Federal Aviation Administration](https://www.faa.gov/) | The Federal Aviation Administration (FAA) works to ensure that air travel is safe. |
 | [National Oceanic and Atmospheric Administration](https://www.noaa.gov/) | The National Oceanic and Atmospheric Administration (NOAA) works to understand and predict changes in climate, weather, oceans, and coasts. Their work supports severe weather preparedness, and international shipping. |
-| [National Weather Service](http://www.nws.noaa.gov/) | The National Weather Service provides weather, water, and climate forecasts and data. |
+| [National Weather Service](https://www.nws.noaa.gov/) | The National Weather Service provides weather, water, and climate forecasts and data. |
 
 - [Project 2025](https://www.project2025.org/)
 - [Heritage Foundation](https://www.heritage.org/)

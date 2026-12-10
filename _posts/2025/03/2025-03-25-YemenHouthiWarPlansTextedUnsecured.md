@@ -203,11 +203,11 @@ March 24, 2025, 12:06 PM ET
 
 | Federal Agencies In Article | Purpose |
 |---|---|
-| [Bureau of Consular Affairs](http://travel.state.gov/) | The [Bureau of Consular Affairs](http://travel.state.gov/) provides passport services to U.S. citizens, issues Visas to enter the U.S., manages the Diversity Visa Lottery, and provides services to U.S. citizens abroad. |
+| [Bureau of Consular Affairs](https://travel.state.gov/) | The [Bureau of Consular Affairs](https://travel.state.gov/) provides passport services to U.S. citizens, issues Visas to enter the U.S., manages the Diversity Visa Lottery, and provides services to U.S. citizens abroad. |
 | [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/) | The [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/) integrates the intelligence gathering and analysis functions performed across the intelligence community to provide intelligence to decision makers. |
 | [U.S. Central Command (CENTCOM)](https://www.centcom.mil/) | The [U.S. Central Command (CENTCOM)](https://www.centcom.mil/) is responsible for defending and promoting U.S. interests in 20 nations in the Middle East, Central and South Asia, and the strategic waterways that surround them. |
 | [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/) | The [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/) enforces federal law, and investigates a variety of criminal activity including terrorism, cybercrime, white collar crimes, public corruption, civil rights violations, and other major crimes. In an emergency dial 911! |
-| [National Security Agency (NSA)](http://www.nsa.gov/)| The [National Security Agency (NSA)](http://www.nsa.gov/) provides the military forces needed to deter war, and to protect the security of the United States. |
+| [National Security Agency (NSA)](https://www.nsa.gov/)| The [National Security Agency (NSA)](https://www.nsa.gov/) provides the military forces needed to deter war, and to protect the security of the United States. |
 | [National Security Council(NSC)](https://www.whitehouse.gov/nsc/) | The [National Security Council(NSC)](https://www.whitehouse.gov/nsc/) advises the President on national security and foreign policy. |
 | [Department of the Treasury](https://home.treasury.gov/) | The [Department of the Treasury](https://home.treasury.gov/) manages federal finances by collecting taxes and paying bills and by managing currency, government accounts and public debt. The Department of the Treasury also enforces finance and tax laws. |
 
@@ -254,11 +254,11 @@ March 24, 2025, 12:06 PM ET
 - [Yemen – Ministry of Foreign Affairs and Expatriates – Official Web Site](https://www.mofa-ye.org/)
 - [Official list of embassies from the U.S. Department of State](https://www.usembassy.gov/)
 - [State - Travel](https://travel.state.gov/content/travel.html)
-- [Bureau of Consular Affairs](http://travel.state.gov/)
+- [Bureau of Consular Affairs](https://travel.state.gov/)
 - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
-- [National Security Agency (NSA)](http://www.nsa.gov/)
+- [National Security Agency (NSA)](https://www.nsa.gov/)
 - [National Security Council (NSC)](https://www.whitehouse.gov/nsc/)
 - [Department of Defense (DOD)](https://www.defense.gov/)
 - [National Counter Terrorism Center](https://www.dni.gov/index.php/nctc-home)
@@ -267,7 +267,7 @@ March 24, 2025, 12:06 PM ET
 - [Scott Bessent / U.S. Department of the Treasury](https://home.treasury.gov/about/general-information/officials/scott-bessent)
 - [State Department](https://www.state.gov/)
 - [Marco Rubio - United States Department of State](https://www.state.gov/biographies/marco-rubio/)
-- [National Security Agency (NSA)](http://www.nsa.gov/)
+- [National Security Agency (NSA)](https://www.nsa.gov/)
 - [National Security Council(NSC)](https://www.whitehouse.gov/nsc/)
 - [Congress](https://www.congress.gov/)
 - [Senate](https://www.senate.gov/)

@@ -30,7 +30,7 @@ Story by Andrew Freedman. March 1, 2025.
 
 - A [bulletin from NWS headquarters](https://x.com/AhmadBajjeyWx/status/1895252640839409997) announced that staffing shortages would prevent the twice-daily weather balloon launches from Kotzebue, Alaska. These provide information on upper air conditions to fine-tune computer models that help predict the weather across the U.S.
 - The [NOAA Great Lakes Environmental Research Laboratory](https://www.glerl.noaa.gov/) announced [announced its public communications](https://x.com/NOAA_GLERL/status/1895231058364482011) would be on "indefinite hiatus" due to staffing shortages.
-**Among the deepest of [NOAA's](https;//www.noaa.gov/) cuts** was to the [Office of Space Commerce](https://www.noaa.gov/programs/office-of-space-commerce). It licenses commercial satellites and issues warnings to satellites to prevent them from getting too close to one another in orbit, among other national security-related tasks.
+**Among the deepest of [NOAA's](https://www.noaa.gov/) cuts** was to the [Office of Space Commerce](https://www.noaa.gov/programs/office-of-space-commerce). It licenses commercial satellites and issues warnings to satellites to prevent them from getting too close to one another in orbit, among other national security-related tasks.
 Multiple layoffs hit the [NWS' Environmental Modeling Center](https://www.emc.ncep.noaa.gov/emc.php), which is responsible for keeping the agency's computer models operating.
 **Zoom in**: The cuts hit workers at NOAA headquarters; [NOAA's satellites division](https://www.noaa.gov/satellites); the [Geophysical Fluid Dynamics Laboratory (GFDL)](https://www.gfdl.noaa.gov/) in Princeton, N.J.; and divisions on the oceans side of the agency.
 [GFDL](https://www.gfdl.noaa.gov/) and the research office at [NOAA](https://www.noaa.gov/) both do cutting-edge climate science work, including developing computer models to project global warming.
@@ -54,16 +54,16 @@ Multiple layoffs hit the [NWS' Environmental Modeling Center](https://www.emc.nc
 
 - [Sen. Maria Cantwell (D-WA)](https://www.cantwell.senate.gov/) said the move threatens safety and the economy.
 - "This action is a direct hit to our economy, because [NOAA's](https://www.doge.gov/4) specialized workforce provides products and services that support more than a third of the nation's [GDP](https://www.bea.gov/data/gdp/gross-domestic-product)," she said in a statement.
-- [Cantwell](https://www.cantwell.senate.gov/) is ranking member of the [Senate Commerce Committee](http://commerce.senate.gov/public/) that oversees [NOAA](https://www.noaa.gov/).
+- [Cantwell](https://www.cantwell.senate.gov/) is ranking member of the [Senate Commerce Committee](https://commerce.senate.gov/public/) that oversees [NOAA](https://www.noaa.gov/).
 
-**Zoom out**: The layoffs of probationary employees that began Thursday hit soon after cuts at the behest of [Elon Musk's](https://ir.tesla.com/corporate/elon-musk) [Department of Government Efficiency](https;//www.doge.gov/) occurred at other climate and environment agencies.
+**Zoom out**: The layoffs of probationary employees that began Thursday hit soon after cuts at the behest of [Elon Musk's](https://ir.tesla.com/corporate/elon-musk) [Department of Government Efficiency](https://www.doge.gov/) occurred at other climate and environment agencies.
 
 - The layoffs have mainly hit employees with less than two years of service.
 - Others who were promoted recently or transferred agencies can also be considered to be on probationary status.
 
 **The agency had used funding** from the infrastructure law and [Biden](https://bidenwhitehouse.archives.gov/) climate law to bolster its headcount and add more computing power.
 
-**What we're watching**: How the cuts — and potentially deeper staff reductions to come — affect the accuracy and timeliness of [NOAA's](http://www.noaa.gov/) extreme weather warnings as well as its climate products.
+**What we're watching**: How the cuts — and potentially deeper staff reductions to come — affect the accuracy and timeliness of [NOAA's](https://www.noaa.gov/) extreme weather warnings as well as its climate products.
 
 - [Axios](https://www.acios.com/)
 - [University of California Los Angeles (UCLA)](https://www.ucla.edu/)
@@ -93,7 +93,7 @@ Multiple layoffs hit the [NWS' Environmental Modeling Center](https://www.emc.nc
 - [Office of Space Commerce / National Oceanic and Atmospheric Administration](https://www.noaa.gov/programs/office-of-space-commerce)
 - [Satellites / National Oceanic and Atmospheric Administration](https://www.noaa.gov/satellites)
 - [Senate](https://www.senate.gov/)
-- [Senate Committee on Commerce, Science and Transportation](http://commerce.senate.gov/public/)
+- [Senate Committee on Commerce, Science and Transportation](https://commerce.senate.gov/public/)
 - [U.S. Senator Maria Cantwell (D-DA)](https://www.cantwell.senate.gov/)
 - [Gross Domestic Product / U.S. Bureau of Economic Analysis (BEA)](https://www.bea.gov/data/gdp/gross-domestic-product)
 - [President Donald J. Trump](https://www.whitehouse.gov/administration/donald-j-trump/)

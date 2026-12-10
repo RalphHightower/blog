@@ -31,8 +31,8 @@ February 1, 2025
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/z3rIlAITjXk?si=a1xDgleC1xVWPBt7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Mar 6, 2025  [#CNN](http://www.cnn.com/) #News
-[Canadian](https://www.canada.ca/) [Foreign Minister](https://www.international.gc.ca/global-affairs-affaires-mondiales/home-accueil.aspx) [Mélanie Joly](https://www.international.gc.ca/global-affairs-affaires-mondiales/home-accueil.aspx) talks to [CNN's](http://www.cnn.com/) Christiane Amanpour about [Trump's](https://www.whitehouse.gov/administration/donald-j-trump/) ideas on trade, military cooperation, annexation and more. [#CNN](http://www.cnn.com/) #News
+Mar 6, 2025  [#CNN](https://www.cnn.com/) #News
+[Canadian](https://www.canada.ca/) [Foreign Minister](https://www.international.gc.ca/global-affairs-affaires-mondiales/home-accueil.aspx) [Mélanie Joly](https://www.international.gc.ca/global-affairs-affaires-mondiales/home-accueil.aspx) talks to [CNN's](https://www.cnn.com/) Christiane Amanpour about [Trump's](https://www.whitehouse.gov/administration/donald-j-trump/) ideas on trade, military cooperation, annexation and more. [#CNN](https://www.cnn.com/) #News
 - [Canada](https://www.canada.ca/) 
     - energy
         - oil/gas
@@ -47,16 +47,16 @@ Mar 6, 2025  [#CNN](http://www.cnn.com/) #News
 - [U.S. Department of Commerce](https://www.commerce.gov/)
 - [Foreign Agricultural Service](https://www.fas.usda.gov/)
 - [U.S. International Trade Commission](https://www.usitc.gov/)
-- [Court of International Trade](http://www.cit.uscourts.gov/)
-- [U.S. Trade Representative](http://www.ustr.gov/)
-- [Small Business Administration](http://www.sba.gov/)
+- [Court of International Trade](https://www.cit.uscourts.gov/)
+- [U.S. Trade Representative](https://www.ustr.gov/)
+- [Small Business Administration](https://www.sba.gov/)
 - [International Trade Administration](https://www.trade.gov/)
 - [North Atlantic Treaty Organization (NATO)](https://www.nato.int/)
 - [European Union (EU)](https://commission.europa.eu/)
 - [Volodymyr Zelenskyy](https://www.president.gov.ua/)
-- [Ukraine (UA)](https://www.gov.ua/)
-- [Vladimir Putin](http://kremlin.ru/)
-- [Russia](http://government.ru/)
+- [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
+- [Vladimir Putin](https://kremlin.ru/)
+- [Russia](https://government.ru/)
 - [United Nations](https://www.un.org/)
 - [United States of America (US)](https://www.usa.gov/)
 - [White House (WH)](https://www.whitehouse.gov/)
