@@ -34,7 +34,7 @@ It’s important not to overstate matters, and those expecting an imminent annou
 
 That said, [Murkowski](https://www.murkowski.senate.gov/) also[also told Semafor](https://www.semafor.com/article/06/23/2025/murkowski-opens-up-about-caucusing-with-democrats-and-her-private-call-with-trump) that she’s “considered” leaving the [GOP](https://www.gop.com/), adding, “Do I feel that within my [Republican](https://www.gop.com/) conference, I always feel like I’m right here in my political home? No.”
 
-For those who keep an eye on [Capitol Hill](https://www.congress.gov/), comments like these were provocative but not surprising. Just in recent months, [Murkowski](https://www.murkowski.senate.gov/) [opposed](https://www.nbcnews.com/politics/donald-trump/live-blog/trump-davos-hannity-interview-jan-6-pardons-live-updates-rcna188606/rcrd70356?canonicalCard=true) [Defense](https://www.defense.gov/) [Secretary Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)’s nomination, [condemned Trump’s Jan. 6 pardons](https://www.nbcnews.com/politics/donald-trump/live-blog/trump-administration-executive-orders-presidential-agenda-live-updates-rcna188605/rcrd70211?canonicalCard=true) and [criticized](https://www.politico.com/news/2025/03/01/trump-zelenskyy-meeting-lisa-murkowski-00206874) the [White House](https://www.whitehouse.gov/)’s willingness to abandon [Ukraine](https://www.gov.ua/).
+For those who keep an eye on [Capitol Hill](https://www.congress.gov/), comments like these were provocative but not surprising. Just in recent months, [Murkowski](https://www.murkowski.senate.gov/) [opposed](https://www.nbcnews.com/politics/donald-trump/live-blog/trump-davos-hannity-interview-jan-6-pardons-live-updates-rcna188606/rcrd70356?canonicalCard=true) [Defense](https://www.defense.gov/) [Secretary Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)’s nomination, [condemned Trump’s Jan. 6 pardons](https://www.nbcnews.com/politics/donald-trump/live-blog/trump-administration-executive-orders-presidential-agenda-live-updates-rcna188605/rcrd70211?canonicalCard=true) and [criticized](https://www.politico.com/news/2025/03/01/trump-zelenskyy-meeting-lisa-murkowski-00206874) the [White House](https://www.whitehouse.gov/)’s willingness to abandon [Ukraine](https://www.kmu.gov.ua/).
 
 Just as notably, in April, [the senator told](https://www.adn.com/politics/2025/04/14/we-are-all-afraid-speaking-to-alaska-nonprofit-leaders-murkowski-gets-candid-on-upheaval-in-federal-government/) a room full of [Alaska](https://www.alaska.gov/) nonprofit leaders, “We are all afraid. It’s quite a statement. But we are in a time and a place where I certainly have not been here before.” At the same event, she described some of the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/)’s recent moves as “unlawful” and “against the law.” She similarly expressed concern about the degree to which [USAID](https://www.usaid.gov/) had “just been obliterated,” described proposed [GOP](https://www.gop.com/) cuts to [Medicaid](https://www.medicaid.gov/) as “devastating” and efforts to politicize the federal judiciary have brought the country to “a very dangerous place.”
 
@@ -60,7 +60,7 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
     - [Politics, Policy, Political News - POLITICO](https://www.politico.com/)
     - [Anchorage Daily News: Alaska News, Politics, Outdoors, Science and Events - Anchorage Daily News](https://www.adn.com/)
 - foreign governments 
-    - [Ukraine](https://www.gov.ua/)
+    - [Головна / Кабінет Міністрів України (UA)](https://www.kmu.gov.ua/)
         - [Volodymyr Zelenskyy](https://www.president.gov.ua/)
 - state, local goverments 
     - [State of Alaska](https://www.alaska.gov/)
@@ -89,11 +89,11 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)

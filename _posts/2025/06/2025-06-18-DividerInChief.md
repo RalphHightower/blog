@@ -20,7 +20,7 @@ title: "Is Trump: ‘Healer-In-Chief’? No! ‘Uniter-In-Chief’? No! ‘Divid
 June 17, 2025, 9:33 AM EDT / Updated June 17, 2025, 9:35 AM EDT
 By [Steve Benen](https://www.msnbc.com/author/steve-benen-ncpn433601)
 
-In the wake of Saturday’s shootings in [Minnesota](https://mn.gov/), [Gov. Tim Walz](https://mn.gov/governor/about-gov/timwalz/) has heard from current American leaders (Vice President [JD Vance](https://www.nbcnews.com/politics/white-house/trump-says-wont-call-gov-tim-walz-minnesota-shootings-mess-rcna213432)), former American leaders ([Joe Biden](https://www.axios.com/2025/06/15/trump-walz-minnesota-shooting-lawmakers-call)) and even a foreign leader ([Ontario](http://www.ontario.ca/page/government-ontario) [Premier](http://www.ontario.ca/page/premier) [Doug Ford](https://www.cp24.com/news/2025/06/16/premier-doug-ford-says-all-of-ontario-is-thinking-of-minnesota-following-shooting-of-two-state-lawmakers/)).
+In the wake of Saturday’s shootings in [Minnesota](https://mn.gov/), [Gov. Tim Walz](https://mn.gov/governor/about-gov/timwalz/) has heard from current American leaders (Vice President [JD Vance](https://www.nbcnews.com/politics/white-house/trump-says-wont-call-gov-tim-walz-minnesota-shootings-mess-rcna213432)), former American leaders ([Joe Biden](https://www.axios.com/2025/06/15/trump-walz-minnesota-shooting-lawmakers-call)) and even a foreign leader ([Ontario](https://www.ontario.ca/page/government-ontario) [Premier](https://www.ontario.ca/page/premier) [Doug Ford](https://www.cp24.com/news/2025/06/16/premier-doug-ford-says-all-of-ontario-is-thinking-of-minnesota-following-shooting-of-two-state-lawmakers/)).
 
 The [Democratic governor](https://mn.gov/governor/) has not, however, heard from his own country’s [incumbent president](https://www.donaldjtrump.com/).
 
@@ -62,8 +62,8 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [NBC New](https://www.nbcnews.com/,)
 - [New York Times (NYT)](https://www.nytimes.com/)
 - [Axios](https://www.axios.com/)
-- [Government of Ontario / ontario.ca](http://www.ontario.ca/page/government-ontario)
-- [Doug Ford, Premier of Ontario / ontario.ca](http://www.ontario.ca/page/premier)
+- [Government of Ontario / ontario.ca](https://www.ontario.ca/page/government-ontario)
+- [Doug Ford, Premier of Ontario / ontario.ca](https://www.ontario.ca/page/premier)
 - state, local governments
 - [California (CA)](https://www.ca.gov/)
 - [Minnesota State Government (MN)](https://www.mn.gov/)
@@ -96,11 +96,11 @@ Steve Benen is a producer for "[The Rachel Maddow Show](https://www.msnbc.com/ra
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Congressional Budget Office (CBO)](https://www.cbo.gov/)

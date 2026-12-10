@@ -54,9 +54,9 @@ The [Republican](https://www.gop.com/) [megabill](https://www.congress.gov/bill/
 
 If the bill passes in its current form, that will be [Trump](https://www.donaldjtrump.com/)'s legacy. And it will be the legacy of every [Republican](https://www.gop.com/) who votes for it.
 
-Subscribe to the [Project 47 newsletter](http://msnbc.com/project47) to receive weekly updates on and expert insight into the key issues and figures defining [Trump](https://www.donaldjtrump.com/)’s second term.
+Subscribe to the [Project 47 newsletter](https://msnbc.com/project47) to receive weekly updates on and expert insight into the key issues and figures defining [Trump](https://www.donaldjtrump.com/)’s second term.
 
-Ryan Teague Beckwith is a newsletter editor for [MSNBC](https://www.msnbc.com/). He has previously worked for such outlets as [Time](https://www.time.com/) magazine and Bloomberg News. He teaches journalism at [Georgetown University](https://www.georgetown.edu/)'s School of Continuing Studies and is the creator of Your First Byline.
+Ryan Teague Beckwith is a newsletter editor for [MSNBC](https://www.msnbc.com/). He has previously worked for such outlets as [Time](https://www.time.com/) magazine and Bloomberg News. He teaches journalism at [Georgetown University](https://www.georgetown.edu/)'s School of Continuing Studies and is the creator of [Your First Byline](https://yourfirstbyline.substack.com/).
 
 - [MSNBC](https://www.msnbc.com/)
 - [Public Broadcast System](https://www.pbs.org/)

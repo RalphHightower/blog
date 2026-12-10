@@ -34,7 +34,7 @@ As for the [attorney general](https://www.justice.gov/)’s suggestion that [ICE
 
 Revisiting our [earlier coverage](https://www.msnbc.com/rachel-maddow-show/maddowblog/ice-pushes-dubious-claim-justify-agents-covering-faces-masks-rcna214071), every day, in communities nationwide, police officers do their jobs with a high degree of transparency: The public can see the officers’ faces, badge numbers, rank and, in most instances, even their last names featured on uniforms. Though many cops are forced to deal with threats and violence, there isn’t a police department in the [United States](https://www.usa.gov/) that allows officers to wear masks or hide their identities while they carry out day-to-day duties.
 
-Indeed, that’s the American norm across agencies, departments and jurisdictions. State troopers don’t wear masks. Neither do [FBI agents](https://www.fbi.gov/). [U.S. marshals](http://www.usdoj.gov/marshals/) don’t wear masks; sheriffs don’t wear masks; prosecutors don’t wear masks; and [Secret Service agents](https://www.secretservice.gov/) don’t wear masks.
+Indeed, that’s the American norm across agencies, departments and jurisdictions. State troopers don’t wear masks. Neither do [FBI agents](https://www.fbi.gov/). [U.S. marshals](https://www.usdoj.gov/marshals/) don’t wear masks; sheriffs don’t wear masks; prosecutors don’t wear masks; and [Secret Service agents](https://www.secretservice.gov/) don’t wear masks.
 
 But [Immigration and Customs Enforcement](https://www.ice.gov/) appears to be operating under different standards. Indeed, it’s become rather common in recent months to see [ICE agents](https://www.ice.gov/), acting at the [president](https://www.whitehouse.gov/)'s behest, snatching people off American streets while hiding their identities.
 
@@ -61,7 +61,7 @@ But [Immigration and Customs Enforcement](https://www.ice.gov/) appears to be op
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
     - [US Courts](https://www.uscourts.gov/)
     - [Department of Justice (DOJ)](https://www.justice.gov/)
-        - [Marshals Service (USMS)](http://www.usdoj.gov/marshals/)
+        - [Marshals Service (USMS)](https://www.usdoj.gov/marshals/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [U.S. Immigration and Customs Enforcement (ICE)](https://www.ice.gov/)
     - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/)
@@ -87,11 +87,11 @@ But [Immigration and Customs Enforcement](https://www.ice.gov/) appears to be op
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
@@ -169,7 +169,7 @@ But [Immigration and Customs Enforcement](https://www.ice.gov/) appears to be op
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
             - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

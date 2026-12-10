@@ -13,7 +13,7 @@ title: "Trump 2.0 Cabinet Is Comprised of “The Three Stooges”"
 
 ## [America struck Iran's nuclear facilities — and Trump is surrounded by incompetent advisers](https://www.msnbc.com/opinion/msnbc-opinion/trump-iran-israel-war-hegseth-gabbard-loomer-bannon-rcna214170)
 
-*Try to imagine [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) and [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) as [Cabinet](https://www.whitehouse.gov/administration/) members advising the president through something like the Cuban Missile Crisis.*
+*Try to imagine [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) and [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence) as [Cabinet](https://www.whitehouse.gov/administration/) members advising the president through something like the Cuban Missile Crisis.*
 
 June 22, 2025, 6:00 AM EDT
 
@@ -23,11 +23,11 @@ During [Donald Trump](https://www.whitehouse.gov/)’s first run for [president]
 
 We’re almost certainly at an inflection point in world history now that [the United States has directly struck three Iranian nuclear facilities](https://www.msnbc.com/opinion/msnbc-opinion/us-attacked-3-iranian-nuclear-sites-trump-says-truth-social-rcna213400) — officially joining [Israel](https://www.gov.il/)’s war, not merely supporting it, and potentially sparking a wider regional conflict. [Trump](https://www.whitehouse.gov/) — whose ["America First"](https://www.whitehouse.gov/presidential-actions/2025/01/america-first-trade-policy/) supporters have long praised him for "not getting America into any new wars" — has now unilaterally [struck a sovereign nation without congressional approval](https://www.msnbc.com/top-stories/latest/us-bombs-iran-nuclear-sites-trump-rcna214311). And though a small number of [congresspeople](https://www.congress.gov/) are demanding the [president](https://www.whitehouse.gov/) seek the advice and consent of [Congress](https://www.congress.gov/), without a major, shocking reset of [Republican](https://www.gop.com/,) priorities, [Trump](https://www.donaldjtrump.com/) may continue making war on his own terms.
 
-> *Those responsible for leading [U.S. military](https://www.jcs.mil/) and [intelligence services](https://www.odni.gov/) are, respectively, a former [Faux News](https://www.foxnews.com/) co-host and a sympathizer of [Vladimir Putin](http://kremlin.ru/) and Bashar al-Assad.*
+> *Those responsible for leading [U.S. military](https://www.jcs.mil/) and [intelligence services](https://www.dni.gov/) are, respectively, a former [Faux News](https://www.foxnews.com/) co-host and a sympathizer of [Vladimir Putin](http://kremlin.ru/) and Bashar al-Assad.*
 
 Just as disquieting is the fact that this [president](https://www.whitehouse.gov/) — unstable, impulsive, immune to facts, incapable of admitting to a mistake or conceding a failure and currently running a lawless administration trampling on the rights of both Americans and immigrants — is being advised by incompetent, unqualified television personalities and admitted bigots. This is all happening just as the administration has gutted anti-terror programs and intelligence agencies in the name of fighting the “Deep State,” even as it has simultaneously tasked [masked, badgeless secret police](https://www.msnbc.com/opinion/msnbc-opinion/ice-masks-california-secret-police-bill-rcna213483) to brutally arrest both citizens and noncitizens with impunity.
 
-Those responsible for leading [U.S. military](https://www.jcs.mil/) and [intelligence services](https://www.odni.gov/) are, respectively, a former [Faux News](https://www.foxnews.com/) co-host and a sympathizer of [Vladimir Putin](http://kremlin.ru/) and Bashar al-Assad. Try to imagine [Pete Hegseth](https://www.msnbc.com/rachel-maddow-show/maddowblog/not-serious-person-pete-hegseth-hedges-congress-honoring-court-rulings-rcna213797), [whose department is reportedly in shambles](https://nymag.com/intelligencer/article/defense-secretary-pete-hegseth-pentagon-leaks-signalgate-trump.html), and [Tulsi Gabbard](https://www.msnbc.com/rachel-maddow-show/maddowblog/tulsi-gabbard-video-nuclear-war-bomb-shelters-rcna212317) as Cabinet members advising the [president](https://www.whitehouse.gov/) through something like the Cuban Missile Crisis. Worse, imagine such a world on the brink of nuclear war and some of the top thought leaders influencing [Trump](https://www.whitehouse.gov/)’s foreign policy are split between the self-described “[proud Islamophobe](https://www.msnbc.com/top-stories/latest/trump-laura-loomer-9-11-conspiracy-theories-rcna171134)” [Laura Loomer](https://loomered.com/) and the [ultranationalist MAGA ideologue Steve Bannon](https://www.msnbc.com/opinion/msnbc-opinion/steve-bannon-nazi-salute-cpac-rcna193167).
+Those responsible for leading [U.S. military](https://www.jcs.mil/) and [intelligence services](https://www.dni.gov/) are, respectively, a former [Faux News](https://www.foxnews.com/) co-host and a sympathizer of [Vladimir Putin](http://kremlin.ru/) and Bashar al-Assad. Try to imagine [Pete Hegseth](https://www.msnbc.com/rachel-maddow-show/maddowblog/not-serious-person-pete-hegseth-hedges-congress-honoring-court-rulings-rcna213797), [whose department is reportedly in shambles](https://nymag.com/intelligencer/article/defense-secretary-pete-hegseth-pentagon-leaks-signalgate-trump.html), and [Tulsi Gabbard](https://www.msnbc.com/rachel-maddow-show/maddowblog/tulsi-gabbard-video-nuclear-war-bomb-shelters-rcna212317) as Cabinet members advising the [president](https://www.whitehouse.gov/) through something like the Cuban Missile Crisis. Worse, imagine such a world on the brink of nuclear war and some of the top thought leaders influencing [Trump](https://www.whitehouse.gov/)’s foreign policy are split between the self-described “[proud Islamophobe](https://www.msnbc.com/top-stories/latest/trump-laura-loomer-9-11-conspiracy-theories-rcna171134)” [Laura Loomer](https://loomered.com/) and the [ultranationalist MAGA ideologue Steve Bannon](https://www.msnbc.com/opinion/msnbc-opinion/steve-bannon-nazi-salute-cpac-rcna193167).
 
 Whether you grew up anywhere between the Cold War or the War on Terror, the idea of a hot war with [Iran](https://irangov.ir/) was always understood to be existentially risky. But it’s at these moments when expert opinion and rational analysis of data and intelligence are required. We don’t appear to have anything approximating that in the [Trump](https://www.whitehouse.gov/) [administration](https://www.whitehouse.gov/administration/).
 
@@ -83,11 +83,11 @@ Anthony L. Fisher is a senior editor and writer for MSNBC Daily. He was previous
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
         - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
@@ -161,9 +161,7 @@ Anthony L. Fisher is a senior editor and writer for MSNBC Daily. He was previous
     - [President Trump Administration (47)](https://www.whitehouse.gov/administration/)
         - [Report to the President on the America First Trade Policy Executive Summary](https://www.whitehouse.gov/fact-sheets/2025/04/report-to-the-president-on-the-america-first-trade-policy-executive-summary/). Fact Sheets April 3, 2025
         - [America First Trade Policy](https://www.whitehouse.gov/presidential-actions/2025/01/america-first-trade-policy/). Presidential Actions 
-        - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
-    - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-    - [Tulsi Gabbard – Director of National Intelligence (ODNI)](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+    - [Tulsi Gabbard – Director of National Intelligence (ODNI)](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
     - [Tulsi Gabbard / LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
     - [Laura Loomer](https://loomered.com/)
 - grift

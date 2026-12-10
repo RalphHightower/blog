@@ -27,7 +27,7 @@ On Tuesday, the [Justice Department](https://www.justice.gov/) filed a federal l
 
 > *The May 28 order expressly addresses the “recent influx” of habeas petitions concerning people subject to deportation, an influx triggered by the administration’s aggressive immigration policies.*
 
-[May 28 order](https://www.mdd.uscourts.gov/sites/mdd/files/Amended%202025-01.pdf) expressly addresses the “recent influx” of habeas petitions concerning people subject to deportation, an influx triggered by the administration’s [aggressive immigration policies](https://www.msnbc.com/opinion/msnbc-opinion/trump-ice-deportations-criminal-conviction-data-rcna214847). [DHS](https://www.dhs.gov/) is trying to move quickly to deport people whom it has identified as illegal aliens; in response, many detainees are filing lawsuits to block those deportations. [DHS](https://www.dhs.gov/) is proceeding with deportation before courts can hear the cases, and judges are scrambling to manage what the May 28 order describes as “hurried and frustrated hearings” in which “clear and concrete information about the location and status of the [detainees] is elusive.” To ensure that detainees are afforded due process — the [U.S. Constitution](https://constitution.congress.gov/) guarantees due process to all “persons” in the [United States](https://www.usa.gov/), not just “citizens” — the May 28 order prohibits the government from deporting a prisoner for two days after a habeas petition is filed, giving the presiding judge time to review the case.
+[May 28 order](https://www.mdd.uscourts.gov/sites/mdd/files/Amended%202025-01.pdf) expressly addresses the “recent influx” of habeas petitions concerning people subject to deportation, an influx triggered by the administration’s [aggressive immigration policies](https://www.msnbc.com/opinion/msnbc-opinion/trump-ice-deportations-criminal-conviction-data-rcna214847). [DHS](https://www.dhs.gov/) is trying to move quickly to deport people whom it has identified as illegal aliens; in response, many detainees are filing lawsuits to block those deportations. [DHS](https://www.dhs.gov/) is proceeding with deportation before courts can hear the cases, and judges are scrambling to manage what the May 28 order describes as “hurried and frustrated hearings” in which “clear and concrete information about the location and status of the [detainees] is elusive.” To ensure that detainees are afforded due process — the [U.S. Constitution](https://constitution.congress.gov/constitution/) guarantees due process to all “persons” in the [United States](https://www.usa.gov/), not just “citizens” — the May 28 order prohibits the government from deporting a prisoner for two days after a habeas petition is filed, giving the presiding judge time to review the case.
 
 The [District of Maryland](https://www.mdd.uscourts.gov/) order is not unprecedented. Several appellate courts have similar standing orders. For example, the [4th U.S. Circuit Court of Appeals](https://www.ca4.uscourts.gov/), whose jurisdiction includes the [District of Maryland](https://www.mdd.uscourts.gov/), issued an order in 2019 that automatically grants a 14-day pause in deportation cases when requested, allowing time for judicial review.
 
@@ -35,17 +35,17 @@ The [administration](https://www.whitehouse.gov/administration/)’s lawsuit rai
 
 But here, the [administration](https://www.whitehouse.gov/administration/) has taken the extraordinary step, apparently for the first time in our nation’s history, of pre-emptively suing all the judges responsible for implementing a ruling it claims is unlawful.
 
-This lawsuit is not about immigration policy. It is a frontal assault on judicial authority, raising separation of powers principles that predate the ratification of the [U.S. Constitution](https://constitution.congress.gov/).
+This lawsuit is not about immigration policy. It is a frontal assault on judicial authority, raising separation of powers principles that predate the ratification of the [U.S. Constitution](https://constitution.congress.gov/constitution/).
 
-King James I, who ruled England from 1603 to 1625, believed that kings, as the makers of the law, were not bound by the laws they made. The Founding Fathers rejected that notion. They deliberately designed the [judiciary](https://www.uscourts.gov/) as a third, co-equal branch of government empowered to determine the [constitutionality](https://constitution.congress.gov/) of actions taken by the executive and legislative branches. As Alexander Hamilton wrote in Federalist No. 78: “The complete independence of the [courts of justice](https://www.uscourts.gov/) is peculiarly essential ... whose duty it must be to declare all acts contrary to the manifest tenor of the Constitution void. Without this, all the reservations of particular rights or privileges would amount to nothing.”
+King James I, who ruled England from 1603 to 1625, believed that kings, as the makers of the law, were not bound by the laws they made. The Founding Fathers rejected that notion. They deliberately designed the [judiciary](https://www.uscourts.gov/) as a third, co-equal branch of government empowered to determine the [constitutionality](https://constitution.congress.gov/constitution/) of actions taken by the executive and legislative branches. As Alexander Hamilton wrote in Federalist No. 78: “The complete independence of the [courts of justice](https://www.uscourts.gov/) is peculiarly essential ... whose duty it must be to declare all acts contrary to the manifest tenor of the Constitution void. Without this, all the reservations of particular rights or privileges would amount to nothing.”
 
 This is not the first clash between the [executive](https://www.whitehouse.gov/) and [judicial branches](https://www.uscourts.gov/). From the landmark Marbury v. Madison case in 1803, which confirmed the courts’ inherent power to strike down unconstitutional laws, to FDR’s court-packing plan to the Watergate showdown over Nixon’s tapes, the [judiciary](https://www.uscourts.gov/) has played a critical role in maintaining the constitutional balance. In each of those conflicts, the [executive](https://www.whitehouse.gov/) vigorously defended its policies, as the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) has done. But the dispute was always about the constitutionality of the action, not the authority of the courts to rule on it. This lawsuit crosses that line, directly challenging judicial legitimacy.
 
-> *The lawsuit complains that [courts](https://www.uscourts.gov/) are using their authority to “interfere with the prerogatives of the [Executive Branch](https://www.whitehouse.gov/).” But that is exactly what [courts](https://www.uscourts.gov/) are supposed to do when [executive actions](https://www.whitehouse.gov/) violate the [Constitution](https://constitution.congress.gov/).*
+> *The lawsuit complains that [courts](https://www.uscourts.gov/) are using their authority to “interfere with the prerogatives of the [Executive Branch](https://www.whitehouse.gov/).” But that is exactly what [courts](https://www.uscourts.gov/) are supposed to do when [executive actions](https://www.whitehouse.gov/) violate the [Constitution](https://constitution.congress.gov/constitution/).*
 
-The lawsuit complains that [courts](https://www.uscourts.gov/) are using their authority to “interfere with the prerogatives of the [Executive Branch](https://www.whitehouse.gov/).” But that is exactly what courts are supposed to do when executive actions violate the [Constitution](https://constitution.congress.gov/). Portraying the judiciary as a mere obstacle to executive power reflects a fundamental misunderstanding of our system of government. Predictably, the suit argues that the court order is “undermining the democratic process” by “diminish[ing] the votes of citizens who elected” the [president](https://www.whitehouse.gov/). While it is true that [presidents](https://www.whitehouse.gov/) are elected and [federal judges](https://www.uscourts.gov/) are not, [judges](https://www.uscourts.gov/) are appointed by an [elected president](https://www.whitehouse.gov/) and confirmed by an [elected Senate](https://www.senate.gov/) to insulate them from political pressure and empower them to defend constitutional principles even in the face of political backlash. That insulation is not a flaw in our system to be exploited; it is one of our government’s greatest strengths.
+The lawsuit complains that [courts](https://www.uscourts.gov/) are using their authority to “interfere with the prerogatives of the [Executive Branch](https://www.whitehouse.gov/).” But that is exactly what courts are supposed to do when executive actions violate the [Constitution](https://constitution.congress.gov/constitution/). Portraying the judiciary as a mere obstacle to executive power reflects a fundamental misunderstanding of our system of government. Predictably, the suit argues that the court order is “undermining the democratic process” by “diminish[ing] the votes of citizens who elected” the [president](https://www.whitehouse.gov/). While it is true that [presidents](https://www.whitehouse.gov/) are elected and [federal judges](https://www.uscourts.gov/) are not, [judges](https://www.uscourts.gov/) are appointed by an [elected president](https://www.whitehouse.gov/) and confirmed by an [elected Senate](https://www.senate.gov/) to insulate them from political pressure and empower them to defend constitutional principles even in the face of political backlash. That insulation is not a flaw in our system to be exploited; it is one of our government’s greatest strengths.
 
-[President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) has never hidden his admiration for autocrats. But this suit goes beyond [denigrating judges](https://www.msnbc.com/rachel-maddow-show/maddowblog/judges-reportedly-eye-new-security-measures-trumps-rhetorical-attacks-rcna209252), musing about being [a dictator for a day](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-says-wouldnt-dictator-day-one-rcna128288) or praising the idea of [being president for life](https://www.nbcnews.com/politics/donald-trump/trump-third-term-white-house-methods-rcna198752). It is a step toward making the [president](https://www.whitehouse.gov/) legally infallible — putting him above the law — and granting him unchecked power to violate the [Constitution](https://constitution.congress.gov/) under the guise of enforcing immigration policy, protecting public safety or preserving national security.
+[President](https://www.whitehouse.gov/) [Donald Trump](https://www.donaldjtrump.com/) has never hidden his admiration for autocrats. But this suit goes beyond [denigrating judges](https://www.msnbc.com/rachel-maddow-show/maddowblog/judges-reportedly-eye-new-security-measures-trumps-rhetorical-attacks-rcna209252), musing about being [a dictator for a day](https://www.msnbc.com/rachel-maddow-show/maddowblog/trump-says-wouldnt-dictator-day-one-rcna128288) or praising the idea of [being president for life](https://www.nbcnews.com/politics/donald-trump/trump-third-term-white-house-methods-rcna198752). It is a step toward making the [president](https://www.whitehouse.gov/) legally infallible — putting him above the law — and granting him unchecked power to violate the [Constitution](https://constitution.congress.gov/constitution/) under the guise of enforcing immigration policy, protecting public safety or preserving national security.
 
 If successful, this theory would fracture the system of checks and balances and trigger a full-blown constitutional crisis. This attempted power grab should alarm anyone who values our constitutional framework. But somewhere, King James I presumably is smiling. 
 
@@ -56,7 +56,7 @@ Andrew Warren is senior counsel at State Democracy Defenders Fund. He previously
 - organizations 
     - [Home / Democracy Defenders Fund](https://www.democracydefendersfund.org/)
 - Federal Government 
-    - [Constitution of the United States](https://constitution.congress.gov/)
+    - [Constitution of the United States](https://constitution.congress.gov/constitution/)
         - [U.S. Constitution - Article II / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-2/)
         - [U.S. Constitution - Article III / Resources / Constitution Annotated / Congress.gov / Library of Congress](https://constitution.congress.gov/constitution/article-3/)
         - [First Amendment](https://constitution.congress.gov/constitution/amendment-1/)
@@ -84,7 +84,7 @@ Andrew Warren is senior counsel at State Democracy Defenders Fund. He previously
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [U.S. Agency for Global Media (USAGM)](https://www.usagm.gov/)
         - [Voice of America (VOA)](https://www.insidevoa.com/)
-        - [Radio Free Europe/Radio Liberty (RFE/RL)](http://www.rferl.org/)
+        - [Radio Free Europe/Radio Liberty (RFE/RL)](https://www.rferl.org/)
         - [VOA - Voice of America English News](https://www.voanews.com/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
@@ -104,20 +104,20 @@ Andrew Warren is senior counsel at State Democracy Defenders Fund. He previously
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
         - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
-        - [National Science Foundation (NSF)](http://www.nsf.gov/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
+        - [National Science Foundation (NSF)](https://www.nsf.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [General Services Administration (GSA)](https://www.gsa.gov/)
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [House Budget Committee ](https://budget.house.gov/)
         - [Madeleine Dean (D-PA4)](https://dean.house.gov/)
@@ -194,7 +194,7 @@ Andrew Warren is senior counsel at State Democracy Defenders Fund. He previously
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)

@@ -18,9 +18,9 @@ title: "Charlie’s Angels Parody: Donnies’s Angels"
 May 9, 2025  #charliesangels #aiparody #ComedySeries
 Watch the first episode here!:    • Charlie's Angels: MIND CONTROL (Episode 1)  
 
-Starring [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), [Kristi Noem](https://www.dhs.gov/person/kristi-noem), [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general), and [Donald Trump](https://www.donaldjtrump.com/) (as Charlie)
+Starring [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), [Kristi Noem](https://www.dhs.gov/person/kristi-noem), [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general), and [Donald Trump](https://www.donaldjtrump.com/) (as Charlie)
 
-Get ready for "Charlie's Angels" like you've never seen them before! This hilarious YouTube parody series from Free Voice Media reimagines the iconic trio with a twist. Meet Jill Monroe (Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)), Kelly Garrett ([Kristi Noem](https://www.dhs.gov/person/kristi-noem)), and Sabrina Duncan ([Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)) as they embark on side-splitting adventures. Don't miss the first two episodes, dropping May 14th and May 19th!
+Get ready for "Charlie's Angels" like you've never seen them before! This hilarious YouTube parody series from Free Voice Media reimagines the iconic trio with a twist. Meet Jill Monroe (Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)), Kelly Garrett ([Kristi Noem](https://www.dhs.gov/person/kristi-noem)), and Sabrina Duncan ([Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)) as they embark on side-splitting adventures. Don't miss the first two episodes, dropping May 14th and May 19th!
 
 If you liked this video, check out some of our other videos and subscribe to the channel! 
 A great way way to support the channel so we can make these videos is to buy some merch! We have some cool items that just launched, check it out in the shopping tab of our home page or here:
@@ -32,9 +32,9 @@ A great way way to support the channel so we can make these videos is to buy som
 May 15, 2025  #charliesangels #aiparody #ComedySeries
 Charlie's Angels Episode 1 - MIND CONTROL
 
-Starring: [Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), [Kristi Noem](https://www.dhs.gov/person/kristi-noem), [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general), [Donald Trump](https://www.donaldjtrump.com/), and Stephen Colbert!
+Starring: [Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence), [Kristi Noem](https://www.dhs.gov/person/kristi-noem), [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general), [Donald Trump](https://www.donaldjtrump.com/), and Stephen Colbert!
 
-Get ready for "Charlie's Angels" like you've never seen them before! This hilarious YouTube parody series from Free Voice Media reimagines the iconic trio with a twist. Meet Jill Monroe ([Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)), Kelly Garrett ([Kristi Noem](https://www.dhs.gov/person/kristi-noem)), and Sabrina Duncan ([Tulsi Gabbard](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)) as they embark on side-splitting adventures. In this episode they battle the Billionaire Media Mogul (played by Stephen Colbert) who is trying to control the minds of women using emotion to get them to spend all their money and do what the media tells them to do.
+Get ready for "Charlie's Angels" like you've never seen them before! This hilarious YouTube parody series from Free Voice Media reimagines the iconic trio with a twist. Meet Jill Monroe ([Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)), Kelly Garrett ([Kristi Noem](https://www.dhs.gov/person/kristi-noem)), and Sabrina Duncan ([Tulsi Gabbard](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)) as they embark on side-splitting adventures. In this episode they battle the Billionaire Media Mogul (played by Stephen Colbert) who is trying to control the minds of women using emotion to get them to spend all their money and do what the media tells them to do.
 
 If you liked this video, check out some of our other videos and subscribe to the channel! 
 A great way way to support the channel so we can make these videos is to buy some merch! 
@@ -65,11 +65,11 @@ A great way way to support the channel so we can make these videos is to buy som
 - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
 - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
 - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-- [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+- [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
 - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-- [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+- [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
 - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
-- [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+- [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
 - [Congress](https://www.congress.gov/)
 - [Congressional Budget Office (CBO)](https://www.cbo.gov/)
@@ -83,7 +83,7 @@ A great way way to support the channel so we can make these videos is to buy som
 - [President Donald Trump (45)](https://trumpwhitehouse.archives.gov/)
 - [President Donald Trump (47)](https://www.whitehouse.gov/administration/donald-j-trump/)
 - [President Trump Administration (47)](https://www.whitehouse.gov/administration/)
-- [Tulsi Gabbard – Director of National Intelligence (ODNI)](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+- [Tulsi Gabbard – Director of National Intelligence (ODNI)](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
 - [Tulsi Gabbard / LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
 - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Kristi Noem / Homeland Security](https://www.dhs.gov/person/kristi-noem)

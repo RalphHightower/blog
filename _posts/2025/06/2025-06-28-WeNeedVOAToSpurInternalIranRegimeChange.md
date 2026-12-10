@@ -35,7 +35,7 @@ But by then the damage was done. [Tehran](https://irangov.ir/)’s state media h
 
 Wednesday, for the first time in four years, a source told me, the [VOA Persian team](https://www.insidevoa.com/) didn’t broadcast [Trump](https://www.donaldjtrump.com/)’s [NATO](https://www.nato.int/) speech live. That’s a glaring sign of just how badly [Trump](https://www.donaldjtrump.com/) and Lake have deteriorated the operation.
 
-During my 20 years inside [USAGM](https://www.usagm.gov/) newsrooms — most notably at [Radio Free Europe/Radio Liberty (RFE/RL](http://www.rferl.org/), [VOA](https://www.insidevoa.com/)’s sister agency — I worked alongside the fearless journalists of its Persian-language service, [Radio Farda,](https://www.rferl.org/a/radio-farda-iran-news/33453682.html) who pushed back against the [Iranian regime](https://irangov.ir/)’s censorship day in and day out.
+During my 20 years inside [USAGM](https://www.usagm.gov/) newsrooms — most notably at [Radio Free Europe/Radio Liberty (RFE/RL](https://www.rferl.org/), [VOA](https://www.insidevoa.com/)’s sister agency — I worked alongside the fearless journalists of its Persian-language service, [Radio Farda,](https://www.rferl.org/a/radio-farda-iran-news/33453682.html) who pushed back against the [Iranian regime](https://irangov.ir/)’s censorship day in and day out.
 
 During the 2009 post-election protests — widely known as the Green Wave or Persian Spring — [Radio Farda](https://www.bushcenter.org/freedom-collection/nima-rashedan-effect-of-free-radio) amplified the voices of a nation in defiance by reporting on hunger strikers, protesters marching straight into gunfire, students standing their ground against armed forces and families demanding justice for their murdered loved ones.
 
@@ -59,7 +59,7 @@ Despite her suggestion that the slashed staff is more efficient, during Wednesda
 
 “I feel like I am suffering through a propaganda war through your testimony,” [Rep. Madeleine Dean](https://www.msn.com/en-us/news/politics/trump-representative-kari-lake-on-voice-of-americas-fate-scrap-the-whole-thing-and-start-over/ar-AA1Hq8Cr?ocid=BingNewsSerp), D-Pa., told Lake during Wednesday’s congressional hearing. “For those of you who think this is about reform — it’s not. It’s about shutting down media.”
 
-Lake’s plans reveal her dangerous ignorance (or disregard) of history. [VOA](https://www.insidevoa.com/) broadcasts were never meant to glorify the [USA](https://www.usa.gov/). but to [to confront lies](https://www.usagm.gov/who-we-are/mission/) and support democracy. From exposing Nazi propaganda in World War II, pushing back against [Soviet](http://kremlin.ru/) disinformation during the Cold War and challenging [Tehran](https://irangov.ir/)’s theocratic censorship, [USAGM](https://www.usagm.gov/)’s mission has always been clear: deliver the truth where it’s forbidden to exist.
+Lake’s plans reveal her dangerous ignorance (or disregard) of history. [VOA](https://www.insidevoa.com/) broadcasts were never meant to glorify the [USA](https://www.usa.gov/). but to [to confront lies](https://www.usagm.gov/who-we-are/mission/) and support democracy. From exposing Nazi propaganda in World War II, pushing back against [Soviet](https://kremlin.ru/) disinformation during the Cold War and challenging [Tehran](https://irangov.ir/)’s theocratic censorship, [USAGM](https://www.usagm.gov/)’s mission has always been clear: deliver the truth where it’s forbidden to exist.
 
 [Iranians](https://irangov.ir/) who once tuned into [VOA Persian](https://www.insidevoa.com/) now have nowhere else to go but the state-owned disinformation networks. [America](https://www.usa.gov/) has willingly shut off its microphone as its adversaries are broadcasting loud and clear.
 
@@ -96,7 +96,7 @@ Lake’s plans reveal her dangerous ignorance (or disregard) of history. [VOA](h
     - [National Weather Service (NWS)](https://www.weather.gov/)
     - [U.S. Agency for Global Media (USAGM)](https://www.usagm.gov/)
         - [Voice of America (VOA)](https://www.insidevoa.com/)
-        - [Radio Free Europe/Radio Liberty (RFE/RL)](http://www.rferl.org/)
+        - [Radio Free Europe/Radio Liberty (RFE/RL)](https://www.rferl.org/)
         - [VOA - Voice of America English News](https://www.voanews.com/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff (JCS)](https://www.jcs.mil/)
@@ -115,20 +115,20 @@ Lake’s plans reveal her dangerous ignorance (or disregard) of history. [VOA](h
         - [U.S. Central Command (CENTCOM)](https://www.centcom.mil/)
         - [U.S. Northern Command (USNORTHCOM)](https://www.northcom.mil/)
         - [Indo-Pacific Command (USINDOPACOM)](https://www.pacom.mil/)
-        - [U.S. Southern Command (SOUTHCOM)](http://www.southcom.mil/)
+        - [U.S. Southern Command (SOUTHCOM)](https://www.southcom.mil/)
         - [U.S. Special Operations Command (USSOCOM)](https://www.socom.mil/)
-        - [Strategic Command (USSTRATCOM)](http://www.stratcom.mil/)
+        - [Strategic Command (USSTRATCOM)](https://www.stratcom.mil/)
         - [U.S. European Command (USEUCOM)](https://www.eucom.mil/)
         - [Department of Housing and Urban Development (HUD)](https://www.hud.gov/)
-            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](http://www.hud.gov/aboutus/secretary)
-        - [National Science Foundation (NSF)](http://www.nsf.gov/)
-        - [Office of the Director of National Intelligence (ODNI)](https://www.odni.gov/)
+            - [HUD's Secretary / HUD.gov / U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/aboutus/secretary)
+        - [National Science Foundation (NSF)](https://www.nsf.gov/)
+        - [Office of the Director of National Intelligence (ODNI)](https://www.dni.gov/)
     - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
     - [General Services Administration (GSA)](https://www.gsa.gov/)
     - [Congress](https://www.congress.gov/)
         - [U.S. Capitol Police](https://www.uscp.gov/)
         - [Senate](https://www.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
         - [House Budget Committee ](https://budget.house.gov/)
         - [Madeleine Dean (D-PA4)](https://dean.house.gov/)
@@ -205,7 +205,7 @@ Lake’s plans reveal her dangerous ignorance (or disregard) of history. [VOA](h
         - [Marco Rubio – LinkedIn](https://www.linkedin.com/in/marcorubio16/)
         - [Pete Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)
         - [Pete Hegseth – LinkedIn](https://www.linkedin.com/in/petehegseth/)
-        - [Tulsi Gabbard – Director of National Intelligence](https://www.odni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
+        - [Tulsi Gabbard – Director of National Intelligence](https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence)
         - [Tulsi Gabbard – LinkedIn](https://www.linkedin.com/in/tulsigabbard/)
         - [Pam Bondi](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
         - [Kash Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel)
