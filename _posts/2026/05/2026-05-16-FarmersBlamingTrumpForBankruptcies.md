@@ -52,7 +52,7 @@ For decades, farmers like [Sparrow](https://www.cottongrower.com/cotton-marketer
 
 [Sparrow](https://www.cottongrower.com/cotton-marketer-of-the-year/meet-2024-cotton-marketer-of-the-year-fate-sparrow/), a self-described “hardcore [Republican](https://www.gop.com/),” said the economic headwinds facing U.S. farmers have convinced him and many of his fellow farmers to skip the polls altogether this November.
 
-This alienation of reliably conservative rural voters, who have long been a backbone of the [GOP](https://www.gop.com/) electorate, could have significant ramifications for the future of [Trump](https://www.donaldjtrump.com/)’s policy agenda. The [GOP](https://www.gop.com/) is aiming to flip a [Senate](https://www.senate.gov/) seat in [Georgia](https://www.georgia.gov/) and defend its existing [Senate](https://www.senate.gov/) seats in [Texas](https://www.texas.gov/), [Nebraska](http://designegov.nebraska.gov/) and [North Carolina](https://www.nc.gov/). Together, those four states saw 60 farms go bankrupt in 2025.
+This alienation of reliably conservative rural voters, who have long been a backbone of the [GOP](https://www.gop.com/) electorate, could have significant ramifications for the future of [Trump](https://www.donaldjtrump.com/)’s policy agenda. The [GOP](https://www.gop.com/) is aiming to flip a [Senate](https://www.senate.gov/) seat in [Georgia](https://www.georgia.gov/) and defend its existing [Senate](https://www.senate.gov/) seats in [Texas](https://www.texas.gov/), [Nebraska](https://designegov.nebraska.gov/) and [North Carolina](https://www.nc.gov/). Together, those four states saw 60 farms go bankrupt in 2025.
 
 If [Democrat](https://www.democrats.org/) succeed in flipping control of both chambers of [Congress](https://www.congress.gov/), the [president](https://www.whitehouse.gov/) will likely be unable to pass significant legislation, rendering him a lame duck. For farmers like [Sparrow](https://www.cottongrower.com/cotton-marketer-of-the-year/meet-2024-cotton-marketer-of-the-year-fate-sparrow/), that result may be exactly what they’re looking for. 
 
@@ -103,7 +103,7 @@ Gobierno de Argentina (AR)](https://www.casarosada.gob.ar/)
 - [Louisiana (LA)](https://www.louisiana.gov/)
     - [City of Monroe, LA Services for Ouachita Parish and West Monroe - City of Monroe, Louisiana](https://monroela.us/)
 - [North Carolina (NC)](https://www.nc.gov/)
-- [Nebraska (NE)](http://designegov.nebraska.gov/)
+- [Nebraska (NE)](https://designegov.nebraska.gov/)
 - [Texas.gov / The Official Website of the State of Texas (TX)](https://www.texas.gov/)
 - federal government
 - [Constitution of the United States](https://constitution.congress.gov/constitution/)
