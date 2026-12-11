@@ -48,7 +48,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
 
 While a meeting between the two leaders is unlikely, in an interview with [Faux News](https:/www.foxnews.com/) on Sunday, [Trump](https://www.donaldjtrump.com/) said he is “open” to meeting [Pezeshkian](https://drpezeshkian.ir/). There are currently no plans for [Trump](https://www.donaldjtrump.com/) to meet the [Iranian](https://irangov.ir/) [president](https://www.whitehouse.gov/), said a U.S. official who was granted anonymity to describe [Trump](https://www.donaldjtrump.com/)’s schedule.
 
-[Qatar](https://hukoomi.gov.qa/) and [Pakistan](http://pakistan.gov.pk/) are continuing to try to mediate an end to the fighting, with the U.S. and [Iran](https://irangov.ir/) submitting proposals over the weekend in response to a fresh push to resume diplomatic talks, said a Middle East diplomat who was granted anonymity to describe the closed-door negotiations.
+[Qatar](https://hukoomi.gov.qa/) and [Pakistan](https://pakistan.gov.pk/) are continuing to try to mediate an end to the fighting, with the U.S. and [Iran](https://irangov.ir/) submitting proposals over the weekend in response to a fresh push to resume diplomatic talks, said a Middle East diplomat who was granted anonymity to describe the closed-door negotiations.
 
 [Trump](https://www.donaldjtrump.com/) came close to meeting an [Iranian](https://irangov.ir/) [president](https://www.whitehouse.gov/) at the [United Nations](https://www.un.org/) in 2019, when tensions were high following his decision to withdraw from the [Iranian](https://irangov.ir/) nuclear deal and wage a “maximum pressure” sanctions campaign against [Tehran](https://tehran.ir/), according to two former [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/) officials.
 
@@ -87,7 +87,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
 - [Dr. Masoud Pezeshkian / President of the Islamic Republic of Iran](https://drpezeshkian.ir/)
 - [Tehran](https://tehran.ir/)
-- [Islamic Republic of Pakistan (PK)](http://pakistan.gov.pk/)
+- [Islamic Republic of Pakistan (PK)](https://pakistan.gov.pk/)
 - [Republic of Yemen (YE)](https://pmo-ye.net/)
 - [The Houthis / Ansar Allah](https://ansarollah.com.ye/)
 - [State of Qatar (QA)](https://hukoomi.gov.qa/)
@@ -120,7 +120,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
         - [Dr. Masoud Pezeshkian / President of the Islamic Republic of Iran](https://drpezeshkian.ir/)
     - [Tehran](https://tehran.ir/)
 - [Republic of Yemen (YE)](https://pmo-ye.net/)
-- [Islamic Republic of Pakistan (PK)](http://pakistan.gov.pk/)
+- [Islamic Republic of Pakistan (PK)](https://pakistan.gov.pk/)
 - [State of Qatar (QA)](https://hukoomi.gov.qa/)
 - [Kingdom of Saudi Arabia (SA)](https://my.gov.sa/)
 - state, local governments

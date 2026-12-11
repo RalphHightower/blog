@@ -35,7 +35,7 @@ The arrangement has drawn scrutiny from congressional [Democrat](https://www.dem
 
 “The idea that the son of a president is going to have this wedding paid for essentially by someone with close ties to the state, close ties to [Putin](http://putin.kremlin.ru/), is pretty outrageous and, quite frankly, just completely corrupt,” [Garcia](https://robertgarcia.house.gov/) [told MS NOW](https://www.youtube.com/watch?v=sXS4dW_3r-0) on Tuesday.
 
-[Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) was questioned about the matter on Tuesday during a [Senate](https://www.senate.gov/) [Judiciary Committee](http://www.judiciary.senate.gov/) hearing. [Sen.](https://www.senate.gov/) [Richard Blumenthal (D-CT)](https://www.blumenthal.senate.gov/), asked [Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) whether the [FBI](https://www.fbi.gov/) was examining potential counterintelligence concerns about [Kremlev](https://en.wikipedia.org/wiki/Umar_Kremlev?wprov=sfla1)’s relationship with [Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/) [Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) said he was unfamiliar with the reporting but the [FBI](https://www.fbi.gov/) would “look at whatever information comes our way, and analyze it.”
+[Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) was questioned about the matter on Tuesday during a [Senate](https://www.senate.gov/) [Judiciary Committee](https://www.judiciary.senate.gov/) hearing. [Sen.](https://www.senate.gov/) [Richard Blumenthal (D-CT)](https://www.blumenthal.senate.gov/), asked [Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) whether the [FBI](https://www.fbi.gov/) was examining potential counterintelligence concerns about [Kremlev](https://en.wikipedia.org/wiki/Umar_Kremlev?wprov=sfla1)’s relationship with [Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/) [Patel](https://www.fbi.gov/about/leadership-and-structure/director-patel) said he was unfamiliar with the reporting but the [FBI](https://www.fbi.gov/) would “look at whatever information comes our way, and analyze it.”
 
 [Himes](https://himes.house.gov/) argued in the letter that although [Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/) is not a public official, his status as the president’s son and his regular access to senior policymakers could make him a “natural target for foreign espionage and influence operations.”
 
@@ -99,7 +99,7 @@ Former U.S. intelligence officials have also raised concerns, saying the funding
 - [Dick Durbin (D-IL)](https://www.durbin.senate.gov/)
 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)
 - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
-- [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+- [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
 - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - Russian 2016 election interference 
@@ -135,7 +135,7 @@ Former U.S. intelligence officials have also raised concerns, saying the funding
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Richard Blumenthal (D-CT)](https://www.blumenthal.senate.gov/)
-            - [Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [Jim Himes (D-CT4)](https://himes.house.gov/)
             - [Robert Garcia (D-CA42)](https://robertgarcia.house.gov/)

@@ -123,7 +123,7 @@ borrowed from Russian kompromát, from komprometírujuščij materiál "compromi
 - [Dick Durbin (D-IL)](https://www.durbin.senate.gov/)
 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)
 - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
-- [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+- [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
 - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - Russian 2016 election interference 

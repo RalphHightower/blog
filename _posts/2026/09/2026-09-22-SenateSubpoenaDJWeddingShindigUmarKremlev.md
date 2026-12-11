@@ -25,13 +25,13 @@ Nearly all congressional [Republican](https://www.gop.com/)s have been content t
 
 Evidently, he meant it. The senator’s office issued [a press statement](https://www.curtis.senate.gov/press-releases/curtis-calls-for-investigation-into-presidential-families-business-dealings/) on Tuesday morning that read in part:
 
-> U.S. [Senator](https://www.senate.gov/) [John Curtis (T-UT)](https://www.curtis.senate.gov/) sent a letter to [Senate Judiciary Committee](http://www.judiciary.senate.gov/) [Chairman](https://www.judiciary.senate.gov/about/chair) [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/) and [Ranking Member](https://www.judiciary.senate.gov/about/ranking) [Dick Durbin (D-IL)](https://www.durbin.senate.gov/) calling for an investigation into the use of [presidential](https://www.whitehouse.gov/) family relationships for private financial benefit, preferential treatment, or access by domestic and foreign interests.
+> U.S. [Senator](https://www.senate.gov/) [John Curtis (T-UT)](https://www.curtis.senate.gov/) sent a letter to [Senate Judiciary Committee](https://www.judiciary.senate.gov/) [Chairman](https://www.judiciary.senate.gov/about/chair) [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/) and [Ranking Member](https://www.judiciary.senate.gov/about/ranking) [Dick Durbin (D-IL)](https://www.durbin.senate.gov/) calling for an investigation into the use of [presidential](https://www.whitehouse.gov/) family relationships for private financial benefit, preferential treatment, or access by domestic and foreign interests.
 
-> As part of that investigation, the letter urges the [Committee](http://www.judiciary.senate.gov/) to subpoena [Donald Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/) and [Hunter Biden](https://en.wikipedia.org/wiki/Hunter_Biden?wprov=sfla1) to testify regarding their past business dealings, relationships with foreign individuals and entities, gifts or other benefits they have received, and any instances in which their relationship to the [President](https://www.whitehouse.gov/) was invoked or understood to provide value.
+> As part of that investigation, the letter urges the [Committee](https://www.judiciary.senate.gov/) to subpoena [Donald Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/) and [Hunter Biden](https://en.wikipedia.org/wiki/Hunter_Biden?wprov=sfla1) to testify regarding their past business dealings, relationships with foreign individuals and entities, gifts or other benefits they have received, and any instances in which their relationship to the [President](https://www.whitehouse.gov/) was invoked or understood to provide value.
 
 “A toaster is a wedding gift,” [Curtis](https://www.curtis.senate.gov/) added in an online statement. “A private-island party paid for by a [Putin](http://putin.kremlin.ru/)-connected oligarch is something else. [Republican](https://www.gop.com/)s nearly wore out the subpoena machine investigating [Hunter Biden](https://en.wikipedia.org/wiki/Hunter_Biden?wprov=sfla1)’s foreign relationships. We should not unplug it now. ‘Trust us’ was not enough then, and it is not enough now.”
 
-[The senator’s letter](https://www.curtis.senate.gov/wp-content/uploads/2026/09/09.21.2026-Curtis-Letter-to-Senate-Judiciary-re_-Don-Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/)-Hunter-Biden-1.pdf) to the [Judiciary Committee](http://www.judiciary.senate.gov/)’s leaders will almost certainly go ignored — [Grassley](https://www.grassley.senate.gov/) and his [GOP](https://www.gop.com/) brethren have gone to absurd lengths to ignore a long list of [Trump](https://www.donaldjtrump.com/)-related scandals — unless [Democrat](https://www.democrats.org/)s reclaim a majority in the chamber. What’s more, it remains to be seen whether [Curtis](https://www.curtis.senate.gov/) will follow through once the [White House](https://www.whitehouse.gov/) weighs in and tries to bring the [Utah](https://www.utah.gov/)n to heel.
+[The senator’s letter](https://www.curtis.senate.gov/wp-content/uploads/2026/09/09.21.2026-Curtis-Letter-to-Senate-Judiciary-re_-Don-Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/)-Hunter-Biden-1.pdf) to the [Judiciary Committee](https://www.judiciary.senate.gov/)’s leaders will almost certainly go ignored — [Grassley](https://www.grassley.senate.gov/) and his [GOP](https://www.gop.com/) brethren have gone to absurd lengths to ignore a long list of [Trump](https://www.donaldjtrump.com/)-related scandals — unless [Democrat](https://www.democrats.org/)s reclaim a majority in the chamber. What’s more, it remains to be seen whether [Curtis](https://www.curtis.senate.gov/) will follow through once the [White House](https://www.whitehouse.gov/) weighs in and tries to bring the [Utah](https://www.utah.gov/)n to heel.
 
 But the fact that a sitting [GOP](https://www.gop.com/) senator from a red state wants the [president](https://www.whitehouse.gov/)’s son to be subpoenaed is both notable in its own right and a development that brings fresh attention to the underlying controversy.
 
@@ -100,7 +100,7 @@ This post updates [related earlier coverage](https://www.ms.now/rachel-maddow-sh
 - [Dick Durbin (D-IL)](https://www.durbin.senate.gov/)
 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)
 - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
-- [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+- [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
 - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - people
@@ -136,7 +136,7 @@ This post updates [related earlier coverage](https://www.ms.now/rachel-maddow-sh
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [John Curtis (T-UT)](https://www.curtis.senate.gov/)
-            - [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
                 - [Dick Durbin (D-IL)](https://www.durbin.senate.gov/)
                     - [Ranking Member](https://www.judiciary.senate.gov/about/ranking)
                 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)

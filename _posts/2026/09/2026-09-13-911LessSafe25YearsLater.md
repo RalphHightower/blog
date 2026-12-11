@@ -68,7 +68,7 @@ This exodus has come amid a 5% cut to the [FBI](https://www.fbi.gov/)’s budget
 > “I feel like we’re back in the 1990s, being complacent about the terrorist threat, dismissing Al Qaeda and ISIS.”<br /><br />[Bruce Hoffman](https://gufaculty360.georgetown.edu/s/contact/00336000014RVAcAAO/bruce-r-hoffman), terrorism expert and [Georgetown University](https://www.georgetown.edu/) professor
 
 “Since the first day of his second term, [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) and his [Administration](https://www.whitehouse.gov/administration/) have dismantled critical national security agencies and programs and diverted significant resources and attention away from the fight against terrorism,” says a report titled “[Failure to Protect: How the Trump
- Administration Gutted, Politicized, and Weaponized America’s Counterterrorism Infrastructure](https://www.hsgac.senate.gov/wp-content/uploads/260730_FailureToProtect_HSGAC_Report.pdf),” released in July by [Democrats](https://www.democrats.org/) on the [Senate](https://www.senate.gov/) [Homeland Security Committee](http://www.hsgac.senate.gov/).
+ Administration Gutted, Politicized, and Weaponized America’s Counterterrorism Infrastructure](https://www.hsgac.senate.gov/wp-content/uploads/260730_FailureToProtect_HSGAC_Report.pdf),” released in July by [Democrats](https://www.democrats.org/) on the [Senate](https://www.senate.gov/) [Homeland Security Committee](https://www.hsgac.senate.gov/).
 
 “These actions are the result of a combination of ideologically motivated firings and realignment of personnel and the wielding of government resources — from grants to counterterrorism authorities — as a weapon against political opponents. The [Administration](https://www.whitehouse.gov/administration/)’s actions have left Americans far more vulnerable to a potential terrorist attack, and left law enforcement officers and agents without the tools to protect our nation,” the report says.
 
@@ -218,7 +218,7 @@ In the [August report](https://intelligence.house.gov/wp-content/uploads/2026/09
 - [Department of Justice (DOJ)](https://www.justice.gov/)
 - [Todd Blanche – Office of the Attorney General / Meet the Attorney General / United States Department of Justice](https://www.justice.gov/ag/staff-profile/meet-attorney-general)
 - [Office of the Director of National Intelligence](https://www.odni.gov/)
-- [Homeland Security and Governmental Affairs](http://www.hsgac.senate.gov/)
+- [Homeland Security and Governmental Affairs](https://www.hsgac.senate.gov/)
 - [Africa Center for Strategic Studies](https://africacenter.org/)
 - [Center for Strategic and International Studies (CSIS)](https://www.csis.org/)
 - [Defense and Security Research, Analysis, & Events / CSIS](https://www.csis.org/topics/defense-and-security)
@@ -310,7 +310,7 @@ In the [August report](https://intelligence.house.gov/wp-content/uploads/2026/09
         - [Congressional Budget Office](https://www.cbo.gov/)
             - [Options to Counter Small Unmanned Aircraft Systems](https://www.cbo.gov/publication/62563?)
         - [Senate](https://www.senate.gov/)
-            - [Homeland Security and Governmental Affairs](http://www.hsgac.senate.gov/)
+            - [Homeland Security and Governmental Affairs](https://www.hsgac.senate.gov/)
 
         - [House of Representatives](https://www.house.gov/)
             - [House Permanent Select Committee on Intelligence](https://intelligence.house.gov/)

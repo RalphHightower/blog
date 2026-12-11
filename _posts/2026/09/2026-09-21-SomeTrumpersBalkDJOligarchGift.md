@@ -106,7 +106,7 @@ A day before the [president](https://www.whitehouse.gov/)’s comments, [Democra
 - [Dick Durbin (D-IL)](https://www.durbin.senate.gov/)
 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)
 - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
-- [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+- [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
 - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - people
@@ -148,7 +148,7 @@ A day before the [president](https://www.whitehouse.gov/)’s comments, [Democra
             - [Bill Cassidy (T-LA)](https://www.cassidy.senate.gov/)
             - [John Curtis (T-UT)](https://www.curtis.senate.gov/)
             - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
-            - [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [Jim Himes (D-CT4)](https://himes.house.gov/)
             - [Robert Garcia (D-CA42)](https://robertgarcia.house.gov/)
