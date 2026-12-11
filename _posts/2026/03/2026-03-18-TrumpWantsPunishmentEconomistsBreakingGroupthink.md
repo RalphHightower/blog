@@ -42,7 +42,7 @@ The war on dissent is ongoing, and there’s every reason to believe it’s gett
 
 [Steve Benen](https://www.ms.now/author/steve-benen) is a producer for ["The Rachel Maddow Show,"](https://www.ms.now/rachel-maddow-show) the editor of [MaddowBlog](https://www.ms.now/maddowblog) and an [MS NOW](https://www.ms.now/) political contributor. He's also the bestselling author of "Ministry of Truth: Democracy, Reality, and the Republicans' War on the Recent Past."
 
-[Merriam-Webster's definition of "groupthink":](http://www.merriam-webster.com/dictionary/groupthink)
+[Merriam-Webster's definition of "groupthink":](https://www.merriam-webster.com/dictionary/groupthink)
 noun<br />group·​think \ ˈgrüp-ˌthiŋk  \<br />Definition<br />: a pattern of thought characterized by self-deception, forced manufacture of consent, and conformity to group values and ethics<br />//… many are suckered by group think, parroting whatever the last maniac at the conference said.<br />— PC Computing<br />First Known Use<br />1952, in the meaning defined above<br />History and Etymology<br /><br />group entry 1  -think (as in doublethink)
 
 ----
@@ -52,7 +52,7 @@ noun<br />group·​think \ ˈgrüp-ˌthiŋk  \<br />Definition<br />: a pattern
         - [MaddowBlog](https://www.ms.now/maddowblog)
             - [Steve Benen](https://www.ms.now/author/steve-benen)
 - [Stock Markets, Business News, Financials, Earnings - CNBC](https://www.cnbc.com/)
-- [Merriam-Webster's definition of "groupthink":](http://www.merriam-webster.com/dictionary/groupthink)
+- [Merriam-Webster's definition of "groupthink":](https://www.merriam-webster.com/dictionary/groupthink)
 - [Paul Krugman / Substack](https://substack.com/@paulkrugman)
 - [Kiel Institute for the World Economy - Understanding and Shaping Globalization - Kiel Institute](https://www.kielinstitut.de/)
 - organizations

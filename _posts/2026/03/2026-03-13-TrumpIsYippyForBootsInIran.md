@@ -71,7 +71,7 @@ Asked if a vote in [Congress](https://www.congress.gov/) for boots on the ground
 
 “You put boots on the ground, you’re creating a magnet for jihadists,” he said. “You’re putting targets on the ground, not unlike what we saw in [Iraq](https://ur.gov.iq/) and [Afghanistan](https://moi.gov.af/). I think that would be a mistake.”
 
-[Rep.](https:/www.house.gov/) [Mario Diaz-Balart, (T-FL26)](https://mariodiazbalart.house.gov/), who sits on the [House Appropriations](https://appropriations.house.gov/) [subcommittee](http://appropriations.house.gov/subcommittees/defense-0) that oversees defense spending, also opened the door to [Congress](https://www.congress.gov/) getting involved if the [president](https://www.whitehouse.gov/) moves toward sending in troops.
+[Rep.](https:/www.house.gov/) [Mario Diaz-Balart, (T-FL26)](https://mariodiazbalart.house.gov/), who sits on the [House Appropriations](https://appropriations.house.gov/) [subcommittee](https://appropriations.house.gov/subcommittees/defense-0) that oversees defense spending, also opened the door to [Congress](https://www.congress.gov/) getting involved if the [president](https://www.whitehouse.gov/) moves toward sending in troops.
 
 Already, the clock is ticking on the need for congressional action.
 
@@ -130,8 +130,8 @@ Jack Fitzpatrick, Nora McKee, and Peggy Helman contributed to this report.
 - [Afghanistan (AF)](https://moi.gov.af/)
 - [Government of Iraq (IQ)](https://ur.gov.iq/)
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
-        - [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
+        - [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/)
     - [Supreme Leader Ayatollah Ali Khamenei](https://www.leader.ir/)
     - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)
@@ -172,7 +172,7 @@ Jack Fitzpatrick, Nora McKee, and Peggy Helman contributed to this report.
                 - [Speaker](https://speaker.house.gov/)
             - [Foreign Affairs](https://foreignaffairs.house.gov/)
             - [Appropriations](https://appropriations.house.gov/)
-                - [Defense / House Committee on Appropriations - Republicans](http://appropriations.house.gov/subcommittees/defense-0)
+                - [Defense / House Committee on Appropriations - Republicans](https://appropriations.house.gov/subcommittees/defense-0)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
 - Trump autocracy

@@ -39,7 +39,7 @@ But just as notable is the fact that the underlying controversy remains unresolv
 
 Indeed, the circumstances remain just as scandalous now as they were when [ProPublica](https://www.propublica.org/) first uncovered them: A [Putin](http://putin.kremlin.ru/)-aligned [Russian](kttp://kremlin.ru/) oligarch paid for the wedding party of the sitting American [president](https://www.donaldjtrump.com/)’s oldest son. No one could explain why this happened or what the [Russian](kttp://kremlin.ru/) might have wanted or expected in return.
 
-[Sen.](https://www.senate.gov/) [John Curtis (T-UT)](https://www.curtis.senate.gov/) [said in a video](https://thehill.com/homenews/senate/6099233-curtis-calls-trump-jr-wedding-corruption/?tbref=hp) posted to social media last month, “A [Russian](https://kremlin.ru/) oligarch paid for a lavish wedding after-party for [Donald Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/), which to me just stinks. It’s corruption. I don’t like it.” A week later, the [Utahn](https://www.utah.gov/) wrote to leaders of the [Senate Judiciary Committee](http://www.judiciary.senate.gov/), calling for an investigation into the use of [presidential](https://www.donaldjtrump.com/) family relationships for private financial benefit, preferential treatment or access by domestic and foreign interests.
+[Sen.](https://www.senate.gov/) [John Curtis (T-UT)](https://www.curtis.senate.gov/) [said in a video](https://thehill.com/homenews/senate/6099233-curtis-calls-trump-jr-wedding-corruption/?tbref=hp) posted to social media last month, “A [Russian](https://kremlin.ru/) oligarch paid for a lavish wedding after-party for [Donald Trump Jr.](https://www.linkedin.com/in/donald-trump-jr-4454b862/), which to me just stinks. It’s corruption. I don’t like it.” A week later, the [Utahn](https://www.utah.gov/) wrote to leaders of the [Senate Judiciary Committee](https://www.judiciary.senate.gov/), calling for an investigation into the use of [presidential](https://www.donaldjtrump.com/) family relationships for private financial benefit, preferential treatment or access by domestic and foreign interests.
 
 “A toaster is a wedding gift,” [Curtis](https://www.curtis.senate.gov/) added in an online statement. “A private-island party paid for by a [Putin](http://putin.kremlin.ru/)-connected oligarch is something else. [Republicans](https://www.gop.com/) nearly wore out the subpoena machine investigating Hunter Biden’s foreign relationships. We should not unplug it now. ‘Trust us’ was not enough then, and it is not enough now.”
 
@@ -102,7 +102,7 @@ This post updates our [related earlier coverage](https://www.ms.now/rachel-maddo
 - [Dick Durbin (D-IL)](https://www.durbin.senate.gov/)
 - [Chuck Grassley (T-IA)](https://www.grassley.senate.gov/)
 - [Bernie Moreno (T-OH)](https://www.moreno.senate.gov/)
-- [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+- [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
 - [Federal Bureau of Investigation (FBI)](https://www.fbi.gov/)
 - [Central Intelligence Agency (CIA)](https://www.cia.gov/)
 - Russian 2016 election interference 
@@ -110,22 +110,19 @@ This post updates our [related earlier coverage](https://www.ms.now/rachel-maddo
 - [Hillary Clinton](https://www.hillaryclinton.com/)
 - [President Donald Trump (45)](https://trumpwhitehouse.archives.gov/)
 - [International Boxing Association](https://www.iba.sport/)
-- organizations
 - events
+- 2026-05-21 [DJ](https://www.linkedin.com/in/donald-trump-jr-4454b862/) & [Bettina](https://www.linkedin.com/in/bettina-anderson-54abba60/) [Trump](https://www.trump.com/) wedding
 - political parties
 - [Democrat Party](https://www.democrats.org/)
 - [Trumpian Party](https://www.gop.com/)
-- universities
-- companies
-- geography 
 - foreign governments
+- [People’s Republic of China (CN)](https://www.gov.cn/)
 - [Commonwealth of The Bahamas (BS)](https://www.bahamas.gov.bs/)
 - [Russian Federation (RU)](http://kremlin.ru/)
     - [Vladimir Putin](http://putin.kremlin.ru/)
     - [PJSC Gazprom](http://gazprom.com/)
         - [Umar Kremlev](https://en.wikipedia.org/wiki/Umar_Kremlev?wprov=sfla1)
             - [International Boxing Association](https://www.iba.sport/)
-- state, local governments
 - federal government
 - [Constitution of the United States](https://constitution.congress.gov/constitution/)
     - [US Code](https://uscode.house.gov/)
@@ -141,7 +138,7 @@ This post updates our [related earlier coverage](https://www.ms.now/rachel-maddo
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)
             - [Richard Blumenthal (D-CT)](https://www.blumenthal.senate.gov/)
-            - [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [Jim Himes (D-CT4)](https://himes.house.gov/)
             - [Robert Garcia (D-CA42)](https://robertgarcia.house.gov/)

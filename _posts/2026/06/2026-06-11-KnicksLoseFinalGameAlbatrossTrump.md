@@ -31,7 +31,7 @@ Twitter:   / [thedailyshow](https://x.com/TheDailyShow)
 Facebook:   / [thedailyshow](https://www.facebook.com/thedailyshow)
 Instagram:   / [thedailyshow](https://www.instagram.com/thedailyshow/#)
 
-Stream full episodes of [The Daily Show](https://www.cc.com/fan-hub/the-daily-show) on Paramount: http://www.paramountplus.com/thedaily...
+Stream full episodes of [The Daily Show](https://www.cc.com/fan-hub/the-daily-show) on Paramount: https://www.paramountplus.com/thedaily...
 
 Follow [Comedy Central](https://www.cc.com/):
 Twitter:   / [comedycentral](https://twitter.com/TheDailyShow)

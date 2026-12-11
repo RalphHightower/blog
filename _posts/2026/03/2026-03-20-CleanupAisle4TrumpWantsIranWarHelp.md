@@ -25,7 +25,7 @@ By [Clarissa-Jan Lim](https://www.ms.now/author/clarissa-jan-lim)
 
 The U.S. embassy in [Baghdad](https://amanatbaghdad.gov.iq/), meanwhile, urged all American citizens to “leave Iraq immediately,” [warning](https://x.com/USEmbBaghdad/status/2032865661869797409) that [Iran](https://irangov.ir/)-backed militias have carried out numerous attacks on U.S. citizens and targets throughout [Iraq](https://ur.gov.iq/).
 
-In an exclusive interview with [MS NOW](https://www.ms.now/)’s Ayman Mohyeldin on Saturday, [Iranian](https://irangov.ir/) [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/) railed against the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/), saying, “We didn’t start this war. It was an unprovoked, unwarranted, illegal act of aggression against us, and we are only defending ourselves, and we continue to defend ourselves as much as it takes and as long as it takes in order to end this war in a way that it won’t be repeated in the future.”
+In an exclusive interview with [MS NOW](https://www.ms.now/)’s Ayman Mohyeldin on Saturday, [Iranian](https://irangov.ir/) [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/) railed against the [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehouse.gov/administration/), saying, “We didn’t start this war. It was an unprovoked, unwarranted, illegal act of aggression against us, and we are only defending ourselves, and we continue to defend ourselves as much as it takes and as long as it takes in order to end this war in a way that it won’t be repeated in the future.”
 
 He also said there was “no problem” with [Iran](https://irangov.ir/)’s new supreme leader, [‌Mojtaba ⁠Khamenei](https://www.leader.ir/), who [Defense](https://www.defense.gov/) [Secretary Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) said on Friday was “wounded and likely disfigured.”
 
@@ -43,11 +43,11 @@ Roughly 90% of [Iran](https://irangov.ir/)’s oil is exported from Kharg Island
 
 The helipad at the [U.S. embassy in Baghdad](https://iq.usembassy.gov/) was struck Friday, according to [The Associated Press](https://apnews.com/article/iran-iraq-us-trump-march-14-2026-oil-prices-a2399398b4c590995b814d7640362a11?taid=69b4df03567074000195f5b3&), though no party has taken responsibility for it.
 
-In the interview with [MS NOW](https://www.ms.now/), [Araghchi](http://www.mfa.gov.ir/) denied that [Iran](https://irangov.ir/) was targeting civilian infrastructure in neighboring countries.
+In the interview with [MS NOW](https://www.ms.now/), [Araghchi](https://www.mfa.gov.ir/) denied that [Iran](https://irangov.ir/) was targeting civilian infrastructure in neighboring countries.
 
 “What we are doing in as an act of self defense is to targeting American bases, American installations, American assets and American interests, which are unfortunately located in the territory of our neighbors,” he said, adding, “So what we are doing is only the principle of an eye for an eye.”
 
-The war with [Iran](https://irangov.ir/) is entering its third week with no apparent end in sight. More than 2,000 people have died in the Middle East, with death tolls highest in [Iran](https://irangov.ir/) and [Lebanon](http://www.pcm.gov.lb/), where [Israel](https://www.gov.il/)’s attacks on Hezbollah are leading to what human rights organizations say is a [humanitarian crisis](https://www.mercycorps.org/press-room/releases/lebanon-war-displacement-humanitarian-aid-funding).
+The war with [Iran](https://irangov.ir/) is entering its third week with no apparent end in sight. More than 2,000 people have died in the Middle East, with death tolls highest in [Iran](https://irangov.ir/) and [Lebanon](https://www.pcm.gov.lb/), where [Israel](https://www.gov.il/)’s attacks on [Hezbollah](https://moqawama.org.lb/) are leading to what human rights organizations say is a [humanitarian crisis](https://www.mercycorps.org/press-room/releases/lebanon-war-displacement-humanitarian-aid-funding).
 
 The [Israeli](https://www.gov.il/) military [said](https://x.com/IDF/status/2032858899355673007) Saturday that it “eliminated” Abdollah Jalali-Nasab and Amir Shariat, two senior [Iranian](https://irangov.ir/) intelligence officials who were close to regime leadership.
 
@@ -81,11 +81,11 @@ Clarissa-Jan Lim is a breaking news reporter for [MS NOW](https://www.ms.now/). 
     - [Baghdad](https://amanatbaghdad.gov.iq/)
 - [Japan (LB)](https://www.japan.go.jp/)
 - [South Korea (KR)](https://www.mois.go.kr/)
-- [Lebanon (LN)](http://www.pcm.gov.lb/)
+- [Lebanon (LN)](https://www.pcm.gov.lb/)
 - [United Kingdom (UK)](https://www.gov.uk/)
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
-        - [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
+        - [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/)
     - [Supreme Leader Ayatollah Ali Khamenei](https://www.leader.ir/)
     - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)
@@ -99,7 +99,7 @@ Clarissa-Jan Lim is a breaking news reporter for [MS NOW](https://www.ms.now/). 
     - [Federal Reserve Board - Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm)
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [U.S. Central Command](https://x.com/CENTCOM/status/2032777791247155482)
-            - [Marines](https://www.marines.mil%)
+            - [Marines](https://www.marines.mil/)
                 - [31st Marine Expeditionary Unit](https://www.31stmeu.marines.mil/)
             - [U.S. Navy](https://www.navy.mil/)
     - [Department of State (DOS)](https://www.state.gov/)

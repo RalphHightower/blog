@@ -23,7 +23,7 @@ But his frequent claims to be “winning” the ongoing war with [Iran](https://
 
 “Let me say, we’ve won,” [Trump](https://www.donaldjtrump.com/) declared Wednesday at a [Kentucky](https://www.kentucky.gov/) rally, just 12 days after airstrikes began. “You never like to say too early you won: We won. We won the bet — in the first hour, it was over.”
 
-For critics, the tendency to brag about a supposed victory this early in the conflict is reminiscent of former [President George W. Bush](https://georgewbush-whitehouse.archives.gov/)’s ill-advised decision to pose under a [“Mission Accomplished” banner](https://www.ms.now/hardball/10-years-later-mission-accomplished-msna57536) banner on an aircraft carrier in May 2003, six weeks after bombing began. The [Iraq](http://mop.gov.iq/) [War](https://en.wikipedia.org/wiki/Iraq_War?wprov=sfla1) did not officially end until eight years later.
+For critics, the tendency to brag about a supposed victory this early in the conflict is reminiscent of former [President George W. Bush](https://georgewbush-whitehouse.archives.gov/)’s ill-advised decision to pose under a [“Mission Accomplished” banner](https://www.ms.now/hardball/10-years-later-mission-accomplished-msna57536) banner on an aircraft carrier in May 2003, six weeks after bombing began. The [Iraq](https://mop.gov.iq/) [War](https://en.wikipedia.org/wiki/Iraq_War?wprov=sfla1) did not officially end until eight years later.
 
 Even longtime allies have warned that the administration will need to decide what winning in [Iran](https://irangov.ir/) would actually look like.
 
@@ -78,10 +78,10 @@ Akayla Gardner is a White House correspondent for MS NOW.
 - [Home / Quinnipiac University](https://www.qu.edu/)
 - foreign governments
 - [Israel](https://www.gov.il/)
-- [Iraq](http://mop.gov.iq/)
+- [Iraq](https://mop.gov.iq/)
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
-        - [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
+        - [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/)
     - [Supreme Leader Ayatollah Ali Khamenei](https://www.leader.ir/)
     - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)

@@ -35,7 +35,7 @@ For all intents and purposes, members of [Team Trump](https://www.donaldjtrump.c
 
 That’s a step in the right direction, but there’s still the matter of the funds that have already been taken.
 
-[Democratic](https://www.democrats.org/) [Sen.](https://www.senate.gov/) [Patty Murray (D-WA)](https://www.murray.senate.gov/), the vice chair of the [Senate Appropriations Committee](http://www.appropriations.senate.gov/), [said in an online statement](https://x.com/PattyMurray/status/2107529977893970002), “This was historic corruption, and the [president](https://www.whitehouse.gov/) announcing he will illegally coordinate with a super PAC won’t cut it. [Trump](https://www.donaldjtrump.com/) must refund the American people for these taxpayer-funded ads.”
+[Democratic](https://www.democrats.org/) [Sen.](https://www.senate.gov/) [Patty Murray (D-WA)](https://www.murray.senate.gov/), the vice chair of the [Senate Appropriations Committee](https://www.appropriations.senate.gov/), [said in an online statement](https://x.com/PattyMurray/status/2107529977893970002), “This was historic corruption, and the [president](https://www.whitehouse.gov/) announcing he will illegally coordinate with a super PAC won’t cut it. [Trump](https://www.donaldjtrump.com/) must refund the American people for these taxpayer-funded ads.”
 
 Looking ahead to the post-midterms Congress, [Murray](https://www.murray.senate.gov/) added, “You can bet a [Senate](https://www.senate.gov/) [Democratic](https://www.democrats.org/) majority will investigate and deliver accountability.”
 
@@ -67,7 +67,7 @@ The underlying scandal, in other words, hasn’t ended; it’s simply changed. W
 - [Government Accountability Office (GAO)](https://www.gao.gov/)
 - [Patty Murray (D-WA)](https://www.murray.senate.gov/)
 - [Chuck Schumer (D-NY)](https://www.schumer.senate.gov/)
-- [Senate Appropriations Committee](http://www.appropriations.senate.gov/)
+- [Senate Appropriations Committee](https://www.appropriations.senate.gov/)
 - [House Judiciary Committee](https://judiciary.house.gov/)
 - political parties
 - [Democrat Party](https://www.democrats.org/)
@@ -90,7 +90,7 @@ The underlying scandal, in other words, hasn’t ended; it’s simply changed. W
             - [Patty Murray (D-WA)](https://www.murray.senate.gov/)
             - [Chuck Schumer (D-NY)](https://www.schumer.senate.gov/)
                 - [Minority Leader](https://www.senate.gov/about/parties-leadership/majority-minority-leaders.htm)
-            - [Senate Appropriations Committee](http://www.appropriations.senate.gov/)
+            - [Senate Appropriations Committee](https://www.appropriations.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [House Judiciary Committee](https://judiciary.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)

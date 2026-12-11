@@ -37,9 +37,9 @@ The disconnect between the statements in her courtroom and [Trump](https://www.d
 
 In response to today’s hearing, a [Justice Department](https://www.justice.gov/) spokesperson told [MS NOW](https://www.ms.now/), “The [Department of Justice](https://www.justice.gov/) will not be deterred from executing on the [President](https://www.whitehouse.gov/)’s agenda.”
 
-Throughout the fiery hearing, [Reyes](https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes) questioned [DOJ](https://www.justice.gov/) attorneys on if they misled the court about plans for the golf course. When asked when work began on a submission of a renovation proposal to the [National Capital Planning Commission](http://www.ncpc.gov/), [Woodward](https://www.linkedin.com/in/stanleywoodward/) said there has been consideration of various plans for renovation “for some time now.”
+Throughout the fiery hearing, [Reyes](https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes) questioned [DOJ](https://www.justice.gov/) attorneys on if they misled the court about plans for the golf course. When asked when work began on a submission of a renovation proposal to the [National Capital Planning Commission](https://www.ncpc.gov/), [Woodward](https://www.linkedin.com/in/stanleywoodward/) said there has been consideration of various plans for renovation “for some time now.”
 
-[Reyes](https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes) asked if [Woodward](https://www.linkedin.com/in/stanleywoodward/) was telling her that no [DOJ](https://www.justice.gov/) counsel decided to inform the court of plans that had been ongoing for weeks to send a proposal to the [NCPC](http://www.ncpc.gov/). [Woodward](https://www.linkedin.com/in/stanleywoodward/) responded that he did not recall the court asking a question about whether they were coming up with a plan to send.
+[Reyes](https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes) asked if [Woodward](https://www.linkedin.com/in/stanleywoodward/) was telling her that no [DOJ](https://www.justice.gov/) counsel decided to inform the court of plans that had been ongoing for weeks to send a proposal to the [NCPC](https://www.ncpc.gov/). [Woodward](https://www.linkedin.com/in/stanleywoodward/) responded that he did not recall the court asking a question about whether they were coming up with a plan to send.
 
 “Are you kidding me right now?” [Reyes](https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes) erupted. “Seriously [Mr. Woodward](https://www.linkedin.com/in/stanleywoodward/), come on.”
 
@@ -71,7 +71,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
 - [District Judge Ana C. Reyes / District of Columbia / United States District Court](https://www.dcd.uscourts.gov/content/district-judge-ana-c-reyes)
 - [Lorax](https://yale.learningu.org/download/91736886-e31e-47c0-8a3b-f1c1843a6f7c/H3146_The%20Lorax_Storybook.pdf)
 - [Dr. Seuss](https://www.seussville.com/)
-- [National Capital Planning Commission (NCPC)](http://www.ncpc.gov/)
+- [National Capital Planning Commission (NCPC)](https://www.ncpc.gov/)
 - [East Potomac Golf Links - playDCgolf](https://www.playdcgolf.com/east-potomac-golf-links/)
 - [National Mall and Memorial Parks](https://www.nps.gov/nama/)
 - [U.S. National Park Service (NPS)](https://www.nps.gov/index.htm)
@@ -108,7 +108,7 @@ The [Trump](https://www.donaldjtrump.com/) [administration](https://www.whitehou
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Department of Defense (DOD)](https://www.defense.gov/)
     - [Department of State (DOS)](https://www.state.gov/)
-    - [National Capital Planning Commission (NCPC)](http://www.ncpc.gov/)
+    - [National Capital Planning Commission (NCPC)](https://www.ncpc.gov/)
     - [Department of the Interior (DOI)](https://www.doi.gov/)
         - [U.S. National Park Service (NPS)](https://www.nps.gov/index.htm)
             - [National Mall and Memorial Parks](https://www.nps.gov/nama/)

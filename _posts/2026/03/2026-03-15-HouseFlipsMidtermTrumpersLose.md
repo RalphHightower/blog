@@ -151,11 +151,11 @@ Syedah Asghar covers [Congress](https://www.congress.gov/) for MSNBC.
 - [Trumpian Party](https://www.gop.com/)
 - universities
 - companies
-- [AAA / American Automobile Association](https://www.aaa.com/)
+- [American Automobile Association (AAA)](https://www.aaa.com/)
 [Ways and Means](https://waysandmeans.house.gov/)
 - foreign governments
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
     - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)
 - state, local governments
