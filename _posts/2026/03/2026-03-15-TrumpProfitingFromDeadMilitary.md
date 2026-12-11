@@ -54,10 +54,10 @@ But the use of a photo from the dignified transfer of U.S. troops who died in th
 - [Trumpian Party](https://www.gop.com/)
 - foreign governments
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
-        - [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
+        - [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/)
     - [Supreme Leader Ayatollah Ali Khamenei](https://www.leader.ir/)
-    - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir)
+    - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)
 - state, local governments
 - [Delaware.gov - Official Website of the State of Delaware](https://delaware.gov/)

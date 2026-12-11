@@ -29,9 +29,9 @@ While the [Pentagon](https://www.jcs.mil/) is reportedly [struggling to figure o
 
 Or, as [President](https://www.whitehouse.gov/) [Donald [Trump](https://www.donaldjtrump.com/) put it during a press appearance alongside [Japan](https://www.japan.go.jp/)’s [prime minister](https://japan.kantei.go.jp/) on Thursday, \$200 billion is “a small price to pay to make sure that we stay tippy-top.”
 
-The [Washington Post](https://www.washingtonpost.com/) reported two weeks ago about the [disturbingly swift burn rate](https://www.washingtonpost.com/national-security/2026/03/04/us-iran-air-defense-missile-burn-rate/) of America’s top-of-the-line munitions, such as the [Patriot](https://web.archive.org/web/20050826224850/http://www.raytheon.com/products/patriot/) and [Terminal High Altitude Area Defense](https://www.lockheedmartin.com/en-us/products/thaad.html) interceptors, that give the U.S. a military edge globally. As the [Iran](https://irangov.ir/) campaign continues, the strikes have shifted to utilizing less expensive weaponry like GPS-guided bombs that use gravity to fall toward their targets. [Trump](https://www.donaldjtrump.com/) dismissed any worries about U.S. stockpiles in a social media post, saying that American “medium and upper medium grade” bombs and missiles are “virtually unlimited.”
+The [Washington Post](https://www.washingtonpost.com/) reported two weeks ago about the [disturbingly swift burn rate](https://www.washingtonpost.com/national-security/2026/03/04/us-iran-air-defense-missile-burn-rate/) of America’s top-of-the-line munitions, such as the [Patriot](https://web.archive.org/web/20050826224850/https://www.raytheon.com/products/patriot/) and [Terminal High Altitude Area Defense](https://www.lockheedmartin.com/en-us/products/thaad.html) interceptors, that give the U.S. a military edge globally. As the [Iran](https://irangov.ir/) campaign continues, the strikes have shifted to utilizing less expensive weaponry like GPS-guided bombs that use gravity to fall toward their targets. [Trump](https://www.donaldjtrump.com/) dismissed any worries about U.S. stockpiles in a social media post, saying that American “medium and upper medium grade” bombs and missiles are “virtually unlimited.”
 
-Some opponents of U.S. support for [Ukraine](https://www.kmu.gov.ua/) in its war against [Russia](https://kremlin.ru/) are likely to cite that spending as justification for this massive funding request. But over the course of four years, U.S. support for [Ukraine](https://www.kmu.gov.ua/) has [totaled roughly \$188 billion](https://media.defense.gov/2026/Feb/20/2003878580/-1/-1/1/OAR_Q1DEC25_FINAL_508.PDF). Much of that spending has been in the form of land-based systems and other materials that are less expensive than what was fired against [Iran](https://irangov.ir/). Our cumulative efforts to back [Kyiv](https://kyivcity.gov.ua/) against [Moscow](https://www.mos.ru/) have not been nearly as expensive as this needless conflict could wind up being.
+Some opponents of U.S. support for [Ukraine](https://www.kmu.gov.ua/) in its war against [Russia](http://kremlin.ru/) are likely to cite that spending as justification for this massive funding request. But over the course of four years, U.S. support for [Ukraine](https://www.kmu.gov.ua/) has [totaled roughly \$188 billion](https://media.defense.gov/2026/Feb/20/2003878580/-1/-1/1/OAR_Q1DEC25_FINAL_508.PDF). Much of that spending has been in the form of land-based systems and other materials that are less expensive than what was fired against [Iran](https://irangov.ir/). Our cumulative efforts to back [Kyiv](https://kyivcity.gov.ua/) against [Moscow](https://www.mos.ru/) have not been nearly as expensive as this needless conflict could wind up being.
 
 Moreover, [Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/) and his department are displaying a general lack of fiscal responsibility that should give lawmakers pause before they simply approve any request that comes their way. The [Pentagon](https://www.jcs.mil/)’s [track record on responsible spending is grim](https://openthebooks.substack.com/p/pentagon-should-focus-on-defense), to say the least; it is the only federal agency to have [never passed an independent audit](https://www.gao.gov/products/gao-25-108052). Replenishing depleted stocks is one thing, but [Hegseth](https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/)’s department is using the military’s munitions like it’s playing a video game with a cheat code for infinite resources rather than treating them as a limited and valuable commodity.
 
@@ -58,15 +58,15 @@ Without that guarantee, [Democrat](https://www.democrats.org/)s would be providi
 - [Trumpian Party](https://www.gop.com/)
 - foreign governments
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
-        - [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
+        - [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/)
     - [Supreme Leader Ayatollah Ali Khamenei](https://www.leader.ir/)
     - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)
 - [Japan](https://www.japan.go.jp/)
     - [Prime Minister's Office of Japan](https://japan.kantei.go.jp/)
         - [TAKAICHI Sanae / Cabinet / Prime Minister's Office of Japan](https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html)
-- [Russia](https://kremlin.ru/)
+- [Russia](http://kremlin.ru/)
     - [Moscow](http://www.mos.ru/)
 - [Ukraine](https://www.kmu.gov.ua/)
     - [Main / Cabinet of Ministers of Ukraine](https://www.kmu.gov.ua/)
@@ -82,7 +82,7 @@ Without that guarantee, [Democrat](https://www.democrats.org/)s would be providi
     - [Department of Defense (DOD)](https://www.defense.gov/)
         - [Joint Chiefs of Staff](https://www.jcs.mil/)
             - [Terminal High Altitude Area Defense (THAAD) / Lockheed Martin](https://www.lockheedmartin.com/en-us/products/thaad.html)
-            - [Raytheon Company: Products & Services: Patriot Missile System](https://web.archive.org/web/20050826224850/http://www.raytheon.com/products/patriot/)
+            - [Raytheon Company: Products & Services: Patriot Missile System](https://web.archive.org/web/20050826224850/https://www.raytheon.com/products/patriot/)
     - [U.S. Department of the Treasury](https://home.treasury.gov/)
     - [Congress](https://www.congress.gov/)
         - [Senate](https://www.senate.gov/)

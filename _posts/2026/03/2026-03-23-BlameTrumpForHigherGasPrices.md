@@ -66,8 +66,8 @@ Zeeshan Aleem is a writer and editor for MS NOW. He primarily writes about polit
 - [Trumpian Party](https://www.gop.com/)
 - foreign governments
 - [Islamic Republic of Iran (IR)](https://irangov.ir/)
-    - [Ministry of Foreign Affairs (IR)](http://www.mfa.gov.ir/)
-        - [Foreign Minister Abbas Araghchi](http://www.mfa.gov.ir/)
+    - [Ministry of Foreign Affairs (IR)](https://www.mfa.gov.ir/)
+        - [Foreign Minister Abbas Araghchi](https://www.mfa.gov.ir/)
     - [Supreme Leader Ayatollah Ali Khamenei](https://www.leader.ir/)
     - [Islamic Revolutionary Guard Corps (IRGC)](https://sepahnews.ir/)
     - [Tehran](https://tehran.ir/)
