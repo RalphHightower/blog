@@ -17,7 +17,7 @@ _Sources tell [MS NOW](https://www.ms.now/) the acting [attorney general](https:
 Jul. 17, 2026, 6:35 PM EDT
 By [Lisa Rubin](https://www.ms.now/author/lisa-rubin)
 
-On Thursday morning, during the second day of acting [Attorney General](https://www.justice.gov/) [Todd Blanche](https://www.ms.now/opinion/todd-blanche-doj-attorney-general-hearings)’s [confirmation hearing](https://www.ms.now/news/todd-blanche-high-wire-confirmation-act), [Sen.](https://www.senate.gov/) [Thom Tillis](https://www.ms.now/liveblog/todd-blanche-confirmation-hearing-live-updates-epstein-survivor), T-N.C., dropped an [unexpected ultimatum](https://www.ms.now/liveblog/confirmation-hearings-live-updates-todd-blanche-jay-clayton): While he acknowledged he was leaning toward supporting [Blanche](https://www.justice.gov/ag/staff-profile/meet-acting-attorney-general-0), he expected him to [meet with Epstein survivors](https://www.ms.now/liveblog/todd-blanche-confirmation-hearing-live-updates-epstein-survivor) before he would be willing to vote for him in the [Senate Judiciary Committee](http://www.judiciary.senate.gov/).
+On Thursday morning, during the second day of acting [Attorney General](https://www.justice.gov/) [Todd Blanche](https://www.ms.now/opinion/todd-blanche-doj-attorney-general-hearings)’s [confirmation hearing](https://www.ms.now/news/todd-blanche-high-wire-confirmation-act), [Sen.](https://www.senate.gov/) [Thom Tillis](https://www.ms.now/liveblog/todd-blanche-confirmation-hearing-live-updates-epstein-survivor), T-N.C., dropped an [unexpected ultimatum](https://www.ms.now/liveblog/confirmation-hearings-live-updates-todd-blanche-jay-clayton): While he acknowledged he was leaning toward supporting [Blanche](https://www.justice.gov/ag/staff-profile/meet-acting-attorney-general-0), he expected him to [meet with Epstein survivors](https://www.ms.now/liveblog/todd-blanche-confirmation-hearing-live-updates-epstein-survivor) before he would be willing to vote for him in the [Senate Judiciary Committee](https://www.judiciary.senate.gov/).
 
 That vote is expected to happen on July 30, according to a committee source.
 
@@ -144,7 +144,7 @@ The attendee agreed, saying of [Blanche](https://www.justice.gov/ag/staff-profil
         - [H.R.4405 - 119th Congress (2025-2026): Epstein Files Transparency Act / Congress.gov / Library of Congress](https://www.congress.gov/bill/119th-congress/house-bill/4405)
         - [Senate](https://www.senate.gov/)
             - [Thom Tillis (T-NC)](https://www.tillis.senate.gov/)
-            - [Senate Judiciary Committee](http://www.judiciary.senate.gov/)
+            - [Senate Judiciary Committee](https://www.judiciary.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
