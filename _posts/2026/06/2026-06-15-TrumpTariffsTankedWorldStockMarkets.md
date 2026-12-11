@@ -17,7 +17,7 @@ title: "Trump Put Up Tariffs"
 Mar 22, 2025  FAVERSHAM
 ___________________________ 
 
-In 1973, [Bob Marley and the Wailers](http://bobmarley.com/) released one of their best-known reggae tracks, [“I Shot the Sheriff”](https://www.bobmarley.com/release/burnin-1973/) – an aching story about justice that tells the story of a violent encounter with the police in [Jamaica](https://www.gov.jm/), and its origin in one man’s unpleasant and unfair actions. It has a wonderful lilt and sway, though built with not that many instruments. We were obviously missing a few – including organ – but figured we’d try to play this live rather than backfill any extras, and get as near as we could. Amidst the sorting and practicing, unfortunately no one noticed Tom was not visible in the shot. So you’ve been spared his groove, though we dropped in a couple of post-cut shots to show you where he was 😊
+In 1973, [Bob Marley and the Wailers](https://bobmarley.com/) released one of their best-known reggae tracks, [“I Shot the Sheriff”](https://www.bobmarley.com/release/burnin-1973/) – an aching story about justice that tells the story of a violent encounter with the police in [Jamaica](https://www.gov.jm/), and its origin in one man’s unpleasant and unfair actions. It has a wonderful lilt and sway, though built with not that many instruments. We were obviously missing a few – including organ – but figured we’d try to play this live rather than backfill any extras, and get as near as we could. Amidst the sorting and practicing, unfortunately no one noticed Tom was not visible in the shot. So you’ve been spared his groove, though we dropped in a couple of post-cut shots to show you where he was 😊
 
 Although most adaptations have stuck to the same themes, we’ve shifted it across to tell the story of [Donald Trump](https://www.donaldjtrump.com/)’s favourite toys: tariffs, which he has already taken action on, and promised to do much more as he shakes up the world order, starting with upsetting his nearest neighbours. The consensus is that the tariffs didn’t do what he claimed they would in his first term, and that they are now actively threatening stock prices, confidence, capital expenditure, trade flows, and all out economic war with old and new blocs retaliating. It’s a scene we’ve seen before, hence the reference to the “Smoot-Hawley” act of 1930 which raised tariffs on 20,000 US imports and helped prompt a global downturn and deepen the Great Depression. 
 
@@ -41,7 +41,7 @@ The Marsh Family (Ben, Danielle, Alfie, Thomas, Ella, & Tess)
 - [BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio](https://www.bbc.com/)
 - [Reuters / Breaking International News & Views](https://www.reuters.com/)
 - artists
-- [Bob Marley and the Wailers](http://bobmarley.com/)
+- [Bob Marley and the Wailers](https://bobmarley.com/)
     - [“I Shot the Sheriff”](https://www.bobmarley.com/release/burnin-1973/)
 - organizations
 - political parties

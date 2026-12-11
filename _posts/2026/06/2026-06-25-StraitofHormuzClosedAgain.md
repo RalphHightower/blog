@@ -27,7 +27,7 @@ By [Clarissa-Jan Lim](https://www.ms.now/author/clarissa-jan-lim), [Emily Hung](
 
 The conflicting statements about the crucial maritime chokepoint and the state of play in [Lebanon](https://www.presidency.gov.lb/) come as U.S. and [Iran](https://irangov.ir/) officials head to [Switzerland](https://x.com/ForeignOfficePk/status/2068335548339823073?s=20) to dig into specifics after landing a much-trumpeted but vague memorandum of understanding earlier this week.
 
-Two senior [Pakistan](http://pakistan.gov.pk/) government officials confirmed to [MS NOW](https://www.ms.now/) that [Pakistan](http://pakistan.gov.pk/)’s [Prime Minister](http://pmo.gov.pk/) [Shahbaz Sharif](http://pmo.gov.pk/pm_profile.php) and Field Marshal Gen. Asim Munir will travel to [Switzerland](https://www.admin.ch/gov/) to join the U.S. and [Iran](https://irangov.ir/) in negotiations. [Pakistan](http://pakistan.gov.pk/) has been a key mediator in discussions between the warring parties.
+Two senior [Pakistan](https://pakistan.gov.pk/) government officials confirmed to [MS NOW](https://www.ms.now/) that [Pakistan](https://pakistan.gov.pk/)’s [Prime Minister](https://pmo.gov.pk/) [Shahbaz Sharif](https://pmo.gov.pk/pm_profile.php) and Field Marshal Gen. Asim Munir will travel to [Switzerland](https://www.admin.ch/gov/) to join the U.S. and [Iran](https://irangov.ir/) in negotiations. [Pakistan](https://pakistan.gov.pk/) has been a key mediator in discussions between the warring parties.
 
 Access to the Strait of Hormuz, which was unfettered before the U.S. and [Israel](https://www.gov.il/) attacked [Iran](https://irangov.ir/) on Feb. 28, has been a major point of leverage for [Iran](https://irangov.ir/) in the war. [Iran](https://irangov.ir/) [reopen the strait](https://www.ms.now/news/us-iran-mou-contents-donald-trump) the strait to commercial vessels as part of the memorandum of understanding with the U.S.; American officials had feared [Iran](https://irangov.ir/) might renege on that amid ongoing talks.
 
@@ -95,9 +95,9 @@ Despite the ceasefire Friday, U.S. intelligence agencies believe [Israeli](https
         - [Mohammad-Bagher Ghalibaf](https://ghalibaf.ir/)
     - [Tehran](https://tehran.ir/)
 - [Lebanese Republic (LB)](https://www.presidency.gov.lb/)
-- [Islamic Republic of Pakistan (PK)](http://pakistan.gov.pk/)
-    - [Prime Minister – Pakistan](http://pmo.gov.pk/)
-        - [Shahbaz Sharif](http://pmo.gov.pk/pm_profile.php)
+- [Islamic Republic of Pakistan (PK)](https://pakistan.gov.pk/)
+    - [Prime Minister – Pakistan](https://pmo.gov.pk/)
+        - [Shahbaz Sharif](https://pmo.gov.pk/pm_profile.php)
 - federal government
 - [Constitution of the United States](https://constitution.congress.gov/constitution/)
     - [Supreme Court of the United States (SCOTUS)](https://www.supremecourt.gov/)
