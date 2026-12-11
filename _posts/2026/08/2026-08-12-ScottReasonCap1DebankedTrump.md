@@ -52,7 +52,7 @@ Local: [(803) 771-6112](tel:+18037716112)
 - [Merriam-Webster's definition of "vexatious"](https://www.merriam-webster.com/dictionary/vexatious)
 - debanking
 - [Tim Scott (T-SC)](https://www.scott.senate.gov/)
-- chair [Banking, Housing, and Urban Affairs](http://www.banking.senate.gov/public)
+- chair [Banking, Housing, and Urban Affairs](https://www.banking.senate.gov/public)
 - [Florida Attorney General James Uthmeier](https://www.myfloridalegal.com/ag-bio)
 - [Trumpian Attorneys General Association](https://republicanags.com/)
 - political parties

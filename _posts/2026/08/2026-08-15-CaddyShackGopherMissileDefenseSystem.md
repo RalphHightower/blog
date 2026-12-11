@@ -13,7 +13,7 @@ title: "Trump’s Snowbird Golf Courses, Bedminster (NJ) & West Palm Beach (FL),
 
 [Trump](https://www.donaldjtrump.com)’s Snowbird[^101] Golf Courses
 
-[^101]: ["snowbird" – Merriam-Webster](http://www.merriam-webster.com/dictionary/snowbird)
+[^101]: ["snowbird" – Merriam-Webster](https://www.merriam-webster.com/dictionary/snowbird)
 
 - [Trump National Golf Club Bedminster](https://www.trumpnationalbedminster.com/)
 - [Trump International Golf Club West Palm Beach](https://www.trumpinternationalpalmbeaches.com/)
