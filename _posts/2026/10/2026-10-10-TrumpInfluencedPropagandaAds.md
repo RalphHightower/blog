@@ -41,7 +41,7 @@ The lawmakers also asked the [Office of Special Counsel](https://www.osc.gov/) t
 
 “These ads constitute an illegal use of taxpayer funds, perhaps best demonstrated by the fact that they are virtually identical to the ones [Donald Trump](https://www.donaldjtrump.com/) used during his 2024 [presidential](https://www.whitehouse.gov/) campaign, and in fact use the same footage and the same inept ideological messaging,” Raskin and Whitesides contended.
 
-On the other end of Capitol Hill, [Sens.](https://www.senate.gov/) [Patty Murray (D-WA)](https://www.murray.senate.gov/) and [Chris Murphy (D-CT)](https://www.murphy.senate.gov/) — the top [Democrats](https://www.democrats.org/) on the [Senate Appropriations Committee](http://www.appropriations.senate.gov/) and the [Homeland Security Committee](http://www.hsgac.senate.gov/)’s appropriations subcommittee, respectively — [wrote to Homeland Security Secretary Markwayne Mullin](https://www.appropriations.senate.gov/imo/media/doc/dhs_letter_on_trump_ads.pdf) regarding reports that the agency has redirected \$20 million in funding originally intended for [Customs and Border Protection](https://www.cbp.gov/) to “bankroll the obscene political ads.”
+On the other end of Capitol Hill, [Sens.](https://www.senate.gov/) [Patty Murray (D-WA)](https://www.murray.senate.gov/) and [Chris Murphy (D-CT)](https://www.murphy.senate.gov/) — the top [Democrats](https://www.democrats.org/) on the [Senate Appropriations Committee](https://www.appropriations.senate.gov/) and the [Homeland Security Committee](https://www.hsgac.senate.gov/)’s appropriations subcommittee, respectively — [wrote to Homeland Security Secretary Markwayne Mullin](https://www.appropriations.senate.gov/imo/media/doc/dhs_letter_on_trump_ads.pdf) regarding reports that the agency has redirected \$20 million in funding originally intended for [Customs and Border Protection](https://www.cbp.gov/) to “bankroll the obscene political ads.”
 
 To date, the price tag for these campaign ads is [nearing at least \$2.5 million](https://apnews.com/article/trump-ads-taxpayer-money-homeland-security-b869294503c8454db4109ae175ee9e5c), which is coming from money the [Republicans](https://www.gop.com/)’ domestic policy megabill [had directed to Customs and Border Protection](https://www.wsj.com/politics/policy/homeland-security-money-financed-pro-trump-television-ads-54ac33bb?st=XitHhi). The problem might very well get worse before it gets better: [The Associated Press reported](https://apnews.com/article/trump-ads-taxpayer-money-homeland-security-b869294503c8454db4109ae175ee9e5c) that the [Department of Homeland Security](https://www.dhs.gov/) has “tapped \$20 million” to pay for the campaign ads, and the [administration](https://www.whitehouse.gov/administration/) has given every indication that the abuse of taxpayer money [will intensify](https://www.axios.com/2026/09/29/trump-ads-taxpayer-funds) as Election Day draws closer.
 
@@ -75,8 +75,8 @@ This post updates our [related earlier coverage](https://www.ms.now/rachel-maddo
 - [Government Accountability Office (GAO)](https://www.gao.gov/)
 - [Chris Murphy (D-CT)](https://www.murphy.senate.gov/)
 - [Patty Murray (D-WA)](https://www.murray.senate.gov/)
-- [Senate Appropriations Committee](http://www.appropriations.senate.gov/)
-- [Homeland Security and Governmental Affairs](http://www.hsgac.senate.gov/)
+- [Senate Appropriations Committee](https://www.appropriations.senate.gov/)
+- [Homeland Security and Governmental Affairs](https://www.hsgac.senate.gov/)
 - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
 - [George Whitesides (D-CA27)](https://whitesides.house.gov/)
 - [Department of Homeland Security (DHS)](https://www.dhs.gov/)
@@ -108,8 +108,8 @@ This post updates our [related earlier coverage](https://www.ms.now/rachel-maddo
         - [Senate](https://www.senate.gov/)
             - [Chris Murphy (D-CT)](https://www.murphy.senate.gov/)
             - [Patty Murray (D-WA)](https://www.murray.senate.gov/)
-            - [Senate Appropriations Committee](http://www.appropriations.senate.gov/)
-            - [Homeland Security and Governmental Affairs](http://www.hsgac.senate.gov/)
+            - [Senate Appropriations Committee](https://www.appropriations.senate.gov/)
+            - [Homeland Security and Governmental Affairs](https://www.hsgac.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
             - [Jamie Raskin (D-MD8)](https://raskin.house.gov/)
         - [George Whitesides (D-CA27)](https://whitesides.house.gov/)

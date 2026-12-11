@@ -79,7 +79,7 @@ There were, however, some [Republicans](https://www.gop.com/) defending the [pre
 
 [Democrats](https://www.democrats.org/), for their part, went beyond expressing concern; they were taking action.
 
-[Sen.](https://www.senate.gov/) [Patty Murray (D-WA)](https://www.murray.senate.gov/) — the top [Democrat](https://www.democrats.org/) on the [Senate](https://www.senate.gov/) [Appropriations Committee](http://www.appropriations.senate.gov/) — and [Sen.](https://www.senate.gov/) [Chris Murphy (D-CT)](https://www.murphy.senate.gov/) [sent a letter](https://www.appropriations.senate.gov/imo/media/doc/dhs_letter_on_trump_ads.pdf) to [Homeland Security](https://www.dhs.gov/) [Secretary Markwayne Mullin](https://www.dhs.gov/markwayne-mullin) demanding an accounting for the ads and how they are being funded, calling the use of government dollars to air “political ads” both “illegal and a shockingly corrupt misuse of taxpayer dollars.”
+[Sen.](https://www.senate.gov/) [Patty Murray (D-WA)](https://www.murray.senate.gov/) — the top [Democrat](https://www.democrats.org/) on the [Senate](https://www.senate.gov/) [Appropriations Committee](https://www.appropriations.senate.gov/) — and [Sen.](https://www.senate.gov/) [Chris Murphy (D-CT)](https://www.murphy.senate.gov/) [sent a letter](https://www.appropriations.senate.gov/imo/media/doc/dhs_letter_on_trump_ads.pdf) to [Homeland Security](https://www.dhs.gov/) [Secretary Markwayne Mullin](https://www.dhs.gov/markwayne-mullin) demanding an accounting for the ads and how they are being funded, calling the use of government dollars to air “political ads” both “illegal and a shockingly corrupt misuse of taxpayer dollars.”
 
 “It’s hard to imagine a more damning split screen: while [President](https://www.whitehouse.gov/) [Trump](https://www.donaldjtrump.com/) illegally cuts funding for lifesaving health research, he is also illegally using Americans’ tax dollars to fund government propaganda and to put ads from his 2024 campaign back on the air,” they wrote.
 
@@ -130,7 +130,7 @@ When [Sen.](https://www.senate.gov/) [Maggie Hassan (D-NH)](https://www.hassan.s
 - [Rick Scott (T-FL)](https://www.rickscott.senate.gov/)
 - [John Thune (T-SD)](https://www.thune.senate.gov/)
 - [Thom Tillis (T-NC)](https://www.tillis.senate.gov/)
-- [Senate Appropriations Committee](http://www.appropriations.senate.gov/)
+- [Senate Appropriations Committee](https://www.appropriations.senate.gov/)
 - [U.S. Senate: About Parties and Leadership / Majority and Minority Leaders](https://www.senate.gov/about/parties-leadership/majority-minority-leaders.htm)
 - political parties
 - [Democrat Party](https://www.democrats.org/)
@@ -170,7 +170,7 @@ When [Sen.](https://www.senate.gov/) [Maggie Hassan (D-NH)](https://www.hassan.s
             - [Rick Scott (T-FL)](https://www.rickscott.senate.gov/)
             - [John Thune (T-SD)](https://www.thune.senate.gov/)
             - [Thom Tillis (T-NC)](https://www.tillis.senate.gov/)
-            - [Appropriations Committee](http://www.appropriations.senate.gov/)
+            - [Appropriations Committee](https://www.appropriations.senate.gov/)
             - [U.S. Senate: About Parties and Leadership / Majority and Minority Leaders](https://www.senate.gov/about/parties-leadership/majority-minority-leaders.htm)
         - [House of Representatives](https://www.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)

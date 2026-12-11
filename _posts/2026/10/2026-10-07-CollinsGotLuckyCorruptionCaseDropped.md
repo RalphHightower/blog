@@ -53,7 +53,7 @@ But government contractors aren’t allowed to contribute to campaigns.
 
 When the [FBI](https://www.fbi.gov/) closed in on [Kao](https://en.wikipedia.org/wiki/Martin_Kao?wprov=sfla1), he gave them the names of “dozens of lobbyists, congressional staffers and members of [Congress](https://www.congress.gov/) who he said helped him trade cash for contracts.” [ProPublica](https://www.propublica.org/) said it independently corroborated much of his account by reviewing legal records and evidence the [FBI](https://www.fbi.gov/) gathered, and by conducting dozens of interviews.
 
-As chair of the powerful [Appropriations Committee](http://www.appropriations.senate.gov/), [Collins](https://www.collins.senate.gov/) has enormous power over where government funds are spent. According to [ProPublica](https://www.propublica.org/), “The senator’s office steered government contracts worth millions toward the company while her campaign was pumping [Kao](https://en.wikipedia.org/wiki/Martin_Kao?wprov=sfla1) and his network for donations, according to emails seen by [ProPublica](https://www.propublica.org/). Sometimes they cut checks within 24 hours of the annual defense spending bill, which funds military contracts, clearing a key [Senate](https://www.senate.gov/) hurdle.”
+As chair of the powerful [Appropriations Committee](https://www.appropriations.senate.gov/), [Collins](https://www.collins.senate.gov/) has enormous power over where government funds are spent. According to [ProPublica](https://www.propublica.org/), “The senator’s office steered government contracts worth millions toward the company while her campaign was pumping [Kao](https://en.wikipedia.org/wiki/Martin_Kao?wprov=sfla1) and his network for donations, according to emails seen by [ProPublica](https://www.propublica.org/). Sometimes they cut checks within 24 hours of the annual defense spending bill, which funds military contracts, clearing a key [Senate](https://www.senate.gov/) hurdle.”
 
 In a statement, the [FBI](https://www.fbi.gov/) told [ProPublica](https://www.propublica.org/) that it “ultimately found nothing implicating [Senator Collins](https://www.collins.senate.gov/) or [Senator Collins](https://www.collins.senate.gov/)’ campaign.” In an email to [ProPublica](https://www.propublica.org/), a staffer for [Collins](https://www.collins.senate.gov/) said the senator’s office participated in the [FBI](https://www.fbi.gov/)’s probe, and it “’vigorously denies allegations of bribery and pay-for-play made by [Kao](https://en.wikipedia.org/wiki/Martin_Kao?wprov=sfla1), calling his claims ‘outlandish.’”
 
@@ -93,7 +93,7 @@ The court’s absurd reading of laws against bribery and corruption need not be 
 - [COLLINS-GRAHAM MAJORITY COMMITTEE - committee overview / FEC](https://www.fec.gov/data/committee/C00700427/)
 - [Navatek LLC / Entity Profile - Business Entities Online - S.C. Secretary of State](https://businessfilings.sc.gov/BusinessFiling/Entity/Profile/a9ac0a24-bd05-4f59-90f1-53aa9d62504a)
 - [Navatek CFD Technologies, LLC / Entity Profile - Business Entities Online - S.C. Secretary of State](https://businessfilings.sc.gov/BusinessFiling/Entity/Profile/d4aed61e-1969-483b-8f8f-6a7c205ebc40)
-- [Appropriations Committee](http://www.appropriations.senate.gov/)
+- [Appropriations Committee](https://www.appropriations.senate.gov/)
 - [Navatek](https://en.wikipedia.org/wiki/Martin_Defense_Group?wprov=sfla1)
 - [Martin Kao / Navatek CEO](https://en.wikipedia.org/wiki/Martin_Kao?wprov=sfla1)
 - [1820 PAC - committee overview / FEC](https://www.fec.gov/data/committee/C00698126/?cycle=2020)
@@ -141,7 +141,7 @@ The court’s absurd reading of laws against bribery and corruption need not be 
         - [Senate](https://www.senate.gov/)
             - [Susan Collins (T-ME)](https://www.collins.senate.gov/)
             - [Lindsey Graham (T-SC) 1955 – 2026](https://en.wikipedia.org/wiki/Lindsey_Graham?wprov=sfla1)
-            - [Appropriations Committee](http://www.appropriations.senate.gov/)
+            - [Appropriations Committee](https://www.appropriations.senate.gov/)
         - [House of Representatives](https://www.house.gov/)
     - [President of the United States (POTUS)](https://www.whitehouse.gov/)
     - [White House (WH)](https://www.whitehouse.gov/)
