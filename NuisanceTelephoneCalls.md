@@ -20,6 +20,8 @@ The telephone numbers below have called and there is an empty person on the othe
 
 | Telephone Number | Location | Date Time[^11]<sup>,</sup>[^12] | Caller | Social Media |
 |---:|:---|---:|:---|---|
+| [\+1 (843) 918-8156](tel:+18439188156) | SC. Myrtle Beach | 2026-12-10 06:37 PM | — | ~ |
+| [\+1 (803) 266-9180](tel:+18032669180) | SC. Williston | 2026-12-08 09:33 AM ¤¤ | TED P CRAIG | ~ |
 | [\+1 (561) 930-9487](tel:+15619309487) | FL. Boca Raton | 2026-12-05 10:50 AM | #SPIT [HireQuest](https://hirequest.com/) | ~ |
 | [\+1 (854) 442-1981](tel:+18544421981) | SC. Clio | 2026-12-03 02:47 PM | | ~ |
 | [\+1 (803) 848-8027](tel:+18038488027) | SC. Sumter | 2026-12-02 08:14 AM | [McLeod Health](https://www.mcleodhealth.org/) | ~ |
