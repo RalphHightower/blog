@@ -20,6 +20,13 @@ The telephone numbers below have called and there is an empty person on the othe
 
 | Telephone Number | Location | Date Time[^11]<sup>,</sup>[^12] | Caller | Social Media |
 |---:|:---|---:|:---|---|
+| [\+1 (803) 586-3203](tel:+18035863203) | SC. Columbia | 2026-12-17 11:40 AM | LTD Partners (DELTON D JACKSON) | ~ |
+| [\+1 (803) 380-8364](tel:+18033808364) | SC. North Augusta | 2026-12-16 09:31 AM | CCM | ~ |
+| [\+1 (803) 572-6601](tel:+18035726601) | SC. Camden | 2026-12-15 02:34 PM | LATRELL JAQUAN RICHARDSON | ~ |
+| [\+1 (803) 310-7771](tel:+18033107771) | SC. Camden | 2026-12-14 07:01 PM ¤¤ | — | ~ |
+| [\+1 (803) 631-9881](tel:+18036319881) | SC. Lake Wylie | 2026-12-14 03:31 PM ¤¤ | — | ~ |
+| [\+1 (803) 631-9881](tel:+18036319881) | SC. Lake Wylie | 2026-12-14 03:30 PM | — | ~ |
+| [\+1 (360) 706-1997](tel:+13607061997) | WA. Olympia | 2026-12-11 10:52 AM ¤¤ | — | ~ |
 | [\+1 (843) 918-8156](tel:+18439188156) | SC. Myrtle Beach | 2026-12-10 06:37 PM | — | ~ |
 | [\+1 (803) 266-9180](tel:+18032669180) | SC. Williston | 2026-12-08 09:33 AM ¤¤ | TED P CRAIG | ~ |
 | [\+1 (561) 930-9487](tel:+15619309487) | FL. Boca Raton | 2026-12-05 10:50 AM | #SPIT [HireQuest](https://hirequest.com/) | ~ |
