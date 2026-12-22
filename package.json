@@ -39,7 +39,7 @@
     "@semantic-release/git": "^12.0.0",
     "@semantic-release/github": "^13.0.0",
     "@semantic-release/release-notes-generator": "^15.0.1",
-    "markdownlint-cli2": "^0.24.2"
+    "markdownlint-cli2": "^0.25.0"
   },
   "dependencies": {
     "npm": "^12.2.3"
