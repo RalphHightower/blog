@@ -31,7 +31,7 @@ toc: true
     - 2026-01-31 – 2026-02-03
 - 💰💸 = Fund Raising Activities
 - 🪖🪂 = Iran War 2026-02-27 – 
-- 💰💰💸💸 FundraiserI'm
+- 💰💰💸💸 Fundraiser
 
 {% include_relative TrumpAF1/2027Q1.md %}
 {% include_relative TrumpAF1/2026Q4.md %}
