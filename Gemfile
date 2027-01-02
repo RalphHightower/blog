@@ -36,7 +36,6 @@ gem 'jekyll-socials', '>= 0.0.7' # worth looking into
 gem 'jekyll-titles-from-headings', '>= 0.6.0'
 gem 'jekyll-toc', '>= 0.19.0'
 gem 'jemoji', '>= 0.13.0'
-# gem 'jekyll-webmention_io', '>= 4.2'  # gem 'json', '>= 2.21.2' # worth looking into
 
 # Ruby Gem blog items
 gem 'jekyll_ai_related_posts', '>= 0.2.0'
@@ -54,7 +53,8 @@ gem 'concurrent-ruby', '>= 1.3.8'
 gem 'faraday', '>= 2.17'
 # gem 'faraday', '>= 2.15'
 gem 'liquid', '>= 4.0.4'
-gem 'json', '>= 3.3.2'
+gem 'json', '>= 2.21.2'
+# gem 'json', '>= 3.3.2'
 # gem 'json', '>= 3.1'
 gem 'nokogiri', '>= 1.20'
 # gem 'nokogiri', '>= 1.19.4'
