@@ -36,7 +36,7 @@ gem 'jekyll-socials', '>= 0.0.7' # worth looking into
 gem 'jekyll-titles-from-headings', '>= 0.6.0'
 gem 'jekyll-toc', '>= 0.19.0'
 gem 'jemoji', '>= 0.13.0'
-gem 'jekyll-webmention_io', '>= 4.2' # worth looking into
+# gem 'jekyll-webmention_io', '>= 4.2'  # gem 'json', '>= 2.21.2' # worth looking into
 
 # Ruby Gem blog items
 gem 'jekyll_ai_related_posts', '>= 0.2.0'
